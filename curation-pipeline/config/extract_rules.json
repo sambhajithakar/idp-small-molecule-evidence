@@ -1,0 +1,65 @@
+{
+  "source": "manuscript §2.1 (six per-entry controls) and §2.2 (screening criteria); tier definitions from §2.1",
+  "residue_level": {
+    "label": "residue-level localisation words (necessary, not sufficient, for Tier A)",
+    "patterns": ["chemical shift perturbation", "chemical-shift perturbation", "\\bCSPs?\\b", "HSQC", "TROSY", "HNCO", "residue-level", "per-residue", "assigned spectr", "backbone assignment", "crystal structure", "co-crystal", "\\bPDB\\b", "cryo-EM", "paramagnetic relaxation enhancement", "\\bPREs?\\b", "\\bNOE\\b", "secondary shift", "site of modification", "LC-MS/MS mapp", "adduct site"]
+  },
+  "mutagenesis": {
+    "label": "mutational confirmation of the site",
+    "patterns": ["mutagenesis", "\\b[A-Z]\\d{1,4}[A-Z]\\b", "alanine scan", "point mutant", "double mutant", "abolish\\w* binding", "abolish\\w* labell?ing"]
+  },
+  "direct_binding": {
+    "label": "direct biophysical binding measurement (Tier B floor)",
+    "patterns": ["\\bITC\\b", "isothermal titration", "\\bSPR\\b", "surface plasmon", "microscale thermophoresis", "\\bMST\\b", "WaterLOGSY", "\\bSTD[- ]NMR\\b", "saturation transfer difference", "\\bCPMG\\b", "relaxation dispersion", "\\bDOSY\\b", "19F NMR", "\\u00b9\\u2079F", "fluorescence titration", "fluorescence polari", "\\bFRET\\b", "thermal shift", "\\bDSF\\b", "\\bCETSA\\b", "native mass spectrometry", "equilibrium dialysis", "biolayer interferometry", "\\bBLI\\b"]
+  },
+  "affinity": {
+    "label": "reported affinity or potency",
+    "patterns": ["\\bK[dD]\\b", "\\bK[iI]\\b", "IC\\u2085\\u2080", "IC50", "EC50", "EC\\u2085\\u2080", "dissociation constant", "\\bKD of\\b"],
+    "value_regex": "(K[dDiI]|IC50|EC50)\\s*(?:of|=|was|~|\\u2248)?\\s*([0-9]+(?:\\.[0-9]+)?)\\s*(pM|nM|\\u00b5M|uM|mM|M)\\b"
+  },
+  "controls": {
+    "ph": ["pH control", "pH artefact", "pH artifact", "buffer-matched", "matched buffer", "pH titration"],
+    "self_aggregation": ["self-aggregation", "colloidal aggregat", "detergent", "Triton", "aggregation control", "DLS"],
+    "protein_specificity": ["protein specificity", "specificity control", "did not bind", "does not bind", "unrelated protein", "control protein", "off-target protein"],
+    "crowding": ["crowding", "PEG-20", "molecular weight comparator", "matched-molecular-weight"],
+    "stereochemistry": ["stereoisomer", "stereoselectiv", "enantiomer", "diastereomer", "inactive analog"],
+    "cosolvent": ["DMSO control", "co-solvent", "cosolvent", "dioxane", "vehicle control"]
+  },
+  "disqualifiers": {
+    "label": "reasons an abstract is routed to reject-or-screen rather than the grading queue",
+    "patterns": {
+      "review_article": ["\\breview\\b", "we review", "this perspective", "mini-review"],
+      "computational_only": ["molecular dynamics simulation", "docking", "in silico", "virtual screen", "machine learning", "deep learning", "free energy perturbation"],
+      "peptide_or_biologic": ["peptidomimetic", "stapled peptide", "\\bpeptide inhibitor\\b", "nanobody", "antibody", "\\bPROTAC\\b", "degrader", "oligonucleotide"],
+      "aggregate_or_fibril_only": ["fibril", "aggregation inhibitor", "amyloid fibril", "oligomer\\w* toxicity"],
+      "folded_target": ["bromodomain", "kinase domain", "active site", "ATP-binding", "catalytic pocket"]
+    }
+  },
+  "target_aliases": {
+    "P37840": ["alpha-synuclein", "\\u03b1-synuclein", "a-synuclein", "aSyn", "SNCA"],
+    "P10636": ["tau protein", "\\btau\\b", "MAPT"],
+    "P05067": ["amyloid-beta", "amyloid-\\u03b2", "A\\u03b242", "Abeta", "A\\u03b2"],
+    "P01106": ["c-Myc", "\\bMYC\\b", "Myc/Max", "MYC-MAX"],
+    "P04637": ["p53 transactivation", "p53 TAD", "\\bp53\\b"],
+    "P46527": ["p27Kip1", "p27", "CDKN1B"],
+    "P10275": ["androgen receptor", "AR-NTD", "Tau-5", "AF1"],
+    "O60356": ["NUPR1", "p8", "Com-1"],
+    "O60885": ["BRD4"],
+    "Q13148": ["TDP-43", "TARDBP"],
+    "P35637": ["\\bFUS\\b"],
+    "P42858": ["huntingtin", "\\bHTT\\b", "polyglutamine", "polyQ"],
+    "P10997": ["\\bIAPP\\b", "amylin", "islet amyloid polypeptide"],
+    "P0DTC9": ["SARS-CoV-2 nucleocapsid", "\\bN protein\\b", "nucleocapsid protein"],
+    "P06935": ["measles", "NTAIL", "nucleoprotein tail"],
+    "Q13541": ["4E-BP1", "\\b4E-BP\\b", "EIF4EBP1"],
+    "P10451": ["osteopontin", "\\bSPP1\\b"],
+    "P06748": ["nucleophosmin", "\\bNPM1\\b"],
+    "P11308": ["\\bERG\\b", "ERG transcription"],
+    "Q01844": ["EWS", "EWSR1", "EWS-FLI1"],
+    "P04150": ["glucocorticoid receptor", "\\bGR\\b tau1"],
+    "P25963": ["\\bI\\u03baB", "IkappaB"],
+    "P38398": ["\\bBRCA1\\b"],
+    "Q9UER7": ["\\bDAXX\\b"],
+    "P29590": ["\\bPML\\b"]
+  }
+}
