@@ -1,0 +1,14 @@
+uniprot,start,end,label_id,tier,note
+Q00987,12,25,MDM2-lid,A,disordered N-terminal lid; AM-7209; I19G abolishes ordering
+P46527,58,105,p27Kip1-D2,A,SJ compound series
+P10275,330,448,AR-Tau5,B,EPI series; demoted from A for want of a pH control
+P37840,1,140,aSyn-full,B,"multiple ligands, multi-site"
+P01106,193,213,MYC-C203,A,covalent capture at C203
+P04637,1,44,p53-TAD1,B,computationally designed set
+O60356,1,82,NUPR1-full,B,"ZZW-115, trifluoperazine"
+P05067,672,713,Abeta42,B,set aside as non-specific; retained as a label
+P10636,1,758,Tau-full,B,whole-protein label; excluded from length-matched tests
+Q91XB0,167,178,TREX1-a7a8,A,crystallographic; mouse TREX1
+P10997,34,70,hIAPP-mature,A,"YX-I-1, EGCG; S20G inside the mapped segment"
+P01106,161,181,MYC-C171,A,"EN4 series; disorder at C171 is predicted, not measured"
+P10275,119,139,AR-C129,B,ARTADI two-step; adduct localised to C129
