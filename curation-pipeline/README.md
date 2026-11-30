@@ -43,3 +43,27 @@ of the paper it comes from.
   capped at Tier B, listed in Supporting Information Section S10 and never
   counted among the 31.
 - 3 records screened and excluded, with the reason recorded.
+
+## The NUPR1 full-text read, 30 November 2026
+
+One of the eighteen abstract-level records was read in full on 30 November 2026 and shows
+what the full-text step is for. The organosilicon/NUPR1 paper (PMID 40543738) stood in
+Supporting Information S10 as **one** pair at "about 20 uM". Its full text gives **three**
+compounds (C1, C2, C3) at **Kd 10-20 uM** by ITC, and two things no abstract carried: the
+residue-level site map was recorded at **pH 4.5** rather than at the pH of the calorimetry,
+and the authors state they **suspect the compounds self-associate**. The entry therefore
+enters Table 1 and Table 3 as three graded pairs but stays Tier B, and the pH defect is
+stated in its row. Graded pairs went 31 -> 34; the abstract-level list went 19 -> 18.
+
+The remaining pending reads are blocked by publishers, not by the pipeline. Of the ten,
+four were closed through PMC and one through ScienceDirect; five sit behind ACS (a bot
+check we do not attempt to pass), Taylor & Francis, Wiley and AACR. `out/decisions.json`
+records this under `access_notes`, with the DOI of each.
+
+## Published CSVs are generated, not maintained
+
+`regen_csv.py` rebuilds `data/02-table1-graded-evidence-entries.csv`,
+`data/03-table2-tier-counts.csv` and `data/05-table3-affinities.csv` from the manuscript's
+own markdown tables, so the dataset other groups cite cannot drift from the paper. Run it
+with `MANUSCRIPT_MD` pointing at the manuscript markdown. Before this script existed the
+published table had fallen eight rows and fourteen graded pairs behind the manuscript.

@@ -6,6 +6,16 @@ p27Kip1,SJ749,392 ± 128 µM (CSP); 291 ± 76 µM (intensity),NMR titration,yes,
 p27Kip1,SJ755,338 ± 50 µM,NMR titration,yes,genuinely disordered
 Myc bHLHZip (monomeric),34RH,3.9 ± 1.3 µM (excess); 5.9 ± 0.8 µM (equimolar),"Tyr402 fluorescence quenching, Langmuir fit; compound pKa and DLS reported","yes — A401E and E410N each abolish detectable binding, but see the readout caveat below","genuinely disordered, no CD change on binding"
 Myc peptide YILSVQAEEQK (11-mer),34RH,11.5 ± 1.2 µM,"same readout, capped synthetic peptide",n/a (isolated site),random coil by CD; <0.7 kcal mol⁻¹ from the full domain
+"AR transactivation domain (AR101-485, containing AF-1)",BU3-12,"0.3 nM apparent (MST); KD1 5.71 µM and KD2 3.35 nM (SPR, fitted to a two-state transient model)",MST; SPR,"no mutagenesis; the covalent adduct is localised to Cys129 by MS/MS of the modified peptide GCVPEPGAAVAASK, with the DMSO control showing only the unmodified peptide",genuinely disordered: 96.1% of the construct below pLDDT 50 and the nearest residue at pLDDT ≥ 70 42 residues away
+AR transactivation domain (AR101-485),BU170,1.3 nM apparent (MST),MST,adduct localised to Cys129,as above
+AR transactivation domain (AR101-485),"masofaniten (EPI-7386), clinical stage",0.8 nM apparent (MST),MST,not localised for this compound,as above
+"hIAPP monomer, wild type",YX-I-1,"32 µM, stoichiometry about 1:1 (fluorescence quenching, modified Stern–Volmer); about 240 µM by SPR, which the authors attribute to N-terminal immobilisation",fluorescence quenching; SPR; native MS,in effect yes — the natural S20G substitution lies inside the mapped 17–20 segment and the shifts disappear,"genuinely disordered in solution, yet no residue below pLDDT 50 in the AlphaFold model (mean 76.4)"
+"hIAPP monomer, wild type",EGCG,13 µM (fluorescence quenching); 40 µM (SPR),as above,n/a,as above
+"hIAPP monomer, wild type",YX-A-1,about 280 µM,fluorescence quenching,n/a — no chemical-shift perturbations on the monomer at all,as above
+NUPR1 hot-spots (around Ala33 and Thr68),"C1 (organosilicon, trimethylsilyloxy)","Kd 10–20 µM for the series by ITC; enthalpically driven, large entropic penalty","ITC; BLI; 2D ¹H,¹⁵N-HSQC for the site","no — site map at pH 4.5 (acetate), affinity in a different buffer; Asp19 and Arg45 unperturbed is an internal specificity control","genuinely disordered, and stays disordered on binding"
+NUPR1 hot-spots (around Ala33 and Thr68),C2 (phenyl-substituted),as above; the smallest chemical-shift changes of the three,as above,as above,as above
+NUPR1 hot-spots (around Ala33 and Thr68),C3 (phenyl-substituted),as above; the largest chemical-shift changes of the three,as above,as above,as above
+α-synuclein C-terminal construct,fasudil,3.5 mM; 10.9 mM in the presence of Ca²⁺,"NMR titration, CSP fit",no,genuinely disordered
 MaxRH (8-residue Myc site ported into Max),34RH,23.4 ± 1.1 µM; 14.9 ± 1.9 µM (Y115F/Y123F); 9.1 ± 3.9 µM (pH 6),same readout,"yes — N78E abolishes binding; native P22 Max, P21 Max and P22 Max at pH 6 are all negative","genuinely disordered, monomeric by CD, no CD change on binding"
 p27Kip1,SJ757,140 ± 80 µM (CSP); 57 ± 19 µM (intensity),NMR titration,no — binds the W60A-W76A double mutant,genuinely disordered
 AR Tau-5,EPI-002,5.24 mM,simulated — compare the measured 62.8 µM below,not tested,genuinely disordered
@@ -16,4 +26,5 @@ MYC C203,KL2-236 / KL4-219A,no equilibrium constant exists — covalent; cellula
 AR-NTD-AF1,K53,24.1 µM (2.41 × 10⁻⁵ M),"SPR, steady-state fit, immobilised AF1",not tested (no mutagenesis reported),genuinely disordered
 AR-NTD-AF1,EPI-002,62.8 µM (6.28 × 10⁻⁵ M),"SPR, same assay",not tested,genuinely disordered
 AR-LBD (control),enzalutamide,no dose-dependent response on AF1,"SPR, same assay",n/a,folded LBD-directed comparator
+BRD4 phospho-IDR (PDID),compound 14,12.9 µM (phosphorylated); 157.9 µM (dephosphorylated); ~1.0 mM (never phosphorylated),MST,not tested (no mutagenesis); phosphorylation dependence reported in its place,genuinely disordered segment of a protein with folded bromodomains
 NS5A-D2D3,5-fluoroindole,260 ± 110 µM,"¹⁹F relaxation global fit (R₂ + R₁ + CSP + DOSY, one-site model)",not tested (no mutagenesis),genuinely disordered
