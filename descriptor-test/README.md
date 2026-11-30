@@ -31,3 +31,12 @@ a weak effect.
 Data sources are public: AlphaFold DB model v6, UniProtKB, DisProt current
 release. No experimental measurement was produced, and no number in the report
 comes from anything but those sources, a count, or a statistic over them.
+
+## Status
+
+Applied to the manuscript on 30 November 2026 as **§3.6**, with the old §3.6 renumbered to
+§3.7. The abstract, highlights, §4 limitations, §5 conclusions, §Data availability and the
+cover letter carry the result; references [78]–[81] (AlphaFold DB, AlphaFold2, DisProt,
+UniProt) were added with every field taken from the PubMed record of each paper. The §3.3
+claim that folded adjacency is the cheapest triage question is explicitly narrowed there:
+it describes the resolved cases and is not offered as a predictive feature.
