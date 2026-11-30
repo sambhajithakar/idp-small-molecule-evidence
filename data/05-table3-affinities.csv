@@ -28,3 +28,11 @@ AR-NTD-AF1,EPI-002,62.8 µM (6.28 × 10⁻⁵ M),"SPR, same assay",not tested,ge
 AR-LBD (control),enzalutamide,no dose-dependent response on AF1,"SPR, same assay",n/a,folded LBD-directed comparator
 BRD4 phospho-IDR (PDID),compound 14,12.9 µM (phosphorylated); 157.9 µM (dephosphorylated); ~1.0 mM (never phosphorylated),MST,not tested (no mutagenesis); phosphorylation dependence reported in its place,genuinely disordered segment of a protein with folded bromodomains
 NS5A-D2D3,5-fluoroindole,260 ± 110 µM,"¹⁹F relaxation global fit (R₂ + R₁ + CSP + DOSY, one-site model)",not tested (no mutagenesis),genuinely disordered
+"c-Myc bHLHZip monomer, site 402–409",10058-F4,5.3 ± 0.7 µM,"fluorescence polarisation, direct titration","not tested for this compound (the same site's point mutants A401E/E410N were made for 34RH, a later compound)",genuinely disordered; disorder preserved on binding
+"c-Myc bHLHZip monomer, site 402–409",10031-B8,16 ± 4 µM,"FP competition against 10058-F4 (K_obs, derived)",not tested,genuinely disordered
+"c-Myc bHLHZip monomer, site 402–409",10075-G5,24 ± 4 µM,"FP competition against 10058-F4 (K_obs, derived)",not tested,genuinely disordered
+"c-Myc bHLHZip monomer, site 402–409",10009-G9,40 ± 10 µM,"FP competition against 10058-F4 (K_obs, derived)",not tested,genuinely disordered
+"c-Myc bHLHZip monomer, site 366–375",10074-G5,2.8 ± 0.7 µM,"fluorescence polarisation, direct titration",not tested,genuinely disordered
+"c-Myc bHLHZip monomer, site 366–375",10050-C10,0.9 ± 0.3 µM,"FP competition against 10074-G5 (K_obs, derived); run at 20% DMSO because of poor solubility",not tested,genuinely disordered
+"c-Myc bHLHZip monomer, site 375–385",10074-A4,21 ± 2 µM,induced-CD titration on c-Myc370–409,not tested,genuinely disordered
+"AR N-terminal domain (whole, Glu2–Gln556)",SC428,75 ± 29 µM,"surface plasmon resonance, immobilised AR-NTD, 0–100 µM titration (constant sits at the top of the range)","deletions of 1–370, 181–547 and 370–547 each cause partial but not complete loss, so no single site","genuinely disordered, whole domain"
