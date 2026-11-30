@@ -28,9 +28,6 @@ percentage points of the positive arm, which is the whole result: **this filter
 does not distinguish a graded ligandable region from any experimentally evidenced
 disorder region of the same length.**
 
-The control arm is what makes the positive figure interpretable: a filter that
-misses most labelled regions is only interesting if it does not miss everything.
-
 ## Baseline 2 — fourteen apo-side descriptors, each as a ranking score
 
 mean pLDDT, minimum pLDDT, fraction of residues below pLDDT 50, distance in

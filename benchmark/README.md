@@ -47,8 +47,14 @@ them is the bar. They are low bars, which is the point of publishing them.
 
 ## The negatives, and why they are weak
 
-`labels_negative.csv`, when present, holds regions annotated as disordered with
+`labels_negative.csv` holds 358 regions annotated as disordered with
 experimental evidence for which **no** small-molecule interaction is reported.
+It is the descriptor test's own cleaned control arm: DisProt human disorder
+regions with a non-predicted evidence code, deduplicated on (accession, start,
+end), with every region on a protein that carries a positive label removed, so
+no protein appears on both sides. The list is `../descriptor-test/data-rerun/
+control-regions-clean.txt`, which is the reproducible artefact because DisProt's
+`release=current` returns no release identifier and the query cannot be pinned.
 Absence of a report is not evidence of absence, so a hit on this arm is not proof
 of error. `evaluate.py` reports the negative arm separately and never folds it
 into a headline number. Anyone combining the two into one AUC is overstating what
