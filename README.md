@@ -2,8 +2,8 @@
 
 Reference implementation, curated data and analysis scripts for:
 
-> S. B. Thakar and P. N. Ghorpade, *AI-Driven Small-Molecule Discovery against
-> Disordered Cancer Proteins: An Evidence-Graded Assessment* (submitted).
+> S. B. Thakar and P. N. Ghorpade, *An Evidence-Graded Benchmark for Small-Molecule
+> Ligandability of Disordered Cancer Proteins* (submitted).
 
 Everything here is **freely available for non-commercial use**. No new experimental
 data were generated in this work; every measurement in the curated table was published
@@ -27,7 +27,23 @@ data/                     the curated evidence, as released
 examples/
   sample-input.csv        a minimal pocket-detector export in the expected schema
   sample-output.txt       the exact output of the command below, for comparison
+benchmark/                the task, released so a method can be scored against it
+  labels.csv              13 graded labels over 11 proteins, 6 of them Tier A
+  labels_negative.csv     358 evidenced disorder regions, no label-bearing protein
+  evaluate.py             the scorer: retrieval, IoU, rank, bootstrap intervals
+  baselines.md            both baselines of section 3.6, with measured values
+descriptor-test/          the apo-side descriptor test and its November 2026 re-run
 ```
+
+### The PWTP score is a negative control, not a proposed method
+
+`pwtp/` implements the persistence-weighted transient pocket score. The paper does
+**not** offer it as a method and makes no claim that it predicts binding, affinity or
+druggability: it is specified so that the quantity transferred cryptic-pocket
+approaches assume is the operative one can be written down and then bounded. Its
+behaviour is characterised on constructed ensembles only, because no conformational
+ensemble for any target in the evidence table was obtainable. Read it as the control
+it is.
 
 ## Running it
 
