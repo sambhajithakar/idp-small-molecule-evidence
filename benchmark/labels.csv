@@ -18,3 +18,4 @@ P01106,375,385,MYC-site-375,B,"truncation series + intermolecular NOEs to L377, 
 P37840,119,137,aSyn-Cterm,B,"tricyclic antidepressants; CSP map; nests inside aSyn-full"
 P37840,1,40,aSyn-Nterm,B,"PcTS; 15N R2 enhancement confined to N-terminal 40; nests inside aSyn-full"
 P04156,60,67,PrP-OR-minimal,B,"Zn(II)-BnPyP; H/W->A octapeptide mutant tested for cellular PrP levels, not binding; first target outside the original sixteen"
+P18031,367,394,PTP1B-a9prime,B,"MSI-1436; truncations 1-367/1-346 vs 1-394/1-405 place the primary site in 367-394 and V370P/S372P/R373P raise Ki 10-20x, but the mutant readout is inhibitory potency, not binding; eighteenth target and first phosphatase"

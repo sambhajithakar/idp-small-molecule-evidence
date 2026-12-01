@@ -22,12 +22,12 @@ candidate covers at least 50% of it.
 | Control, as originally specified (511 DisProt rows, duplicates in) | 120 / 511 = **23.5%** |
 | **Control, deduplicated with positive proteins removed (358 rows, 192 proteins)** | 89 / 358 = **24.9%** |
 
-Twelve of the nineteen labels have no qualifying disordered segment anywhere in
+Twelve of the twenty labels have no qualifying disordered segment anywhere in
 their AlphaFold model: p27Kip1-D2, alpha-synuclein (all three windows), c-Myc C203,
 NUPR1, hIAPP, the MYC Cys171 window, the three MYC site labels added on 1 December
 2026, and the PrP octapeptide-repeat label added the same day. Those six are the only
 labels in the set mapped to the residue by the primary source, so the filter misses
-every residue-level site in the record. **Fourteen of the nineteen have coverage of
+every residue-level site in the record. **Fourteen of the twenty have coverage of
 exactly zero**, which is the larger count because a label can have zero coverage while
 its chain carries a qualifying segment elsewhere.
 
@@ -182,3 +182,31 @@ aSyn-Cterm, MYC-site-375) it gives q = 0.758, while taking the first label liste
 protein (AR-Tau5, aSyn-full, MYC-C203) gives q = 0.073. Neither reaches the threshold. Scoring a
 method on this arm therefore requires declaring the representatives in advance, and the two
 choices above are given so that a user can do it either way and say which.
+
+## Re-run at n = 20 labels (1 December 2026, second run of the day)
+
+The label set gained `P18031 367-394` (`PTP1B-a9prime`), the second label on a protein the set
+did not already contain, from the reference-list hand-search. Full log:
+`../descriptor-test/11-rerun-n20-results.md`. The run was validated first: the 252 percentile
+values shared with the n = 19 run reproduce to the archived table's four-decimal rounding.
+
+| Arm | Value |
+|---|---|
+| Retrieval, 20 graded labels | **4 / 20 = 20.0%** (AR-Tau5 0.992, Aβ42 0.619, AR-C129 1.000, PTP1B-a9prime 1.000) |
+| Retrieval, 358 control regions | 89 / 358 = **24.9%**, unchanged |
+| Fisher exact, two-sided | **p = 0.792** (it was p = 0.583) — the label rate has moved *towards* the control rate |
+| Labels with exactly zero coverage | **14 of 20** |
+| Sites mapped to the residue by mutagenesis of binding | **0 of 6 retrieved** — PTP1B's site is mapped by truncation and helix-breaking substitutions read out as inhibition, so it is not one of the six |
+| 14 descriptors, n = 19 in the percentile test | nothing survives BH; best **q = 0.232** (mean hydrophobic run length, percentile 0.657) |
+| `dist_to_folded` | mean percentile **0.508**, p = 0.903 — the flattest descriptor in the table |
+| One label per protein | n = 12; **q = 0.833** with the archived representatives, **q = 0.062** taking the first label per protein |
+
+**What a user of this benchmark should take from this run.** The new label **is** retrieved by
+the standard filter, so the filter's apparent miss rate on graded sites was partly an artefact
+of which proteins happened to be in the set; at 20 labels the filter is indistinguishable from
+its own behaviour on unselected evidenced disorder. The corrected q of the leading descriptor
+has now risen at **four** consecutive enlargements — 0.085, 0.104, 0.211, 0.232 — and
+`dist_to_folded`, which carried a striking single-label value in the previous run, is back at
+chance. The one-label-per-protein arm's dependence on the choice of representative has widened
+rather than narrowed, so that arm still cannot be scored without declaring representatives in
+advance.

@@ -4,6 +4,7 @@ t3-07,AR transactivation domain 101-485,BU3-12,0.3 nM apparent (MST),3e-10,MST,1
 t3-09,AR transactivation domain 101-485,masofaniten (EPI-7386),0.8 nM apparent (MST),8e-10,MST,1,0,u,u,1,2,3,0.667
 t3-08,AR transactivation domain 101-485,BU170,1.3 nM apparent (MST),1.3e-9,MST,1,0,u,u,1,2,3,0.667
 t3-32,alpha-synuclein monomer,celastrol,Kd 209.3 nM,2.093e-7,MST,1,0,1,u,1,3,4,0.750
+t3-37,PTP1B C-terminal disordered segment (helix a9' 367-394) in PTP1B 1-405,MSI-1436,Kd 0.3 µM (tighter site of a two-site ITC fit; 3.0 µM for the second site),3.0e-7,ITC,1,0,1,u,1,3,4,0.750
 t3-29,c-Myc bHLHZip site 366-375,10050-C10,0.9 ± 0.3 µM,9e-7,FP competition,0,0,0,0,1,1,5,0.200
 t3-28,c-Myc bHLHZip site 366-375,10074-G5,2.8 ± 0.7 µM,2.8e-6,fluorescence polarisation,1,0,u,1,1,3,4,0.750
 t3-33,alpha-synuclein monomer,sesamin,Kd 3.0 µM,3.0e-6,MST,1,0,1,u,1,3,4,0.750

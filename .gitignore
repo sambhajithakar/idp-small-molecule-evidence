@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# local pre-edit backups, not part of the release
+.bak-*/
