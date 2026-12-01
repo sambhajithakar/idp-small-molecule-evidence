@@ -18,13 +18,17 @@ means "the curated text says this", not "the paper contains this".
 
 Two readings of the rubric are reported side by side, because they differ:
 
-  published  — §2.1 as printed: residue-level binding information from NMR (CSP /
-               HSQC titration / PRE) OR site-directed mutagenesis abolishing
-               binding, with §2.1's pH clause demoting an entry that reports no pH
-               control unless binding is independently confirmed.
+  published  — the map-alone reading, which is the rule §2.1 printed before the
+               1 December 2026 correction: residue-level binding information from
+               NMR (CSP / HSQC titration / PRE) OR site-directed mutagenesis
+               abolishing binding, with §2.1's pH clause demoting an entry that
+               reports no pH control unless binding is independently confirmed.
+               The field keeps its name so that earlier outputs stay comparable.
   applied    — the rule the grading actually used, recorded verbatim at the head of
                `out/decisions.json`: "Tier A = residue-level localisation confirmed
-               by mutagenesis or a complex structure."
+               by mutagenesis or a complex structure." Since 1 December 2026 this
+               is also the rule §2.1 prints, so the two readings now differ only as
+               a record of what the map-alone rule would have moved.
 
 Where the two disagree the pair is flagged `RUBRIC-MISMATCH`. That flag is a
 reason to fix the printed rubric or to state the stricter rule, never a licence to
@@ -169,11 +173,12 @@ def main():
             "; ".join(o["missing_for_applied_rule"]) or "nothing"))
     mism = [o for o in out if o["rubric_mismatch"]]
     L.append("\n## Pairs where the printed rubric and the applied rule disagree: %d\n" % len(mism))
-    L.append("Every one of these is a **documentation defect in the printed rubric**, not a pair to "
-             "promote: the printed Tier A cell makes a residue-level NMR map sufficient on its own "
-             "(subject to the pH clause), while the grading required that map to be confirmed by "
-             "mutagenesis of binding or by a structure of the complex. Promotion needs evidence we "
-             "did not have, never a re-reading of our own rubric.\n")
+    L.append("Every one of these is a record of what a **map-alone** Tier A rule would have moved, "
+             "not a pair to promote. That rule \u2014 a residue-level NMR map sufficient on its own, "
+             "subject to the pH clause \u2014 is the one \u00a72.1 printed until 1 December 2026, when the "
+             "printed cell was corrected to the rule the grading had always applied: the map must be "
+             "confirmed by mutagenesis of binding or by a structure of the complex. Promotion needs "
+             "evidence we did not have, never a re-reading of our own rubric.\n")
     for o in mism:
         L.append("- **row %d, %s + %s (ref %s)** — graded %s. Published rubric would make it A; the "
                  "applied rule keeps it B. Missing for the applied rule: %s." % (

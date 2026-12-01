@@ -148,8 +148,8 @@
  },
  {
   "row": 7,
-  "target": "p53 TAD",
-  "ligand": "Chem Sci 2021 compound set",
+  "target": "p53 TAD1, residues 1–39 — stub row read in full December 2026",
+  "ligand": "PKUMDL-RH-1047, PKUMDL-RH-1050",
   "ref": "19",
   "tier_as_graded": "B",
   "items": {
@@ -159,7 +159,10 @@
    },
    "mutagenesis_present": {
     "present": false,
-    "matched": null
+    "matched": [
+     "[Nn]o mutagenesis (anywhere|and no|,|\\.)",
+     "No mutagenesis and no"
+    ]
    },
    "mutagenesis_reads_binding": {
     "present": false,
@@ -175,7 +178,10 @@
    },
    "ph_control": {
     "present": false,
-    "matched": null
+    "matched": [
+     "pH: *no\\b",
+     "pH: no"
+    ]
    }
   },
   "tier_a_under_published_rubric": false,
@@ -822,7 +828,7 @@
   "row": 26,
   "target": "c-Myc bHLHZip site 1, residues 402–409 (YILSVQAE) — added November 2026",
   "ligand": "10058-F4, 10009-G9, 10075-G5, 10031-B8 (four of the seven or",
-  "ref": "83",
+  "ref": "83,108",
   "tier_as_graded": "B",
   "items": {
    "residue_map": {
@@ -833,10 +839,10 @@
     ]
    },
    "mutagenesis_present": {
-    "present": false,
+    "present": true,
     "matched": [
-     "[Nn]o mutagenesis (anywhere|and no|,|\\.)",
-     "No mutagenesis and no"
+     "mutagenesis",
+     "mutagenesis"
     ]
    },
    "mutagenesis_reads_binding": {
@@ -847,7 +853,7 @@
     "present": false,
     "matched": [
      "no complex structure",
-     "no complex structure"
+     "No complex structure"
     ]
    },
    "specificity_control": {
@@ -866,7 +872,7 @@
   "tier_a_under_applied_rule": false,
   "rubric_mismatch": true,
   "missing_for_applied_rule": [
-   "any mutagenesis at the mapped residues",
+   "a binding readout for the mutant (the one present reads activity/potency)",
    "an atomic model of the complex"
   ],
   "pointers_in_the_curated_text": []
@@ -875,7 +881,7 @@
   "row": 27,
   "target": "c-Myc bHLHZip site 2, residues 366–375 — added November 2026",
   "ligand": "10074-G5, 10050-C10",
-  "ref": "83",
+  "ref": "83,108",
   "tier_as_graded": "B",
   "items": {
    "residue_map": {
@@ -883,10 +889,10 @@
     "matched": null
    },
    "mutagenesis_present": {
-    "present": false,
+    "present": true,
     "matched": [
-     "[Nn]o mutagenesis\\b",
-     "No mutagenesis"
+     "mutagenesis",
+     "mutagenesis"
     ]
    },
    "mutagenesis_reads_binding": {
@@ -897,7 +903,7 @@
     "present": false,
     "matched": [
      "no complex structure",
-     "no complex structure"
+     "No complex structure"
     ]
    },
    "specificity_control": {
