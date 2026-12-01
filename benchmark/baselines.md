@@ -16,13 +16,20 @@ candidate covers at least 50% of it.
 
 | Arm | Retrieved at >= 0.5 |
 |---|---|
-| The 13 graded labels | **3 / 13 = 23.1%** (AR Tau-5, Abeta42, AR Cys129 window) |
+| The 13 graded labels (30 Nov 2026) | 3 / 13 = 23.1% (AR Tau-5, Abeta42, AR Cys129 window) |
+| **The 18 graded labels (1 Dec 2026, current set)** | **3 / 18 = 16.7%** - the same three |
+| **The five site labels added on 1 Dec** | **0 / 5. Coverage is exactly zero for all five.** |
 | Control, as originally specified (511 DisProt rows, duplicates in) | 120 / 511 = **23.5%** |
 | **Control, deduplicated with positive proteins removed (358 rows, 192 proteins)** | 89 / 358 = **24.9%** |
 
-Six of the thirteen labels have no qualifying disordered segment anywhere in their
-AlphaFold model: p27Kip1-D2, alpha-synuclein, c-Myc C203, NUPR1, hIAPP and the MYC
-Cys171 window. So the filter is not merely imprecise on this task; for nearly half
+Eleven of the eighteen labels have no qualifying disordered segment anywhere in
+their AlphaFold model: p27Kip1-D2, alpha-synuclein, c-Myc C203, NUPR1, hIAPP, the
+MYC Cys171 window, and all five of the sites added on 1 December 2026. Those five
+are the only labels in the set mapped to the residue by the primary source, so the
+filter now misses every residue-level site in the record. The label rate, 16.7%, is
+numerically below the 24.9% control rate, but the difference is not resolvable at
+this size (Fisher exact, two-sided, p = 0.58): the claim is *no better than*
+annotated disorder, not worse. So the filter is not merely imprecise on this task; for nearly half
 the labels it returns nothing to score. The two control arms are within 1.4
 percentage points of the positive arm, which is the whole result: **this filter
 does not distinguish a graded ligandable region from any experimentally evidenced
@@ -42,7 +49,9 @@ then the percentiles are tested against Uniform(0,1) by a 20,000-draw two-sided
 permutation test, with a 10,000-resample bootstrap interval on the mean
 percentile and Benjamini-Hochberg across the fourteen.
 
-Tau is dropped: at 758 residues its clean pool holds 7 regions. **n = 12 labels.**
+Tau is dropped: at 758 residues its clean pool holds 7 regions.
+
+### As published, n = 12 labels (30 November 2026)
 
 | Descriptor | mean percentile | 95% CI | p | q (BH) |
 |---|---|---|---|---|
@@ -75,7 +84,62 @@ at all) and p27Kip1-D2 (0.174). A method that beats this baseline should say
 whether it beats it on the long disordered segments, on the short structured ones,
 or on both.
 
-Full numbers, per-label values and the integrity gates: `../descriptor-test/08-rerun-n13-results.md`.
+### Re-run at n = 17 labels (1 December 2026)
+
+Five labels added, same control arm, same definitions, permutation seed 20261201.
+AlphaFold DB model version 6 for all 203 models, 0 fetch errors, control list
+FNV-1a `93e1b130` matching the released file byte for byte.
+
+| Descriptor | mean percentile | 95% CI | p | q (BH) |
+|---|---|---|---|---|
+| mean hydrophobic run length | 0.686 | 0.534-0.825 | 0.0074 | 0.104 |
+| minimum pLDDT | 0.647 | 0.509-0.775 | 0.0334 | 0.173 |
+| mean pLDDT | 0.639 | 0.484-0.778 | 0.0446 | 0.173 |
+| fraction below pLDDT 50 | 0.364 | 0.234-0.512 | 0.0496 | 0.173 |
+| fraction hydrophobic | 0.615 | 0.459-0.768 | 0.102 | 0.286 |
+| fraction aromatic | 0.588 | 0.461-0.712 | 0.209 | 0.456 |
+| max hydrophobic fraction, 12-mer | 0.584 | 0.438-0.732 | 0.228 | 0.456 |
+| fraction of charged residues | 0.429 | 0.303-0.561 | 0.311 | 0.544 |
+| fraction proline | 0.558 | 0.403-0.703 | 0.409 | 0.636 |
+| distance to nearest pLDDT >= 70 | 0.456 | 0.352-0.577 | 0.530 | 0.657 |
+| fraction polar | 0.457 | 0.318-0.603 | 0.540 | 0.657 |
+| net charge per residue | 0.537 | 0.406-0.664 | 0.610 | 0.657 |
+| Shannon entropy | 0.464 | 0.331-0.594 | 0.610 | 0.657 |
+| fraction glycine | 0.518 | 0.374-0.657 | 0.806 | 0.806 |
+
+**Nothing survives correction at n = 17 either, and the two statements the n = 12
+table made about itself both fail.**
+
+1. The projection that the rank-1 threshold would clear at n = 14 is refuted. Five
+   labels were added and the leading descriptor **weakened**: 0.686 against 0.724,
+   with q rising to 0.104 (0.085 on this run's own twelve-label arm, so the
+   comparison is not a seed artefact; the mean percentile reproduces to four
+   decimals).
+2. The charge direction collapses: fraction charged moves from 0.295 to 0.429, q
+   from 0.094 to 0.544. **It is withdrawn.**
+
+The pLDDT descriptors do move off the null here, in the direction that the graded
+regions are modelled *more* confidently than length-matched evidenced disorder
+(minimum pLDDT 0.647, raw p = 0.033). Three arms say why that is not reportable as
+a result:
+
+| Arm | n | leading descriptor | mean percentile | q |
+|---|---|---|---|---|
+| the twelve published labels | 12 | mean hydrophobic run length | 0.724 | 0.085 |
+| the five new sites alone | 5 | minimum pLDDT | 0.916 | 0.003 |
+| **one label per protein** | 10 | fraction of charged residues | 0.390 | 0.757 |
+
+The five-site arm is extreme - minimum pLDDT at the 92nd percentile of its own
+length-matched pools - but three of the five are sites in one domain of one protein
+and the other two are in one protein, so it carries two independent proteins. And
+restricting the whole set to one label per protein leaves **nothing at all**, best
+q 0.757. The movement is reported, the confound is named, and no claim is made from
+it. Treat it as a hypothesis with two proteins behind it: that the engaged *sites*
+inside a ligandable disordered region are modelled more confidently than the region
+containing them.
+
+Full numbers, per-label values and the integrity gates: `../descriptor-test/08-rerun-n13-results.md`
+for the n = 12 run and `../descriptor-test/09-rerun-n17-results.md` for this one.
 
 ## How to report a score against these
 

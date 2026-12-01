@@ -12,3 +12,8 @@ Q91XB0,167,178,TREX1-a7a8,A,crystallographic; mouse TREX1
 P10997,34,70,hIAPP-mature,A,"YX-I-1, EGCG; S20G inside the mapped segment"
 P01106,161,181,MYC-C171,A,"EN4 series; disorder at C171 is predicted, not measured"
 P10275,119,139,AR-C129,B,ARTADI two-step; adduct localised to C129
+P01106,402,409,MYC-site-402,B,"2009 FP/CD series; nests inside MYC bHLHZip; no mutagenesis"
+P01106,366,375,MYC-site-366,B,"10074-G5 displacement + CD on c-Myc363-381; nests inside MYC bHLHZip"
+P01106,375,385,MYC-site-375,B,"truncation series + intermolecular NOEs to L377, I381, L384"
+P37840,119,137,aSyn-Cterm,B,"tricyclic antidepressants; CSP map; nests inside aSyn-full"
+P37840,1,40,aSyn-Nterm,B,"PcTS; 15N R2 enhancement confined to N-terminal 40; nests inside aSyn-full"
