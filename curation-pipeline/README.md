@@ -67,3 +67,28 @@ records this under `access_notes`, with the DOI of each.
 own markdown tables, so the dataset other groups cite cannot drift from the paper. Run it
 with `MANUSCRIPT_MD` pointing at the manuscript markdown. Before this script existed the
 published table had fallen eight rows and fourteen graded pairs behind the manuscript.
+
+## The Tier A gap report, 1 December 2026
+
+`tier_gap.py` reads Table 1 from `$MANUSCRIPT_MD` and prints, for **every pair not already Tier A**,
+which rubric items are present and which are absent: a residue-level map, mutagenesis, whether that
+mutagenesis reads out *binding* rather than a cellular phenotype or a potency, a complex model, a
+specificity control, and a pH control. The item patterns live in `config/tier_gap_rules.json`, each
+with a denial group so that a bare keyword match cannot stand in for the item.
+
+```
+MANUSCRIPT_MD=../../manuscript/manuscript-v3-submission.md python3 tier_gap.py
+```
+
+Outputs `out/tier-gap.md` and `out/tier-gap.json`. It reported 25 pairs below Tier A.
+
+**It assigns no tier and it never decides that a pair may be promoted.** As with the rest of the
+pipeline, the judged step stays with a reader: a script cannot tell whether a mutagenesis result is
+a loss of binding or a loss of a cellular phenotype, and that distinction is exactly what separates
+Tier A from Tier B here. The script's job is to make the gap explicit per pair so that the reading
+is directed rather than exhaustive.
+
+The report also prints a section where the **printed** §2.1 Tier A rule and the **applied** rule
+recorded in `out/decisions.json` disagree. Every pair listed there is a **documentation defect, not a
+pair to promote**; the paper resolves the conflict in favour of the stricter applied rule and names
+the affected pairs in Supporting Information Section S19.

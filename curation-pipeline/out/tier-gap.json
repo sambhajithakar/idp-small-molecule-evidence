@@ -1,0 +1,1239 @@
+[
+ {
+  "row": 3,
+  "target": "AR activation domain (Tau-5)",
+  "ligand": "EPI-001 and its four stereoisomers; EPI-7170; compound 1aa",
+  "ref": "10, 14, 15,16, 33",
+  "tier_as_graded": "B, confirmed",
+  "items": {
+   "residue_map": {
+    "present": false,
+    "matched": [
+     "[Nn]o residue.level (map|site)",
+     "No residue-level site"
+    ]
+   },
+   "mutagenesis_present": {
+    "present": false,
+    "matched": [
+     "[Nn]o mutagenesis\\b",
+     "no mutagenesis"
+    ]
+   },
+   "mutagenesis_reads_binding": {
+    "present": false,
+    "matched": null
+   },
+   "complex_model": {
+    "present": false,
+    "matched": null
+   },
+   "specificity_control": {
+    "present": false,
+    "matched": [
+     "[Nn]o stereoselectivity",
+     "No stereoselectivity"
+    ]
+   },
+   "ph_control": {
+    "present": false,
+    "matched": [
+     "pH: *no\\b",
+     "pH: no"
+    ]
+   }
+  },
+  "tier_a_under_published_rubric": false,
+  "tier_a_under_applied_rule": false,
+  "rubric_mismatch": false,
+  "missing_for_applied_rule": [
+   "residue-level map"
+  ],
+  "pointers_in_the_curated_text": []
+ },
+ {
+  "row": 4,
+  "target": "AR-NTD-AF1 (same target, new compound)",
+  "ligand": "K53 (rationally designed from metastable conformation 6 of T",
+  "ref": "10",
+  "tier_as_graded": "B, strong",
+  "items": {
+   "residue_map": {
+    "present": false,
+    "matched": [
+     "[Nn]o residue.level (map|site)",
+     "No residue-level map"
+    ]
+   },
+   "mutagenesis_present": {
+    "present": false,
+    "matched": [
+     "[Nn]o mutagenesis\\b",
+     "no mutagenesis"
+    ]
+   },
+   "mutagenesis_reads_binding": {
+    "present": false,
+    "matched": null
+   },
+   "complex_model": {
+    "present": false,
+    "matched": null
+   },
+   "specificity_control": {
+    "present": true,
+    "matched": [
+     "but not (with|of|on) the",
+     "but not with the"
+    ]
+   },
+   "ph_control": {
+    "present": false,
+    "matched": [
+     "pH: *no\\b",
+     "pH: no"
+    ]
+   }
+  },
+  "tier_a_under_published_rubric": false,
+  "tier_a_under_applied_rule": false,
+  "rubric_mismatch": false,
+  "missing_for_applied_rule": [
+   "residue-level map"
+  ],
+  "pointers_in_the_curated_text": []
+ },
+ {
+  "row": 5,
+  "target": "α-synuclein",
+  "ligand": "fasudil; ligands from iterative learning",
+  "ref": "11, 17, 18",
+  "tier_as_graded": "B",
+  "items": {
+   "residue_map": {
+    "present": false,
+    "matched": null
+   },
+   "mutagenesis_present": {
+    "present": false,
+    "matched": null
+   },
+   "mutagenesis_reads_binding": {
+    "present": false,
+    "matched": null
+   },
+   "complex_model": {
+    "present": false,
+    "matched": null
+   },
+   "specificity_control": {
+    "present": false,
+    "matched": null
+   },
+   "ph_control": {
+    "present": true,
+    "matched": [
+     "pH: n/a",
+     "pH: n/a"
+    ]
+   }
+  },
+  "tier_a_under_published_rubric": false,
+  "tier_a_under_applied_rule": false,
+  "rubric_mismatch": false,
+  "missing_for_applied_rule": [
+   "residue-level map"
+  ],
+  "pointers_in_the_curated_text": []
+ },
+ {
+  "row": 7,
+  "target": "p53 TAD",
+  "ligand": "Chem Sci 2021 compound set",
+  "ref": "19",
+  "tier_as_graded": "B",
+  "items": {
+   "residue_map": {
+    "present": false,
+    "matched": null
+   },
+   "mutagenesis_present": {
+    "present": false,
+    "matched": null
+   },
+   "mutagenesis_reads_binding": {
+    "present": false,
+    "matched": null
+   },
+   "complex_model": {
+    "present": false,
+    "matched": null
+   },
+   "specificity_control": {
+    "present": false,
+    "matched": null
+   },
+   "ph_control": {
+    "present": false,
+    "matched": null
+   }
+  },
+  "tier_a_under_published_rubric": false,
+  "tier_a_under_applied_rule": false,
+  "rubric_mismatch": false,
+  "missing_for_applied_rule": [
+   "residue-level map"
+  ],
+  "pointers_in_the_curated_text": []
+ },
+ {
+  "row": 8,
+  "target": "NUPR1",
+  "ligand": "ZZW-115, trifluoperazine",
+  "ref": "20,21",
+  "tier_as_graded": "B",
+  "items": {
+   "residue_map": {
+    "present": false,
+    "matched": null
+   },
+   "mutagenesis_present": {
+    "present": false,
+    "matched": null
+   },
+   "mutagenesis_reads_binding": {
+    "present": false,
+    "matched": null
+   },
+   "complex_model": {
+    "present": false,
+    "matched": null
+   },
+   "specificity_control": {
+    "present": false,
+    "matched": null
+   },
+   "ph_control": {
+    "present": false,
+    "matched": null
+   }
+  },
+  "tier_a_under_published_rubric": false,
+  "tier_a_under_applied_rule": false,
+  "rubric_mismatch": false,
+  "missing_for_applied_rule": [
+   "residue-level map"
+  ],
+  "pointers_in_the_curated_text": []
+ },
+ {
+  "row": 9,
+  "target": "NUPR1 hot-spot regions (S31-LAHS-35 and L66-VTKL-70, around Ala33 and Thr68) — added Novem",
+  "ligand": "three organosilicon (silyl) compounds, C1, C2, C3",
+  "ref": "86",
+  "tier_as_graded": "B",
+  "items": {
+   "residue_map": {
+    "present": true,
+    "matched": [
+     "chemical.shift (changes|perturbation|map|mapping)",
+     "chemical-shift changes"
+    ]
+   },
+   "mutagenesis_present": {
+    "present": false,
+    "matched": [
+     "[Nn]o mutagenesis (anywhere|and no|,|\\.)",
+     "no mutagenesis and no"
+    ]
+   },
+   "mutagenesis_reads_binding": {
+    "present": false,
+    "matched": null
+   },
+   "complex_model": {
+    "present": false,
+    "matched": [
+     "no complex structure",
+     "no complex structure"
+    ]
+   },
+   "specificity_control": {
+    "present": true,
+    "matched": [
+     "internal site.specificity control",
+     "internal site-specificity control"
+    ]
+   },
+   "ph_control": {
+    "present": false,
+    "matched": [
+     "pH: *no\\b",
+     "pH: no"
+    ]
+   }
+  },
+  "tier_a_under_published_rubric": false,
+  "tier_a_under_applied_rule": false,
+  "rubric_mismatch": false,
+  "missing_for_applied_rule": [
+   "any mutagenesis at the mapped residues",
+   "an atomic model of the complex"
+  ],
+  "pointers_in_the_curated_text": []
+ },
+ {
+  "row": 12,
+  "target": "Amyloid-β 42 monomer",
+  "ligand": "multiple",
+  "ref": "24,25",
+  "tier_as_graded": "B, treat separately",
+  "items": {
+   "residue_map": {
+    "present": false,
+    "matched": null
+   },
+   "mutagenesis_present": {
+    "present": false,
+    "matched": null
+   },
+   "mutagenesis_reads_binding": {
+    "present": false,
+    "matched": null
+   },
+   "complex_model": {
+    "present": false,
+    "matched": null
+   },
+   "specificity_control": {
+    "present": false,
+    "matched": null
+   },
+   "ph_control": {
+    "present": false,
+    "matched": null
+   }
+  },
+  "tier_a_under_published_rubric": false,
+  "tier_a_under_applied_rule": false,
+  "rubric_mismatch": false,
+  "missing_for_applied_rule": [
+   "residue-level map"
+  ],
+  "pointers_in_the_curated_text": []
+ },
+ {
+  "row": 13,
+  "target": "Tau monomer",
+  "ligand": "several reported",
+  "ref": "26",
+  "tier_as_graded": "B, unverified",
+  "items": {
+   "residue_map": {
+    "present": false,
+    "matched": [
+     "residue maps? not verified",
+     "residue maps not verified"
+    ]
+   },
+   "mutagenesis_present": {
+    "present": false,
+    "matched": null
+   },
+   "mutagenesis_reads_binding": {
+    "present": false,
+    "matched": null
+   },
+   "complex_model": {
+    "present": false,
+    "matched": null
+   },
+   "specificity_control": {
+    "present": false,
+    "matched": null
+   },
+   "ph_control": {
+    "present": false,
+    "matched": null
+   }
+  },
+  "tier_a_under_published_rubric": false,
+  "tier_a_under_applied_rule": false,
+  "rubric_mismatch": false,
+  "missing_for_applied_rule": [
+   "residue-level map"
+  ],
+  "pointers_in_the_curated_text": [
+   "not verified from full text"
+  ]
+ },
+ {
+  "row": 14,
+  "target": "NS5A-D2D3 (hepatitis C virus NS5A, disordered domains 2–3)",
+  "ligand": "5-fluoroindole (fragment)",
+  "ref": "41",
+  "tier_as_graded": "B",
+  "items": {
+   "residue_map": {
+    "present": false,
+    "matched": [
+     "[Nn]o residue.level (map|site)",
+     "no residue-level map"
+    ]
+   },
+   "mutagenesis_present": {
+    "present": false,
+    "matched": [
+     "[Nn]o mutagenesis\\b",
+     "no mutagenesis"
+    ]
+   },
+   "mutagenesis_reads_binding": {
+    "present": false,
+    "matched": null
+   },
+   "complex_model": {
+    "present": false,
+    "matched": null
+   },
+   "specificity_control": {
+    "present": false,
+    "matched": null
+   },
+   "ph_control": {
+    "present": false,
+    "matched": [
+     "pH: *no\\b",
+     "pH: no"
+    ]
+   }
+  },
+  "tier_a_under_published_rubric": false,
+  "tier_a_under_applied_rule": false,
+  "rubric_mismatch": false,
+  "missing_for_applied_rule": [
+   "residue-level map"
+  ],
+  "pointers_in_the_curated_text": []
+ },
+ {
+  "row": 16,
+  "target": "BRD4 phospho-IDR (phosphorylation-dependent interaction domain, PDID, containing the N-ter",
+  "ligand": "compound 14 (bis-indolyl thiazole); methoxy analogue 90",
+  "ref": "76, 77",
+  "tier_as_graded": "B",
+  "items": {
+   "residue_map": {
+    "present": false,
+    "matched": [
+     "[Nn]o residue.level (map|site)",
+     "No residue-level map"
+    ]
+   },
+   "mutagenesis_present": {
+    "present": false,
+    "matched": [
+     "[Nn]o mutagenesis\\b",
+     "No mutagenesis"
+    ]
+   },
+   "mutagenesis_reads_binding": {
+    "present": false,
+    "matched": null
+   },
+   "complex_model": {
+    "present": false,
+    "matched": null
+   },
+   "specificity_control": {
+    "present": true,
+    "matched": [
+     "discriminating control",
+     "discriminating control"
+    ]
+   },
+   "ph_control": {
+    "present": false,
+    "matched": [
+     "pH: *no\\b",
+     "pH: no"
+    ]
+   }
+  },
+  "tier_a_under_published_rubric": false,
+  "tier_a_under_applied_rule": false,
+  "rubric_mismatch": false,
+  "missing_for_applied_rule": [
+   "residue-level map"
+  ],
+  "pointers_in_the_curated_text": []
+ },
+ {
+  "row": 18,
+  "target": "AR transactivation domain (AR101-485, AF-1 within it) — added November 2026",
+  "ligand": "BU3-12, BU170, masofaniten (EPI-7386)",
+  "ref": "82",
+  "tier_as_graded": "B, strong",
+  "items": {
+   "residue_map": {
+    "present": true,
+    "matched": [
+     "chemical.shift (changes|perturbation|map|mapping)",
+     "chemical-shift map"
+    ]
+   },
+   "mutagenesis_present": {
+    "present": false,
+    "matched": [
+     "[Nn]o mutagenesis\\b",
+     "no mutagenesis"
+    ]
+   },
+   "mutagenesis_reads_binding": {
+    "present": false,
+    "matched": null
+   },
+   "complex_model": {
+    "present": false,
+    "matched": null
+   },
+   "specificity_control": {
+    "present": true,
+    "matched": [
+     "DMSO control showing only the unmodified peptide",
+     "DMSO control showing only the unmodified peptide"
+    ]
+   },
+   "ph_control": {
+    "present": false,
+    "matched": [
+     "pH: *no\\b",
+     "pH: no"
+    ]
+   }
+  },
+  "tier_a_under_published_rubric": false,
+  "tier_a_under_applied_rule": false,
+  "rubric_mismatch": false,
+  "missing_for_applied_rule": [
+   "any mutagenesis at the mapped residues",
+   "an atomic model of the complex"
+  ],
+  "pointers_in_the_curated_text": []
+ },
+ {
+  "row": 20,
+  "target": "α-synuclein, membrane-bound state — added November 2026",
+  "ligand": "UCB0599 (racemate; the clinical candidate is the purified en",
+  "ref": "87",
+  "tier_as_graded": "B",
+  "items": {
+   "residue_map": {
+    "present": true,
+    "matched": [
+     "HSQC titration",
+     "HSQC titration"
+    ]
+   },
+   "mutagenesis_present": {
+    "present": false,
+    "matched": null
+   },
+   "mutagenesis_reads_binding": {
+    "present": false,
+    "matched": null
+   },
+   "complex_model": {
+    "present": false,
+    "matched": null
+   },
+   "specificity_control": {
+    "present": false,
+    "matched": null
+   },
+   "ph_control": {
+    "present": false,
+    "matched": [
+     "pH: *no\\b",
+     "pH: no"
+    ]
+   }
+  },
+  "tier_a_under_published_rubric": false,
+  "tier_a_under_applied_rule": false,
+  "rubric_mismatch": false,
+  "missing_for_applied_rule": [
+   "any mutagenesis at the mapped residues",
+   "an atomic model of the complex"
+  ],
+  "pointers_in_the_curated_text": []
+ },
+ {
+  "row": 21,
+  "target": "α-synuclein C-terminal construct — added November 2026",
+  "ligand": "fasudil, with and without Ca²⁺",
+  "ref": "88",
+  "tier_as_graded": "B",
+  "items": {
+   "residue_map": {
+    "present": true,
+    "matched": [
+     "\\bCSP (map|at|,)",
+     "CSP map"
+    ]
+   },
+   "mutagenesis_present": {
+    "present": false,
+    "matched": [
+     "[Mm]utagenesis is cited from earlier work, not performed here",
+     "Mutagenesis is cited from earlier work, not performed here"
+    ]
+   },
+   "mutagenesis_reads_binding": {
+    "present": false,
+    "matched": null
+   },
+   "complex_model": {
+    "present": false,
+    "matched": null
+   },
+   "specificity_control": {
+    "present": false,
+    "matched": null
+   },
+   "ph_control": {
+    "present": false,
+    "matched": [
+     "pH: *no\\b",
+     "pH: no"
+    ]
+   }
+  },
+  "tier_a_under_published_rubric": false,
+  "tier_a_under_applied_rule": false,
+  "rubric_mismatch": false,
+  "missing_for_applied_rule": [
+   "any mutagenesis at the mapped residues",
+   "an atomic model of the complex"
+  ],
+  "pointers_in_the_curated_text": [
+   "Mutagenesis is cited from earlier work, not performed here || pH: no pH control; ionic competition is itself the control, and it is the only"
+  ]
+ },
+ {
+  "row": 22,
+  "target": "α-synuclein, full-length monomer — added November 2026",
+  "ligand": "iminosugar 3 (dual glucocerebrosidase chaperone)",
+  "ref": "89",
+  "tier_as_graded": "B",
+  "items": {
+   "residue_map": {
+    "present": false,
+    "matched": [
+     "reports no assigned residue list",
+     "reports no assigned residue list"
+    ]
+   },
+   "mutagenesis_present": {
+    "present": false,
+    "matched": [
+     "the mutagenesis in it is on [a-z]",
+     "the mutagenesis in it is on g"
+    ]
+   },
+   "mutagenesis_reads_binding": {
+    "present": false,
+    "matched": null
+   },
+   "complex_model": {
+    "present": false,
+    "matched": null
+   },
+   "specificity_control": {
+    "present": false,
+    "matched": null
+   },
+   "ph_control": {
+    "present": false,
+    "matched": null
+   }
+  },
+  "tier_a_under_published_rubric": false,
+  "tier_a_under_applied_rule": false,
+  "rubric_mismatch": false,
+  "missing_for_applied_rule": [
+   "residue-level map"
+  ],
+  "pointers_in_the_curated_text": []
+ },
+ {
+  "row": 23,
+  "target": "α-synuclein, solution (monomer to oligomer) — added December 2026; this entry was abstract",
+  "ligand": "phthalocyanine tetrasulfonate (PcTS)",
+  "ref": "92",
+  "tier_as_graded": "B",
+  "items": {
+   "residue_map": {
+    "present": false,
+    "matched": [
+     "[Rr]egion.level, not residue.level",
+     "Region-level, not residue-level"
+    ]
+   },
+   "mutagenesis_present": {
+    "present": false,
+    "matched": [
+     "[Nn]o mutagenesis (anywhere|and no|,|\\.)",
+     "No mutagenesis anywhere"
+    ]
+   },
+   "mutagenesis_reads_binding": {
+    "present": false,
+    "matched": null
+   },
+   "complex_model": {
+    "present": false,
+    "matched": null
+   },
+   "specificity_control": {
+    "present": false,
+    "matched": null
+   },
+   "ph_control": {
+    "present": true,
+    "matched": [
+     "pH: *(yes|CONTROLLED|REPORTED)",
+     "pH: yes"
+    ]
+   }
+  },
+  "tier_a_under_published_rubric": false,
+  "tier_a_under_applied_rule": false,
+  "rubric_mismatch": false,
+  "missing_for_applied_rule": [
+   "residue-level map"
+  ],
+  "pointers_in_the_curated_text": [
+   "assignment is credited to earlier work, so it is inherited — and ¹⁵N R₂ rates rise across the N-terminal 40 residues with almost no effect o",
+   "in Supporting Information we were not supplied"
+  ]
+ },
+ {
+  "row": 24,
+  "target": "α-synuclein, full-length monomer (N-terminus and NAC) — added December 2026; abstract-leve",
+  "ligand": "celastrol",
+  "ref": "95",
+  "tier_as_graded": "B",
+  "items": {
+   "residue_map": {
+    "present": false,
+    "matched": [
+     "so this is not a localised site",
+     "so this is not a localised site"
+    ]
+   },
+   "mutagenesis_present": {
+    "present": false,
+    "matched": [
+     "[Nn]o mutagenesis (anywhere|and no|,|\\.)",
+     "no mutagenesis anywhere"
+    ]
+   },
+   "mutagenesis_reads_binding": {
+    "present": false,
+    "matched": null
+   },
+   "complex_model": {
+    "present": false,
+    "matched": null
+   },
+   "specificity_control": {
+    "present": false,
+    "matched": null
+   },
+   "ph_control": {
+    "present": false,
+    "matched": null
+   }
+  },
+  "tier_a_under_published_rubric": false,
+  "tier_a_under_applied_rule": false,
+  "rubric_mismatch": false,
+  "missing_for_applied_rule": [
+   "residue-level map"
+  ],
+  "pointers_in_the_curated_text": [
+   "Assignment inherited from BMRB 19337; no mutagenesis anywhere in the paper; the docking that accompanies it used a micelle-bound structure w"
+  ]
+ },
+ {
+  "row": 25,
+  "target": "α-synuclein C-terminal domain, around residues 119–137 — added December 2026; named in §3.",
+  "ligand": "imipramine, amitriptyline, doxepin",
+  "ref": "103",
+  "tier_as_graded": "B",
+  "items": {
+   "residue_map": {
+    "present": true,
+    "matched": [
+     "\\bCSP (map|at|,)",
+     "CSP map"
+    ]
+   },
+   "mutagenesis_present": {
+    "present": false,
+    "matched": [
+     "[Nn]o mutagenesis\\b",
+     "No mutagenesis"
+    ]
+   },
+   "mutagenesis_reads_binding": {
+    "present": false,
+    "matched": null
+   },
+   "complex_model": {
+    "present": false,
+    "matched": null
+   },
+   "specificity_control": {
+    "present": false,
+    "matched": null
+   },
+   "ph_control": {
+    "present": true,
+    "matched": [
+     "pH: *(yes|CONTROLLED|REPORTED)",
+     "pH: yes"
+    ]
+   }
+  },
+  "tier_a_under_published_rubric": true,
+  "tier_a_under_applied_rule": false,
+  "rubric_mismatch": true,
+  "missing_for_applied_rule": [
+   "any mutagenesis at the mapped residues",
+   "an atomic model of the complex"
+  ],
+  "pointers_in_the_curated_text": [
+   "the Tyr→Ala result quoted is another group's"
+  ]
+ },
+ {
+  "row": 26,
+  "target": "c-Myc bHLHZip site 1, residues 402–409 (YILSVQAE) — added November 2026",
+  "ligand": "10058-F4, 10009-G9, 10075-G5, 10031-B8 (four of the seven or",
+  "ref": "83",
+  "tier_as_graded": "B",
+  "items": {
+   "residue_map": {
+    "present": true,
+    "matched": [
+     "chemical.shift (changes|perturbation|map|mapping)",
+     "chemical-shift map"
+    ]
+   },
+   "mutagenesis_present": {
+    "present": false,
+    "matched": [
+     "[Nn]o mutagenesis (anywhere|and no|,|\\.)",
+     "No mutagenesis and no"
+    ]
+   },
+   "mutagenesis_reads_binding": {
+    "present": false,
+    "matched": null
+   },
+   "complex_model": {
+    "present": false,
+    "matched": [
+     "no complex structure",
+     "no complex structure"
+    ]
+   },
+   "specificity_control": {
+    "present": false,
+    "matched": null
+   },
+   "ph_control": {
+    "present": true,
+    "matched": [
+     "pH: *(yes|CONTROLLED|REPORTED)",
+     "pH: yes"
+    ]
+   }
+  },
+  "tier_a_under_published_rubric": true,
+  "tier_a_under_applied_rule": false,
+  "rubric_mismatch": true,
+  "missing_for_applied_rule": [
+   "any mutagenesis at the mapped residues",
+   "an atomic model of the complex"
+  ],
+  "pointers_in_the_curated_text": []
+ },
+ {
+  "row": 27,
+  "target": "c-Myc bHLHZip site 2, residues 366–375 — added November 2026",
+  "ligand": "10074-G5, 10050-C10",
+  "ref": "83",
+  "tier_as_graded": "B",
+  "items": {
+   "residue_map": {
+    "present": false,
+    "matched": null
+   },
+   "mutagenesis_present": {
+    "present": false,
+    "matched": [
+     "[Nn]o mutagenesis\\b",
+     "No mutagenesis"
+    ]
+   },
+   "mutagenesis_reads_binding": {
+    "present": false,
+    "matched": null
+   },
+   "complex_model": {
+    "present": false,
+    "matched": [
+     "no complex structure",
+     "no complex structure"
+    ]
+   },
+   "specificity_control": {
+    "present": false,
+    "matched": null
+   },
+   "ph_control": {
+    "present": true,
+    "matched": [
+     "pH: *(yes|CONTROLLED|REPORTED)",
+     "pH: yes"
+    ]
+   }
+  },
+  "tier_a_under_published_rubric": false,
+  "tier_a_under_applied_rule": false,
+  "rubric_mismatch": false,
+  "missing_for_applied_rule": [
+   "residue-level map"
+  ],
+  "pointers_in_the_curated_text": []
+ },
+ {
+  "row": 28,
+  "target": "c-Myc bHLHZip site 3, centred on residues 375–385 — added November 2026",
+  "ligand": "10074-A4",
+  "ref": "83",
+  "tier_as_graded": "B",
+  "items": {
+   "residue_map": {
+    "present": true,
+    "matched": [
+     "intermolecular NOEs to",
+     "intermolecular NOEs to"
+    ]
+   },
+   "mutagenesis_present": {
+    "present": false,
+    "matched": [
+     "[Nn]o mutagenesis (anywhere|and no|,|\\.)",
+     "no mutagenesis and no"
+    ]
+   },
+   "mutagenesis_reads_binding": {
+    "present": false,
+    "matched": null
+   },
+   "complex_model": {
+    "present": false,
+    "matched": [
+     "no complex structure",
+     "no complex structure"
+    ]
+   },
+   "specificity_control": {
+    "present": false,
+    "matched": null
+   },
+   "ph_control": {
+    "present": true,
+    "matched": [
+     "pH: *(yes|CONTROLLED|REPORTED)",
+     "pH: yes"
+    ]
+   }
+  },
+  "tier_a_under_published_rubric": true,
+  "tier_a_under_applied_rule": false,
+  "rubric_mismatch": true,
+  "missing_for_applied_rule": [
+   "any mutagenesis at the mapped residues",
+   "an atomic model of the complex"
+  ],
+  "pointers_in_the_curated_text": []
+ },
+ {
+  "row": 29,
+  "target": "Androgen receptor N-terminal domain, whole — added November 2026; this entry was Tier C un",
+  "ligand": "SC428",
+  "ref": "104",
+  "tier_as_graded": "B",
+  "items": {
+   "residue_map": {
+    "present": false,
+    "matched": [
+     "[Nn]o residue map",
+     "No residue map"
+    ]
+   },
+   "mutagenesis_present": {
+    "present": false,
+    "matched": null
+   },
+   "mutagenesis_reads_binding": {
+    "present": false,
+    "matched": null
+   },
+   "complex_model": {
+    "present": false,
+    "matched": null
+   },
+   "specificity_control": {
+    "present": false,
+    "matched": null
+   },
+   "ph_control": {
+    "present": true,
+    "matched": [
+     "pH: *(yes|CONTROLLED|REPORTED)",
+     "pH: yes"
+    ]
+   }
+  },
+  "tier_a_under_published_rubric": false,
+  "tier_a_under_applied_rule": false,
+  "rubric_mismatch": false,
+  "missing_for_applied_rule": [
+   "residue-level map"
+  ],
+  "pointers_in_the_curated_text": [
+   "the published paper being inaccessible to us"
+  ]
+ },
+ {
+  "row": 30,
+  "target": "Androgen receptor N-terminal domain, residues 507–531 — added November 2026; this entry wa",
+  "ligand": "SC912",
+  "ref": "102",
+  "tier_as_graded": "B",
+  "items": {
+   "residue_map": {
+    "present": true,
+    "matched": [
+     "(names|name|assigns|assigned|places|localis|localiz)[a-z]*\\s+(the\\s+)?(adduct|site|residues)",
+     "localise the site"
+    ]
+   },
+   "mutagenesis_present": {
+    "present": true,
+    "matched": [
+     "mutagenesis",
+     "mutagenesis"
+    ]
+   },
+   "mutagenesis_reads_binding": {
+    "present": false,
+    "matched": [
+     "abolishes target engagement entirely by cellular thermal.shift",
+     "abolishes target engagement entirely by cellular thermal-shift"
+    ]
+   },
+   "complex_model": {
+    "present": false,
+    "matched": null
+   },
+   "specificity_control": {
+    "present": false,
+    "matched": null
+   },
+   "ph_control": {
+    "present": false,
+    "matched": [
+     "pH: *not stated",
+     "pH: not stated"
+    ]
+   }
+  },
+  "tier_a_under_published_rubric": false,
+  "tier_a_under_applied_rule": false,
+  "rubric_mismatch": false,
+  "missing_for_applied_rule": [
+   "a binding readout for the mutant (the one present reads activity/potency)",
+   "an atomic model of the complex"
+  ],
+  "pointers_in_the_curated_text": [
+   "the published version was inaccessible to us and its numbers should be checked against it"
+  ]
+ },
+ {
+  "row": 31,
+  "target": "Human prion protein PrPC, N-terminal octapeptide-repeat (OR) region — added December 2026;",
+  "ligand": "Zn(II)-BnPyP (zinc tetra(N-benzyl-4-pyridyl)porphyrin)",
+  "ref": "105",
+  "tier_as_graded": "B",
+  "items": {
+   "residue_map": {
+    "present": false,
+    "matched": null
+   },
+   "mutagenesis_present": {
+    "present": true,
+    "matched": [
+     "mutagenesis",
+     "Mutagenesis"
+    ]
+   },
+   "mutagenesis_reads_binding": {
+    "present": false,
+    "matched": [
+     "[Mm]utagenesis exists but does not test binding",
+     "Mutagenesis exists but does not test binding"
+    ]
+   },
+   "complex_model": {
+    "present": false,
+    "matched": null
+   },
+   "specificity_control": {
+    "present": false,
+    "matched": null
+   },
+   "ph_control": {
+    "present": true,
+    "matched": [
+     "pH: *(yes|CONTROLLED|REPORTED)",
+     "pH: CONTROLLED"
+    ]
+   }
+  },
+  "tier_a_under_published_rubric": false,
+  "tier_a_under_applied_rule": false,
+  "rubric_mismatch": false,
+  "missing_for_applied_rule": [
+   "residue-level map"
+  ],
+  "pointers_in_the_curated_text": [
+   "Mutagenesis exists but does not test binding: PrP H/W→A in the OR, and Δ23-89, reduce the compound's effect in cells (western blot), not its"
+  ]
+ },
+ {
+  "row": 32,
+  "target": "PTP1B (PTPN1) C-terminal disordered segment — added December 2026; the eighteenth target, ",
+  "ligand": "MSI-1436 (trodusquemine), an aminosterol",
+  "ref": "106",
+  "tier_as_graded": "B",
+  "items": {
+   "residue_map": {
+    "present": true,
+    "matched": [
+     "chemical.shift (changes|perturbation|map|mapping)",
+     "chemical-shift changes"
+    ]
+   },
+   "mutagenesis_present": {
+    "present": true,
+    "matched": [
+     "mutagenesis",
+     "mutagenesis"
+    ]
+   },
+   "mutagenesis_reads_binding": {
+    "present": false,
+    "matched": [
+     "mutagenesis reads out inhibitory potency, not binding",
+     "mutagenesis reads out inhibitory potency, not binding"
+    ]
+   },
+   "complex_model": {
+    "present": false,
+    "matched": [
+     "the atomic model is an ensemble of the apo",
+     "the atomic model is an ensemble of the apo"
+    ]
+   },
+   "specificity_control": {
+    "present": false,
+    "matched": null
+   },
+   "ph_control": {
+    "present": true,
+    "matched": [
+     "pH: *(yes|CONTROLLED|REPORTED)",
+     "pH: REPORTED"
+    ]
+   }
+  },
+  "tier_a_under_published_rubric": true,
+  "tier_a_under_applied_rule": false,
+  "rubric_mismatch": true,
+  "missing_for_applied_rule": [
+   "a binding readout for the mutant (the one present reads activity/potency)",
+   "an atomic model of the complex"
+  ],
+  "pointers_in_the_curated_text": []
+ },
+ {
+  "row": 33,
+  "target": "AR activation domain, Tau-5 (a new compound on a target already in the set) — added Decemb",
+  "ligand": "compound 1aa, an EPI-001 derivative designed to change the a",
+  "ref": "107",
+  "tier_as_graded": "B",
+  "items": {
+   "residue_map": {
+    "present": true,
+    "matched": [
+     "chemical.shift (changes|perturbation|map|mapping)",
+     "chemical-shift changes"
+    ]
+   },
+   "mutagenesis_present": {
+    "present": false,
+    "matched": [
+     "[Nn]o mutagenesis\\b",
+     "No mutagenesis"
+    ]
+   },
+   "mutagenesis_reads_binding": {
+    "present": false,
+    "matched": [
+     "[Nn]o mutagenesis of binding",
+     "No mutagenesis of binding"
+    ]
+   },
+   "complex_model": {
+    "present": false,
+    "matched": null
+   },
+   "specificity_control": {
+    "present": false,
+    "matched": null
+   },
+   "ph_control": {
+    "present": false,
+    "matched": [
+     "pH: *PARTIAL",
+     "pH: PARTIAL"
+    ]
+   }
+  },
+  "tier_a_under_published_rubric": false,
+  "tier_a_under_applied_rule": false,
+  "rubric_mismatch": false,
+  "missing_for_applied_rule": [
+   "any mutagenesis at the mapped residues",
+   "an atomic model of the complex"
+  ],
+  "pointers_in_the_curated_text": []
+ }
+]

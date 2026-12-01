@@ -67,6 +67,32 @@ def boot_ci(x, y, draws, rnd):
     lo = out[int(0.025 * len(out))]; hi = out[int(0.975 * len(out)) - 1]
     return lo, hi
 
+# ---- confound check, added 1 Dec 2026 before any text was written from the result ----
+# Assay class could explain both the score and the achievable constant. The stratified
+# permutation shuffles the score vector only WITHIN assay class, so class is held fixed.
+def stratified(rows, key="score_strict", draws=20000, seed=20261201):
+    import collections
+    rnd = mulberry32(seed)
+    x = [r["logkd"] for r in rows]
+    y = [r[key] for r in rows]
+    obs = spearman(x, y)
+    groups = collections.defaultdict(list)
+    for i, r in enumerate(rows):
+        groups[r["assay_class"]].append(i)
+    hits = 0
+    for _ in range(draws):
+        yy = list(y)
+        for idxs in groups.values():
+            vals = [yy[i] for i in idxs]
+            for i in range(len(vals) - 1, 0, -1):
+                j = int(rnd() * (i + 1))
+                vals[i], vals[j] = vals[j], vals[i]
+            for i, v in zip(idxs, vals):
+                yy[i] = v
+        if abs(spearman(x, yy)) >= abs(obs) - 1e-12:
+            hits += 1
+    return obs, (hits + 1) / (draws + 1), {k: len(v) for k, v in sorted(groups.items())}
+
 def main():
     rows = list(csv.DictReader(open(os.path.join(HERE, "01-flags.csv"), encoding="utf-8")))
     for r in rows:
@@ -123,6 +149,38 @@ def main():
     print(f"\nConstants whose assay resolution floor cannot be checked: **{len(unk_rows)} of {len(rows)}** "
           f"\u2014 {len(unk_rows) - len(si_only)} because the protein concentration is not reported, and "
           f"{len(si_only)} because the concentration series is in Supporting Information we could not obtain.")
+    # ---- confound check, printed here from 1 Dec 2026 so that this report regenerates in full.
+    # Until then the stratified numbers were computed with stratified() by hand and pasted in,
+    # which meant 02-results.md could not be reproduced from audit.py alone.
+    print("\n## The confound check, and what it does to the headline\n")
+    print("Assay class could explain both the score and the achievable constant: an NMR titration")
+    print("cannot report a nanomolar constant and an MST experiment is rarely run at millimolar")
+    print("ligand. So the score vector was permuted **within assay class**, 20,000 draws, same seed,")
+    print("holding class fixed.\n")
+    print("| Test | rho | p |")
+    print("|---|---|---|")
+    strat = {}
+    for label, key in (("strict", "score_strict"), ("lenient", "score_lenient")):
+        y = [r[key] for r in rows]
+        rho_u, p_u = perm_p(x, y, 20000, mulberry32(20261201))
+        rho_s, p_s, sizes = stratified(rows, key)
+        strat[label] = (rho_u, p_u, rho_s, p_s, sizes)
+        print(f"| unstratified, {label} score | {rho_u:+.3f} | {p_u:.4f} |")
+    for label in ("strict", "lenient"):
+        rho_u, p_u, rho_s, p_s, sizes = strat[label]
+        print(f"| stratified within assay class, {label} score | {rho_s:+.3f} | {p_s:.4f} |")
+    print()
+    print("| Assay class | n | rho within class (strict score) |")
+    print("|---|---|---|")
+    sizes = strat["strict"][4]
+    for cls, n in sorted(sizes.items(), key=lambda kv: -kv[1]):
+        band = [r for r in rows if r["assay_class"] == cls]
+        ys = [r["score_strict"] for r in band]
+        if len(band) < 2 or len(set(ys)) < 2:
+            print(f"| {cls} | {n} | score constant, no rho |")
+        else:
+            print(f"| {cls} | {n} | {spearman([r['logkd'] for r in band], ys):+.3f} |")
+    print()
     with open(os.path.join(HERE, "02-scored.csv"), "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
         w.writerow(["row_id", "target", "ligand", "kd_text", "kd_molar", "assay_class"] + CRIT +
@@ -133,29 +191,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-# ---- confound check, added 1 Dec 2026 before any text was written from the result ----
-# Assay class could explain both the score and the achievable constant. The stratified
-# permutation shuffles the score vector only WITHIN assay class, so class is held fixed.
-def stratified(rows, key="score_strict", draws=20000, seed=20261201):
-    import collections
-    rnd = mulberry32(seed)
-    x = [r["logkd"] for r in rows]
-    y = [r[key] for r in rows]
-    obs = spearman(x, y)
-    groups = collections.defaultdict(list)
-    for i, r in enumerate(rows):
-        groups[r["assay_class"]].append(i)
-    hits = 0
-    for _ in range(draws):
-        yy = list(y)
-        for idxs in groups.values():
-            vals = [yy[i] for i in idxs]
-            for i in range(len(vals) - 1, 0, -1):
-                j = int(rnd() * (i + 1))
-                vals[i], vals[j] = vals[j], vals[i]
-            for i, v in zip(idxs, vals):
-                yy[i] = v
-        if abs(spearman(x, yy)) >= abs(obs) - 1e-12:
-            hits += 1
-    return obs, (hits + 1) / (draws + 1), {k: len(v) for k, v in sorted(groups.items())}

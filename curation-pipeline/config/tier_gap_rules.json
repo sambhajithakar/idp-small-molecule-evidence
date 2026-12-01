@@ -1,0 +1,118 @@
+{
+ "_comment": [
+  "Patterns matched against Table 1's verbatim 'Residue-level evidence' cell.",
+  "Each group is tagged with what it is evidence of. A 'not_<item>' hit is an explicit",
+  "denial in the curated text and overrides a bare keyword hit for that item, because the",
+  "curator wrote the denial after reading the paper.",
+  "These patterns fix a mechanical reading order and make the gap explicit. They do not",
+  "assign a tier: see the docstring of tier_gap.py and section 2.1 of the manuscript.",
+  "'abolishes target engagement by CETSA' is NOT a binding readout for this rubric: it is cellular target engagement, and §2.1 asks for binding to the disordered region. Row 30 matched it until this was tightened on 1 December 2026."
+ ],
+ "residue_map": [
+  "chemical.shift (changes|perturbation|map|mapping)",
+  "\\bCSP (map|at|,)",
+  "\\bCSPs?\\b.{0,40}(residues|at [A-Z][a-z]{2}\\d|across)",
+  "HSQC titration",
+  "(names|name|assigns|assigned|places|localis|localiz)[a-z]*\\s+(the\\s+)?(adduct|site|residues)",
+  "intermolecular NOEs to",
+  "(largest|strongest) (shifts|perturbations|effects) (on|at|in)",
+  "residue.resolved",
+  "paramagnetic relaxation enhancement|\\bPRE\\b",
+  "crystal structures? of the complex|X.ray crystal structures of the complexes"
+ ],
+ "not_residue_map": [
+  "[Nn]o residue.level (map|site)",
+  "[Nn]o residue map",
+  "no residue.level site assignable",
+  "[Rr]egion.level, not residue.level",
+  "residue maps? not verified",
+  "residue.level map weak",
+  "reports no assigned residue list",
+  "so this is not a localised site",
+  "no residue.level map is claimab"
+ ],
+ "mutagenesis_present": [
+  "mutagenesis",
+  "site.directed",
+  "\\b[A-Z]\\d{1,3}[A-Z]\\b",
+  "\\b[A-Z]\\d{1,3}[A-Z]-[A-Z]\\d{1,3}[A-Z]\\b",
+  "mutants?\\b",
+  "deletion constructs|deleting residues|truncations? (place|series)",
+  "natural S20G variant|disease variant"
+ ],
+ "not_mutagenesis_present": [
+  "[Nn]o mutagenesis (anywhere|and no|,|\\.)",
+  "[Nn]o mutagenesis\\b",
+  "and no mutagenesis",
+  "[Mm]utagenesis is cited from earlier work, not performed here",
+  "the mutagenesis in it is on [a-z]",
+  "the site.directed mutagenesis kit named in the Methods is",
+  "the Tyr.{0,3}Ala result quoted is another group"
+ ],
+ "mutagenesis_reads_binding": [
+  "abolishes (ligand.induced ordering|binding|[A-Za-z0-9-]+ labelling)",
+  "affinity loss|loses affinity",
+  "abolishes binding",
+  "shows no major perturbations, so a single substitution inside the mapped site abolishes binding"
+ ],
+ "not_mutagenesis_reads_binding": [
+  "mutagenesis reads out inhibitory potency, not binding",
+  "mutant readout is inhibit",
+  "[Mm]utagenesis exists but does not test binding",
+  "[Nn]o mutagenesis of binding",
+  "used for phase separation, not for ligand binding",
+  "raise K_?i_?\\b",
+  "abolishes target engagement entirely by cellular thermal.shift",
+  "no purified.protein binding assay is reported"
+ ],
+ "complex_model": [
+  "crystal structure PDB",
+  "X.ray crystal structures of the complexes",
+  "structure of the complex",
+  "cryo.?EM structure"
+ ],
+ "not_complex_model": [
+  "no complex structure",
+  "the atomic model is an ensemble of the apo"
+ ],
+ "specificity_control": [
+  "internal site.specificity control",
+  "unperturbed as an internal",
+  "but not (with|of|on) the",
+  "MAX itself unlabelled",
+  "DMSO control showing only the unmodified peptide",
+  "stereoselectiv",
+  "discriminating control"
+ ],
+ "not_specificity_control": [
+  "[Nn]o stereoselectivity"
+ ],
+ "pointer": [
+  "[Mm]utagenesis is cited from earlier work[^.]*",
+  "the Tyr.{0,3}Ala result quoted is another group's",
+  "[Aa]ssignment (is )?inherited[^.]*",
+  "assignment is credited to earlier work[^.]*",
+  "in Supporting Information we were not supplied",
+  "the published (paper|version) being inaccessible to us[^.]*",
+  "the published version was inaccessible to us[^.]*",
+  "not verified from full text",
+  "[Mm]utagenesis exists but does not test binding[^.]*"
+ ],
+ "ph_control": [
+  "pH: *(yes|CONTROLLED|REPORTED)",
+  "pH: yes",
+  "pH artefact not applicable",
+  "pH: n/a",
+  "pH measured directly with a microelectrode",
+  "the titration was repeated at pH 4\\.5",
+  "pH: *mutagenesis \\+ crystal structure"
+ ],
+ "not_ph_control": [
+  "pH: *no\\b",
+  "pH: *none reported",
+  "pH: *not stated",
+  "pH: *PARTIAL",
+  "no pH control",
+  "pH: *no —"
+ ]
+}
