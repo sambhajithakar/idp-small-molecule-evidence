@@ -22,11 +22,21 @@ candidate covers at least 50% of it.
 | Control, as originally specified (511 DisProt rows, duplicates in) | 120 / 511 = **23.5%** |
 | **Control, deduplicated with positive proteins removed (358 rows, 192 proteins)** | 89 / 358 = **24.9%** |
 
-Eleven of the eighteen labels have no qualifying disordered segment anywhere in
-their AlphaFold model: p27Kip1-D2, alpha-synuclein, c-Myc C203, NUPR1, hIAPP, the
-MYC Cys171 window, and all five of the sites added on 1 December 2026. Those five
-are the only labels in the set mapped to the residue by the primary source, so the
-filter now misses every residue-level site in the record. The label rate, 16.7%, is
+Twelve of the nineteen labels have no qualifying disordered segment anywhere in
+their AlphaFold model: p27Kip1-D2, alpha-synuclein (all three windows), c-Myc C203,
+NUPR1, hIAPP, the MYC Cys171 window, the three MYC site labels added on 1 December
+2026, and the PrP octapeptide-repeat label added the same day. Those six are the only
+labels in the set mapped to the residue by the primary source, so the filter misses
+every residue-level site in the record. **Fourteen of the nineteen have coverage of
+exactly zero**, which is the larger count because a label can have zero coverage while
+its chain carries a qualifying segment elsewhere.
+
+The prion-protein label is worth stating on its own, because it is the sharpest case
+the set contains. The AlphaFold v6 model of P04156 has **98 of 253 residues below
+pLDDT 50**, and its **longest run of them is 29 residues** — one short of the
+thirty-residue minimum. So the standard filter returns **no disordered region at all**
+for the prion protein, whose N-terminal tail is among the most studied disordered
+segments in biology, and it misses it by one residue. The label rate, 16.7%, is
 numerically below the 24.9% control rate, but the difference is not resolvable at
 this size (Fisher exact, two-sided, p = 0.58): the claim is *no better than*
 annotated disorder, not worse. So the filter is not merely imprecise on this task; for nearly half
@@ -147,3 +157,28 @@ State the protocol, the point estimate and the interval, and the n. With 13
 labels the intervals are wide; a method that beats a baseline by a few points has
 not been shown to beat it. If your method is trained on anything, say what, and
 say how the held-out target was kept out.
+
+## Re-run at n = 19 labels (1 December 2026)
+
+The label set gained `P04156 60-67`, the first label on a protein the set did not already
+contain. Full log: `../descriptor-test/10-rerun-n19-results.md`.
+
+| Arm | Value |
+|---|---|
+| Retrieval, 19 graded labels | **3 / 19 = 15.8%** (AR-Tau5 0.992, Aβ42 0.619, AR-C129 1.000) |
+| Retrieval, 358 control regions | 89 / 358 = **24.9%**, reproducing the earlier run exactly |
+| Fisher exact, two-sided | **p = 0.58** — the filter does no better on the labels than on evidenced disorder generally, and no worse |
+| Labels with exactly zero coverage | **14 of 19**, the new one among them |
+| Sites mapped to the residue | **0 of 6 retrieved** |
+| 14 descriptors, n = 18 in the percentile test | nothing survives BH; best **q = 0.211** (mean hydrophobic run length, percentile 0.665) |
+| One label per protein | n = 11, best **q = 0.758** — still nothing |
+
+**Two things a user of this benchmark should take from the re-run.** The corrected q of the
+leading descriptor has risen at every enlargement of the label set — 0.085 at n = 12, 0.104 at
+n = 17, 0.211 at n = 18 — so the apo-side signal this analysis once seemed to have has not
+survived growth. And the one-label-per-protein arm depends on **which** label represents a
+protein that carries several: with the representatives used for the headline figure (AR-C129,
+aSyn-Cterm, MYC-site-375) it gives q = 0.758, while taking the first label listed for each
+protein (AR-Tau5, aSyn-full, MYC-C203) gives q = 0.073. Neither reaches the threshold. Scoring a
+method on this arm therefore requires declaring the representatives in advance, and the two
+choices above are given so that a user can do it either way and say which.

@@ -4,7 +4,7 @@ A method that claims to find where a small molecule engages an intrinsically
 disordered region has had nothing to be scored against. There is no labelled set,
 because the published evidence is thin and uneven and most of it does not survive
 a look at its controls. This directory is an attempt at the smallest honest
-version of one: **18 labelled regions over 11 proteins**, every label traceable to
+version of one: **19 labelled regions over 12 proteins**, every label traceable to
 a primary source that was read in full and graded under six declared controls, with
 a stated baseline and a runnable scorer.
 
@@ -27,7 +27,7 @@ canonical, 1-based, inclusive.
 
 ## The protocol
 
-**Leave-one-target-out.** With 18 labels on 11 proteins a train/test split is not credible. A
+**Leave-one-target-out.** With 19 labels on 12 proteins a train/test split is not credible. A
 method is scored on a held-out target, and it must not have used any publication
 about that target. No harness can check this, so `evaluate.py` only records the
 protocol you declare, and a paper reporting a score here should say in words how
@@ -79,7 +79,7 @@ label's evidence, assay and control status is in `../data/02-table1-graded-evide
 
 The honest limitations:
 
-- **18 labels on 11 proteins.** This bounds what can be claimed. It excludes a
+- **19 labels on 12 proteins.** This bounds what can be claimed. It excludes a
   triage-usable descriptor (AUC >= 0.8); it does not exclude a weak effect.
 - **Eight of the 18 lie on two proteins** (five on c-Myc, three on
   alpha-synuclein), so the effective sample is smaller than the label count.
@@ -103,7 +103,7 @@ The honest limitations:
 
 Growing it is the obvious next step, and the cost is not searching but reading:
 every pair added so far required a full-text read to check six controls, and the
-rounds that produced these 18 labels also left 8 pairs that could still only be
+rounds that produced these 19 labels also left 8 pairs that could still only be
 graded from abstracts. Those 8 are listed in the paper's Supporting Information
 Section S10 and are **not** in this label set.
 
