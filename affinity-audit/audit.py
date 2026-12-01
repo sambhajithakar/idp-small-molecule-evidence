@@ -115,9 +115,14 @@ def main():
     b4 = min(four, key=lambda r: float(r["kd_molar"]))
     print(f"Constants scoring 4 or 5: **{len(four)}**; the strongest is **{b4['kd_text']}** "
           f"({b4['ligand']}, {b4['target']}).")
-    unk = sum(1 for r in rows if r["A3_above_floor"] == "u")
-    print(f"\nConstants whose assay resolution floor cannot be checked because the protein "
-          f"concentration is not reported: **{unk} of {len(rows)}**.")
+    unk_rows = [r for r in rows if r["A3_above_floor"] == "u"]
+    # One unknown (t3-35, DMR) is unknown for a different reason: the concentration series
+    # lives in Supporting Information we could not obtain. Reported separately rather than
+    # folded into the protein-concentration count, which would misstate why it is unknown.
+    si_only = [r for r in unk_rows if "Supporting Information" in r.get("basis", "")]
+    print(f"\nConstants whose assay resolution floor cannot be checked: **{len(unk_rows)} of {len(rows)}** "
+          f"\u2014 {len(unk_rows) - len(si_only)} because the protein concentration is not reported, and "
+          f"{len(si_only)} because the concentration series is in Supporting Information we could not obtain.")
     with open(os.path.join(HERE, "02-scored.csv"), "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
         w.writerow(["row_id", "target", "ligand", "kd_text", "kd_molar", "assay_class"] + CRIT +

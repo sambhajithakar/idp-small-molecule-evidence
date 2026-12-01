@@ -39,3 +39,5 @@ NS5A-D2D3,5-fluoroindole,260 ± 110 µM,"¹⁹F relaxation global fit (R₂ + R�
 "c-Myc bHLHZip monomer, site 366–375",10050-C10,0.9 ± 0.3 µM,"FP competition against 10074-G5 (K_obs, derived); run at 20% DMSO because of poor solubility",not tested,genuinely disordered
 "c-Myc bHLHZip monomer, site 375–385",10074-A4,21 ± 2 µM,induced-CD titration on c-Myc370–409,not tested,genuinely disordered
 "AR N-terminal domain (whole, Glu2–Gln556)",SC428,75 ± 29 µM,"surface plasmon resonance, immobilised AR-NTD, 0–100 µM titration (constant sits at the top of the range)","deletions of 1–370, 181–547 and 370–547 each cause partial but not complete loss, so no single site","genuinely disordered, whole domain"
+"Human prion protein PrPC (full length, two sites)",Zn(II)-BnPyP,3.1 ± 0.1 µM (apparent),"DMR, protein amine-coupled from a 2.5 µM solution","no — the OR H/W→A mutant was tested in cells, not in a binding assay",disordered N-terminal tail plus a folded globular-domain site on the same chain
+"Human prion protein PrPC (full length, two sites)",Zn(II)-BnPyP,28 ± 2.4 µM (apparent),"ITC, 24 µM protein titrated with 1 mM ligand, one-site fit",no — as above,as above

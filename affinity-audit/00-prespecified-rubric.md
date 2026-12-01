@@ -45,6 +45,7 @@ assay class, before use:
 |---|---|---|
 | MST, fluorescence polarisation, fluorescence quenching | the stated concentration of labelled or probe-bound protein | below it the bound fraction saturates and the fit is unconstrained |
 | SPR, BLI (immobilised protein) | the lowest concentration in the stated titration series | a constant below the series' bottom is extrapolation |
+| DMR (dynamic mass redistribution) | the lowest ligand concentration in the stated series | *added 1 December 2026, after the first 34 rows were scored — see `03-deviations.md`, deviation 4*: the protein is immobilised, so the solution-phase species is the compound |
 | ITC | 10 nM | the technique needs protein in the micromolar range; a constant orders of magnitude below that exceeds its stoichiometric resolution (the c-value limit) |
 | NMR titration (CSP or intensity fit) | the stated protein concentration | the same bound-fraction argument |
 | simulation | no floor; A1 already fails |

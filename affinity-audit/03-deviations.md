@@ -19,3 +19,24 @@ passed, which penalises them; the lenient score does not. Both are reported.
 
 **4. Nothing was re-scored after the statistics were seen.** `01-flags.csv` was written in
 one pass from the recorded evidence and the basis column was filled at the same time.
+
+## Deviation 4 — a resolution floor declared for an assay class that arrived after scoring (1 December 2026)
+
+The route-1 curation round added a seventeenth target (human PrP^C^, Zn(II)-BnPyP) whose
+tighter constant comes from **dynamic mass redistribution**, a class the rubric's floor table
+did not contain, because no row in the record used it when the floors were declared. The floor
+adopted is **the lowest ligand concentration in the titration series**, by the same reasoning
+the rubric gives for SPR and BLI: the protein is immobilised, the solution-phase species is the
+compound, and nothing below the series is observed. This floor was written **after** the first
+34 rows were scored, which is a departure from the plan and is logged here for that reason. It
+changes nothing in practice: the concentration series for that assay is reported only in
+Supporting Information figures we could not obtain, so the row is flagged **unknown** on A3
+under any floor definition.
+
+Two consequences of the two added rows are recorded so that the earlier numbers are not read as
+still current. The record is now **36 constants over 10 assay classes**, not 34 over 9. The
+unstratified association strengthened slightly (strict rho +0.402 → +0.418, p 0.0187 → 0.0110;
+lenient rho +0.332 → +0.364, p 0.0541 → 0.0304) and the stratified test still does not reach
+significance (strict p 0.1697 → 0.1570; lenient p 0.4161 → 0.2118), so the conclusion of the
+confound check is unchanged and the correlation is still not claimed. Neither new constant is at
+or below 1 µM, so the finding about the sub-micromolar band is untouched.
