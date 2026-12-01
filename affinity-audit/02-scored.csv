@@ -1,0 +1,37 @@
+row_id,target,ligand,kd_text,kd_molar,assay_class,A1_direct,A2_site_confirmed,A3_above_floor,A4_benign,A5_reversible,score_strict,n_known,score_lenient
+t3-19,MDM2 N-terminal lid,AM-7209,5 ± 1 pM apparent,5e-12,ITC,1,1,0,u,1,3,4,0.750
+t3-07,AR transactivation domain 101-485,BU3-12,0.3 nM apparent (MST),3e-10,MST,1,0,u,u,1,2,3,0.667
+t3-09,AR transactivation domain 101-485,masofaniten (EPI-7386),0.8 nM apparent (MST),8e-10,MST,1,0,u,u,1,2,3,0.667
+t3-08,AR transactivation domain 101-485,BU170,1.3 nM apparent (MST),1.3e-9,MST,1,0,u,u,1,2,3,0.667
+t3-32,alpha-synuclein monomer,celastrol,Kd 209.3 nM,2.093e-7,MST,1,0,1,u,1,3,4,0.750
+t3-29,c-Myc bHLHZip site 366-375,10050-C10,0.9 ± 0.3 µM,9e-7,FP competition,0,0,0,0,1,1,5,0.200
+t3-28,c-Myc bHLHZip site 366-375,10074-G5,2.8 ± 0.7 µM,2.8e-6,fluorescence polarisation,1,0,u,1,1,3,4,0.750
+t3-33,alpha-synuclein monomer,sesamin,Kd 3.0 µM,3.0e-6,MST,1,0,1,u,1,3,4,0.750
+t3-35,human PrPC N-terminal OR region (full-length huPrP23-231),Zn(II)-BnPyP,3.1 ± 0.1 µM apparent (DMR),3.1e-6,DMR,1,0,u,0,1,2,4,0.500
+t3-05,Myc bHLHZip monomer,34RH,3.9 ± 1.3 µM,3.9e-6,fluorescence quenching,1,1,u,1,1,4,4,1.000
+t3-24,c-Myc bHLHZip site 402-409,10058-F4,5.3 ± 0.7 µM,5.3e-6,fluorescence polarisation,1,0,u,1,1,3,4,0.750
+t3-06,Myc 11-mer YILSVQAEEQK,34RH,11.5 ± 1.2 µM,1.15e-5,fluorescence quenching,1,na,u,1,1,3,3,1.000
+t3-22,BRD4 phospho-IDR,compound 14,12.9 µM (phosphorylated),1.29e-5,MST,1,0,u,u,1,2,3,0.667
+t3-11,hIAPP monomer,EGCG,13 µM,1.3e-5,fluorescence quenching,1,na,u,u,1,2,2,1.000
+t3-13,NUPR1 hot-spots,C1 organosilicon,Kd 10-20 µM,1.5e-5,ITC,1,0,1,0,1,3,5,0.600
+t3-14,NUPR1 hot-spots,C2,Kd 10-20 µM,1.5e-5,ITC,1,0,1,0,1,3,5,0.600
+t3-15,NUPR1 hot-spots,C3,Kd 10-20 µM,1.5e-5,ITC,1,0,1,0,1,3,5,0.600
+t3-25,c-Myc bHLHZip site 402-409,10031-B8,16 ± 4 µM,1.6e-5,FP competition,0,0,1,1,1,3,5,0.600
+t3-30,c-Myc bHLHZip site 375-385,10074-A4,21 ± 2 µM,2.1e-5,induced-CD titration,1,0,1,1,1,4,5,0.800
+t3-17,MaxRH (Myc site ported into Max),34RH,23.4 ± 1.1 µM,2.34e-5,fluorescence quenching,1,1,u,u,1,3,3,1.000
+t3-26,c-Myc bHLHZip site 402-409,10075-G5,24 ± 4 µM,2.4e-5,FP competition,0,0,1,1,1,3,5,0.600
+t3-20,AR-NTD-AF1,K53,24.1 µM,2.41e-5,SPR,1,0,u,u,1,2,3,0.667
+t3-36,human PrPC N-terminal OR region (full-length huPrP23-231),Zn(II)-BnPyP,28 ± 2.4 µM apparent (ITC),2.8e-5,ITC,1,0,1,u,1,3,4,0.750
+t3-10,hIAPP monomer,YX-I-1,32 µM,3.2e-5,fluorescence quenching,1,1,u,u,1,3,3,1.000
+t3-27,c-Myc bHLHZip site 402-409,10009-G9,40 ± 10 µM,4.0e-5,FP competition,0,0,1,1,1,3,5,0.600
+t3-34,alpha-synuclein monomer,levodopa,Kd 58.3 µM,5.83e-5,MST,1,0,1,u,1,3,4,0.750
+t3-21,AR-NTD-AF1,EPI-002,62.8 µM,6.28e-5,SPR,1,0,u,u,1,2,3,0.667
+t3-31,AR N-terminal domain whole,SC428,75 ± 29 µM,7.5e-5,SPR,1,0,1,1,1,4,5,0.800
+t3-18,p27Kip1,SJ757,140 ± 80 µM (CSP),1.4e-4,NMR titration,1,0,u,1,1,3,4,0.750
+t3-23,NS5A-D2D3,5-fluoroindole,260 ± 110 µM,2.6e-4,19F relaxation global fit,1,0,u,u,1,2,3,0.667
+t3-12,hIAPP monomer,YX-A-1,about 280 µM,2.8e-4,fluorescence quenching,1,na,u,u,1,2,2,1.000
+t3-04,p27Kip1,SJ755,338 ± 50 µM,3.38e-4,NMR titration,1,1,u,1,1,4,4,1.000
+t3-03,p27Kip1,SJ749,392 ± 128 µM (CSP),3.92e-4,NMR titration,1,1,u,1,1,4,4,1.000
+t3-02,p27Kip1,SJ403,2.2 ± 0.3 mM,2.2e-3,NMR titration,1,1,1,1,1,5,5,1.000
+t3-16,alpha-synuclein C-terminal construct,fasudil,3.5 mM,3.5e-3,NMR titration,1,0,1,u,1,3,4,0.750
+t3-01,p27Kip1,SJ710,4.8 ± 1.3 mM,4.8e-3,NMR titration,1,1,1,1,1,5,5,1.000

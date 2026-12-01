@@ -1,0 +1,31 @@
+{
+  "source": "manuscript/manuscript-v3-submission.md Table 1 + Table 2 (21 graded target-compound pairs, 30 Nov 2026)",
+  "pairs": [
+    {"id":"mdm2-am7209","target":"MDM2 N-terminal lid","uniprot":"Q00987","region":"12-25","ligand":"AM-7209","tier":"A","refs":[51,52]},
+    {"id":"p27-sj710","target":"p27Kip1","uniprot":"P46527","region":"58-105","ligand":"SJ710","tier":"A","refs":[12,13]},
+    {"id":"p27-sj403","target":"p27Kip1","uniprot":"P46527","region":"58-105","ligand":"SJ403","tier":"A","refs":[12,13]},
+    {"id":"p27-sj749","target":"p27Kip1","uniprot":"P46527","region":"58-105","ligand":"SJ749","tier":"A","refs":[12,13]},
+    {"id":"p27-sj755","target":"p27Kip1","uniprot":"P46527","region":"58-105","ligand":"SJ755","tier":"A","refs":[12,13]},
+    {"id":"p27-sj757","target":"p27Kip1","uniprot":"P46527","region":"58-105","ligand":"SJ757","tier":"B","refs":[12,13]},
+    {"id":"ar-tau5-epi001","target":"AR activation domain (Tau-5)","uniprot":"P10275","region":"330-448","ligand":"EPI-001","tier":"B","refs":[10,14,15,16,33]},
+    {"id":"ar-tau5-epi7170","target":"AR activation domain (Tau-5)","uniprot":"P10275","region":"330-448","ligand":"EPI-7170","tier":"B","refs":[10,14,15,16,33]},
+    {"id":"ar-tau5-1aa","target":"AR activation domain (Tau-5)","uniprot":"P10275","region":"330-448","ligand":"compound 1aa","tier":"B","refs":[15,16]},
+    {"id":"ar-af1-k53","target":"AR-NTD-AF1","uniprot":"P10275","region":"142-448","ligand":"K53","tier":"B","refs":[10]},
+    {"id":"asyn-fasudil","target":"alpha-synuclein","uniprot":"P37840","region":"1-140","ligand":"fasudil","tier":"B","refs":[11,17,18]},
+    {"id":"myc-kl2236","target":"c-Myc IDR C203/D205","uniprot":"P01106","region":"193-213","ligand":"KL2-236","tier":"A","refs":[34]},
+    {"id":"myc-kl4219a","target":"c-Myc IDR C203/D205","uniprot":"P01106","region":"193-213","ligand":"KL4-219A","tier":"A","refs":[34]},
+    {"id":"myc-max-set","target":"c-Myc:Max","uniprot":"P01106","region":"193-213","ligand":"Myc/Max disruptor set","tier":"B","refs":[34]},
+    {"id":"p53-tad-chemsci","target":"p53 TAD1","uniprot":"P04637","region":"1-44","ligand":"Chem Sci 2021 compound set","tier":"B","refs":[19]},
+    {"id":"nupr1-zzw115","target":"NUPR1","uniprot":"O60356","region":"1-82","ligand":"ZZW-115","tier":"B","refs":[20,21]},
+    {"id":"nupr1-tfp","target":"NUPR1","uniprot":"O60356","region":"1-82","ligand":"trifluoperazine","tier":"B","refs":[20,21]},
+    {"id":"abeta42-multi","target":"Amyloid-beta 42 monomer","uniprot":"P05067","region":"672-713","ligand":"multiple","tier":"B","refs":[24,25]},
+    {"id":"tau-multi","target":"Tau monomer","uniprot":"P10636","region":"1-758","ligand":"several reported","tier":"B","refs":[26]},
+    {"id":"ns5a-5fluoroindole","target":"NS5A-D2D3 (HCV)","uniprot":null,"region":"JFH-1 D2D3","ligand":"5-fluoroindole","tier":"B","refs":[41]},
+    {"id":"trex1-nsc","target":"TREX1 alpha7-alpha8 loop","uniprot":"Q91XB0","region":"167-178","ligand":"NSC37203/37204/37215","tier":"A","refs":[42]},
+    {"id":"brd4-pidr-14","target":"BRD4 phospho-IDR (PDID/NPS)","uniprot":"O60885","region":"PDID","ligand":"compound 14","tier":"B","refs":[76,77]},
+    {"id":"brd4-pidr-90","target":"BRD4 phospho-IDR (PDID/NPS)","uniprot":"O60885","region":"PDID","ligand":"compound 90","tier":"B","refs":[76,77]},
+    {"id":"ewsfli1-yk4279","target":"EWS-FLI1","uniprot":null,"region":"fusion IDR","ligand":"YK-4-279 / TK-216","tier":"C","refs":[23]},
+    {"id":"p53-foxo4dri","target":"p53 TAD + FOXO4-DRI","uniprot":"P04637","region":"TAD","ligand":"FOXO4-DRI (peptide)","tier":"excluded","refs":[22]}
+  ],
+  "note": "Table 2 counts 21 *graded* pairs; the list above holds 25 rows because the Tier C and excluded rows and the three AR compounds are itemised here. The pipeline dedupes on (uniprot|target, ligand) and on reference PMIDs/DOIs, so the count discrepancy does not affect deduplication."
+}

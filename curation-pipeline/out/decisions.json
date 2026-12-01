@@ -1,0 +1,618 @@
+{
+ "rule": "Tier A = residue-level localisation confirmed by mutagenesis or a complex structure. Tier B = direct biophysical binding without a confirmed residue map. Every field below was read from the full text located by fulltext_fields.py; no field is from recall.",
+ "batch": 2,
+ "date": "2026-11-30; NUPR1 full-text read appended 2026-11-30",
+ "judged": [
+  {
+   "pmid": "40079830",
+   "doi": "10.1021/acschemneuro.4c00618",
+   "journal": "ACS Chem Neurosci",
+   "year": "2025",
+   "pairs": [
+    {
+     "target": "alpha-synuclein, full-length monomer",
+     "uniprot": "P37840",
+     "ligand": "iminosugar 3 (trihydroxypiperidine)",
+     "tier": "B",
+     "residue_level": "2D HN HSQC overlay; 'residues experiencing the most pronounced changes in chemical shifts' — no assigned residue list in the text",
+     "affinity": "none reported",
+     "controls": "none of the six; the N370S/L444P mutagenesis in this paper is on GCase, not on alpha-synuclein",
+     "mechanism": "unresolved (dual GCase chaperone / alpha-syn binder)",
+     "note": "Tier B on an HSQC interaction with no map and no constant."
+    }
+   ],
+   "full_text_read": true
+  },
+  {
+   "pmid": "37027427",
+   "doi": "10.1073/pnas.2201910120",
+   "journal": "PNAS",
+   "year": "2023",
+   "pairs": [
+    {
+     "target": "alpha-synuclein, membrane-bound (POPG liposomes)",
+     "uniprot": "P37840",
+     "ligand": "UCB0599 (racemate)",
+     "tier": "B",
+     "residue_level": "15N-1H HSQC titration plus DEST on the membrane-bound state; PRE/PRI used for the apo ensemble, not for the ligand site",
+     "affinity": "none reported",
+     "controls": "stereochemistry — authors state the two enantiomers interact identically with membrane-bound alphaS; no pH, aggregation or specificity control",
+     "mechanism": "NEW CLASS CANDIDATE: compound-induced release of alphaS from the membrane; DEST shows increased flexibility of the bound form before any HSQC change",
+     "note": "This is neither pocket-like, remodelling-in-solution, oligomer-stabilising nor covalent. Flag for the taxonomy of §3.3."
+    }
+   ],
+   "full_text_read": true
+  },
+  {
+   "pmid": "41874470",
+   "doi": "10.1021/acschemneuro.6c00106",
+   "journal": "ACS Chem Neurosci",
+   "year": "2026",
+   "pairs": [
+    {
+     "target": "alpha-synuclein C-terminal construct",
+     "uniprot": "P37840",
+     "ligand": "fasudil",
+     "tier": "B",
+     "residue_level": "CSP map: Y125, E126, M127, S129, Y133, Q134, Y136 (backbone); tyrosine side chains by 2D HC TROSY",
+     "affinity": "Kd 3.5 mM alone; 10.9 mM in the presence of calcium ions",
+     "controls": "ionic competition (Ca2+) reported as a control of its own; mutagenesis only cited from earlier work, not performed here; no pH or aggregation control",
+     "mechanism": "remodelling / C-terminal electrostatic site",
+     "note": "First measured Kd for fasudil in this curation: millimolar. Bears on the affinity ceiling of 3.4."
+    }
+   ],
+   "full_text_read": true
+  },
+  {
+   "pmid": "35210421",
+   "doi": "10.1038/s41467-022-28660-7",
+   "journal": "Nature Communications",
+   "year": "2022",
+   "pairs": [
+    {
+     "target": "human IAPP (hIAPP) monomer, wild type",
+     "uniprot": "P10997",
+     "ligand": "YX-I-1",
+     "tier": "A — candidate, pending a second reader",
+     "residue_level": "1H-15N SOFAST-HMQC CSPs quantified; largest shifts in residues 10-14, 17-20, 23-28 and C-terminal Tyr37",
+     "mutational_confirmation": "the natural S20G variant lies inside the mapped 17-20 segment and shows no major CSPs with YX-I-1, i.e. a single substitution inside the mapped site abolishes binding",
+     "affinity": "Kd by fluorescence quenching; SPR gives weaker apparent Kd, which the authors attribute to N-terminal immobilisation",
+     "controls": "self-aggregation — solubility, DLS and 1D-1H NMR, plus no higher-order self-assembly by nESI-MS, explicitly contrasted with congo red; protein specificity — ubiquitin as a control protein in the nESI-MS screen, and no binding to dimers/trimers; co-solvent — DMSO control",
+     "mechanism": "monomer-binding; retards primary and secondary nucleation and elongation",
+     "why_it_matters": "If this grade holds it is the fifth Tier A target and the first that is a full-length IDP with no folded domain anywhere in the chain, which is the counter-example to our own folded-adjacency observation."
+    },
+    {
+     "target": "human IAPP monomer, wild type",
+     "uniprot": "P10997",
+     "ligand": "YX-A-1",
+     "tier": "C / negative",
+     "residue_level": "no significant CSPs of IAPP-COOH in 1H-15N backbone experiments; no SPR response on immobilised wt hIAPP",
+     "affinity": "weak interaction only, by nESI-MS, CID-MS, SPR and fluorescence quenching",
+     "controls": "same paper, same control set",
+     "mechanism": "accelerator; likely acts on species formed by primary nucleation, not on the monomer",
+     "note": "A measured non-binder to the monomer that still changes aggregation: the kind of negative the curation has almost none of."
+    },
+    {
+     "target": "human IAPP monomer, S20G variant",
+     "uniprot": "P10997",
+     "ligand": "YX-I-1",
+     "tier": "C / negative",
+     "residue_level": "1H-15N HMQC of S20G with YX-I-1 shows no major CSPs",
+     "affinity": "binds weakly at best",
+     "controls": "same paper",
+     "mechanism": "loss of binding with a single substitution",
+     "note": "Doubles as the mutational control for the wt pair above."
+    }
+   ],
+   "full_text_read": true
+  },
+  {
+   "pmid": "32966806",
+   "doi": "10.1016/j.chembiol.2020.09.001",
+   "journal": "Cell Chemical Biology",
+   "year": "2020",
+   "pairs": [
+    {
+     "target": "MYC Cys171",
+     "uniprot": "P01106",
+     "ligand": "EN4",
+     "tier": "A on evidence, flagged",
+     "residue_level": "site of modification identified by MS-based chemoproteomics on pure full-length MYC; C171Y mutant loses EN4-alkyne-2 labelling",
+     "mutational_confirmation": "C171Y abolishes labelling and attenuates EN4-mediated inhibition of MYC/MAX DNA binding, on pure protein and in cells",
+     "affinity": "no equilibrium Kd (covalent); IC50 6.7 uM for MYC/MAX E-box DNA binding; reporter IC50 2.8 uM",
+     "controls": "protein specificity — no enrichment of unrelated vinculin; co-solvent — DMSO vehicle throughout; CETSA shows EN4 reduces MYC thermal stability",
+     "mechanism": "covalent capture then destabilisation",
+     "flag": "the disorder at C171 is predicted, not measured — admitting this pair means widening 2.1's rule, and that is a judged decision for the authors, not this pipeline."
+    },
+    {
+     "target": "MYC Cys171",
+     "uniprot": "P01106",
+     "ligand": "EN4-2",
+     "tier": "A on evidence, flagged",
+     "affinity": "EC50 1.7 uM (vs EN4 EC50 12.5 uM)",
+     "controls": "as above",
+     "mechanism": "covalent capture"
+    },
+    {
+     "target": "MYC Cys171",
+     "uniprot": "P01106",
+     "ligand": "EN4-alkyne-4",
+     "tier": "A on evidence, flagged",
+     "affinity": "EC50 1.4 uM",
+     "controls": "as above",
+     "mechanism": "covalent capture"
+    }
+   ],
+   "full_text_read": true
+  },
+  {
+   "pmid": "34524728",
+   "doi": "10.1002/cmdc.202100458",
+   "journal": "ChemMedChem",
+   "year": "2021",
+   "pairs": [
+    {
+     "target": "NRF2 Neh1-dLZIP",
+     "uniprot": "Q16236",
+     "ligand": "fragments 2, 3, 5, 6, 9",
+     "tier": "excluded — folded target",
+     "residue_level": "HSQC CSPs assigned (A452, M484, R499, D500, R503) and a CSP-restrained docking pose",
+     "affinity": "KD 1.5-3.2 mM across the series",
+     "controls": "the authors attribute small shifts in the unstructured C-terminal part to pH/ionic-strength change, which is itself the pH artefact this project controls for",
+     "exclusion_reason": "Neh1-dLZIP is a folded DNA-binding domain: this paper reports its own solution structure (PDB 7O7B), superimposable on PDB 2LZ1 at 1.8 A Ca RMSD and on the sMaf and Skn-1 DNA-binding domains. The engaged site is on helices, not in a disordered region.",
+     "note": "Documented exclusion. Worth citing: it is exactly the kind of record a database-driven sweep would have scored as an IDR hit."
+    }
+   ],
+   "full_text_read": true
+  },
+  {
+   "pmid": "42045150",
+   "doi": "10.1038/s41392-026-02642-3",
+   "journal": "Signal Transduct Target Ther",
+   "year": "2026",
+   "full_text_read": true,
+   "pairs": [
+    {
+     "target": "AR transactivation domain, AR101-485 (includes AF-1)",
+     "uniprot": "P10275",
+     "ligand": "BU3-12",
+     "tier": "B, strong",
+     "residue_level": "covalent adduct localised to C129 by MS/MS of the modified peptide GCVPEPGAAVAASK, with the DMSO control showing only the unmodified peptide",
+     "affinity": "MST apparent Kd 0.3 nM; SPR fitted to a two-state transient model gives KD1 5.71 uM and KD2 3.35 nM, with k+3 = 3.79e7 s-1 into the second state",
+     "controls": "DMSO control for the MS; fluorescence-polarisation competition shows the compounds do not act through the AR-LBD pocket; only about half the AR101-485 population is competent to bind; no covalent modification detected under the MST/SPR conditions, and adducts appear only at 20 h and higher concentrations",
+     "mechanism": "NEW CLASS CANDIDATE: two-step — fast reversible binding to a transient state of the disordered TAD, then slow covalent attachment to Cys129. Merges the pocket-like and covalent-capture classes on the field's flagship target.",
+     "why_it_matters": "This is the number that breaks 3.4 as written. An apparent nanomolar Kd to a disordered TAD exists in print. What survives is narrower and more interesting: the reversible, equilibrium component is low micromolar (KD1 5.71 uM) and the nanomolar figure belongs to a slow second state en route to covalent attachment."
+    },
+    {
+     "target": "AR transactivation domain, AR101-485",
+     "uniprot": "P10275",
+     "ligand": "BU170",
+     "tier": "B, strong",
+     "residue_level": "adduct localised to C129 by MS/MS",
+     "affinity": "MST apparent Kd 1.3 nM",
+     "controls": "as above",
+     "mechanism": "two-step reversible-then-covalent"
+    },
+    {
+     "target": "AR transactivation domain, AR101-485",
+     "uniprot": "P10275",
+     "ligand": "masofaniten (EPI-7386)",
+     "tier": "B, strong",
+     "residue_level": "not localised for this compound",
+     "affinity": "MST apparent Kd 0.8 nM",
+     "controls": "as above",
+     "mechanism": "unresolved",
+     "note": "A clinical-stage compound with a measured sub-nanomolar apparent Kd to the disordered domain."
+    },
+    {
+     "target": "AR transactivation domain",
+     "uniprot": "P10275",
+     "ligand": "BU130, BU27, BU122, BU1-2 (cellular only)",
+     "tier": "C",
+     "affinity": "cellular IC50 about 4-7 uM for BU130, BU170, BU3-12 on androgen-regulated genes",
+     "controls": "vehicle only",
+     "note": "No in vitro binding reported for these analogues; counted as documented Tier C, not as graded pairs."
+    }
+   ]
+  },
+  {
+   "pmid": "19432426",
+   "doi": "10.1021/ja900616b",
+   "journal": "J Am Chem Soc",
+   "year": "2009",
+   "full_text_read": false,
+   "pairs": [
+    {
+     "target": "c-Myc bHLHZip monomer (85 residues)",
+     "uniprot": "P01106",
+     "ligand": "the seven originally identified Myc inhibitors, including 10058-F4 and 10074-G5",
+     "tier": "B — abstract-level, controls unverified",
+     "residue_level": "three discrete binding sites within the 85-residue bHLHZip domain, each a short contiguous stretch of amino acids; CD, fluorescence polarisation and NMR; binding at one site affects neither the affinity nor the structural change at the others",
+     "affinity": "not in this abstract. A 2012 paper (PMID 22815918, read) quotes 10058-F4 binding c-Myc353-437 with Kd 5 uM and the 11-mer c-Myc402-412 with Kd 13 uM by fluorescence polarisation, citing the primary work",
+     "controls": "unverified at abstract level",
+     "mechanism": "site-selective occupancy with disorder preserved; local conformational change only",
+     "why_it_matters": "MEASURED CONTRAST WITH THE AR ENTRY. For AR Tau-5, synthetic peptides matching each sub-region produce no change in the EPI-001 spectrum, so the authors conclude residues 354-448 must all be present. For c-Myc, an isolated 11-mer reproduces the shifts and binds with a comparable constant. Two flagship IDR targets, opposite answers on whether the site is modular. Only a per-pair graded table can state this.",
+     "counts_as": "7 pairs, all pending a full-text read before any tier above B"
+    }
+   ]
+  },
+  {
+   "pmid": "39327912",
+   "doi": "10.1021/jacs.4c08869",
+   "journal": "J Am Chem Soc",
+   "year": "2024",
+   "full_text_read": false,
+   "pairs": [
+    {
+     "target": "alpha-synuclein C-terminal IDR (monomer and fibril)",
+     "uniprot": "P37840",
+     "ligand": "GSD-16-24 (optimised from Givinostat)",
+     "tier": "B — abstract-level",
+     "residue_level": "solution-state and solid-state NMR plus cryo-EM; direct binding to the C-terminal IDR claimed, no residue list in the abstract",
+     "affinity": "none in the abstract",
+     "controls": "unverified",
+     "mechanism": "blocks the fibril's IDR-mediated interaction with the LAG3 and RAGE receptors",
+     "note": "A disordered-site ligand whose readout is blockade of a protein-protein interaction of the fibril, not of the monomer."
+    }
+   ]
+  },
+  {
+   "pmid": "25524885",
+   "doi": "10.1038/ncomms6857",
+   "journal": "Nat Commun",
+   "year": "2014",
+   "full_text_read": false,
+   "pairs": [
+    {
+     "target": "alpha-synuclein, vesicle-bound helical state",
+     "uniprot": "P37840",
+     "ligand": "phthalocyanine tetrasulfonate (PcTS)",
+     "tier": "B — abstract-level",
+     "residue_level": "none",
+     "affinity": "none in the abstract",
+     "controls": "a real negative set in the same paper: several molecules that delay aggregation in solution, selegiline among them, fail to interfere with misfolding of the vesicle-bound protein",
+     "mechanism": "stabilisation of the helical, membrane-bound conformation",
+     "why_it_matters": "With PMID 28763125 (PcTS-stabilised alpha-helical soluble oligomers, cross-linking plus MS), the oligomer-stabilising class now rests on a second target and a second chemotype, not only on p27 SJ757."
+    },
+    {
+     "target": "alpha-synuclein, vesicle-bound",
+     "uniprot": "P37840",
+     "ligand": "selegiline and other solution-phase aggregation delayers",
+     "tier": "C / negative",
+     "note": "Measured non-effect on the membrane-bound state."
+    }
+   ]
+  },
+  {
+   "pmid": "28763125",
+   "doi": "10.1002/chem.201703001",
+   "journal": "Chemistry",
+   "year": "2017",
+   "full_text_read": false,
+   "pairs": [
+    {
+     "target": "alpha-synuclein, solution",
+     "uniprot": "P37840",
+     "ligand": "phthalocyanine tetrasulfonate (PcTS)",
+     "tier": "B — abstract-level",
+     "residue_level": "chemical cross-linking with MS gives many intermolecular cross-links along the whole sequence — an oligomer map, not a ligand site",
+     "affinity": "none",
+     "controls": "unverified",
+     "mechanism": "oligomer-stabilising: off-pathway alpha-helical soluble oligomers"
+    }
+   ]
+  },
+  {
+   "pmid": "34019875",
+   "doi": "10.1016/j.jbc.2021.100788",
+   "journal": "J Biol Chem",
+   "year": "2021",
+   "full_text_read": false,
+   "pairs": [
+    {
+     "target": "alpha-synuclein monomer and oligomer",
+     "uniprot": "P37840",
+     "ligand": "(-)-epigallocatechin gallate (EGCG)",
+     "tier": "B — abstract-level, informative counter-example",
+     "residue_level": "liquid-state NMR: binds all parts of the monomer, highest affinity for the N-terminal region",
+     "affinity": "no Kd; stoichiometry instead — about 54 EGCG per monomer during oligomerisation, about 7 per protomer on preformed oligomers",
+     "controls": "unverified",
+     "mechanism": "non-stoichiometric multi-site binding coupled to ligand dimerisation",
+     "why_it_matters": "A measured case where the useful quantity is not a dissociation constant at all. Cell assays in the same work reach 50% toxicity reduction at 0.36 EGCG per protein, an order of magnitude below binding capacity."
+    }
+   ]
+  },
+  {
+   "pmid": "18366183",
+   "doi": "10.1021/bi8002378",
+   "journal": "Biochemistry",
+   "year": "2008",
+   "full_text_read": false,
+   "pairs": [
+    {
+     "target": "alpha-synuclein amphipathic region",
+     "uniprot": "P37840",
+     "ligand": "chlorazole black E, Congo red, lacmoid, PcTS-Cu(II), rosmarinic acid",
+     "tier": "B — abstract-level, multi-site",
+     "residue_level": "NMR masking maps the same sites for all five molecules: residues 3-18 and 38-51 at equimolar ratio, spreading to essentially the whole amphipathic region 2-92 at higher ratios",
+     "mutational_confirmation": "a mutant with the high-affinity sites rearranged over the amphipathic region is perturbed across the whole region already at equimolar ratio, which the authors read as specificity for the original sites",
+     "affinity": "no constants in the abstract",
+     "controls": "CD shows the protein stays random-coil",
+     "mechanism": "multi-site masking; the shared chemotype is sulfonate groups adjacent to aromatic systems",
+     "counts_as": "5 pairs",
+     "note": "The clearest measured statement of the promiscuity problem: five unrelated dyes, one site pair."
+    }
+   ]
+  },
+  {
+   "pmid": "36744543",
+   "doi": "10.1080/07391102.2023.2175379",
+   "journal": "J Biomol Struct Dyn",
+   "year": "2023",
+   "full_text_read": false,
+   "pairs": [
+    {
+     "target": "alpha-synuclein monomer, N-terminal and NAC regions",
+     "uniprot": "P37840",
+     "ligand": "celastrol",
+     "tier": "B — abstract-level",
+     "residue_level": "NMR: several residues in the N-terminus and NAC, none in the C-terminal tail",
+     "affinity": "the title says high-affinity and the abstract gives no number; the record accessible from here is the Europe PMC abstract page, so the constant is unverified and must not be quoted",
+     "controls": "unverified",
+     "mechanism": "engagement of the nucleation motifs (36-42 master controller, 1-12 secondary site)",
+     "flag": "Do not repeat the phrase high-affinity without the constant from the full text."
+    }
+   ]
+  },
+  {
+   "pmid": "38532114",
+   "doi": "10.1038/s41388-024-02944-2",
+   "journal": "Oncogene",
+   "year": "2024",
+   "full_text_read": false,
+   "pairs": [
+    {
+     "target": "AR N-terminal domain, residues 507-531",
+     "uniprot": "P10275",
+     "ligand": "SC912",
+     "tier": "B/C — abstract-level, assay type unverified",
+     "residue_level": "pan-AR targeting stated to rely on amino acids 507-531",
+     "affinity": "none in the abstract",
+     "controls": "unverified",
+     "mechanism": "blocks AR-V7 nuclear localisation and DNA binding"
+    }
+   ]
+  },
+  {
+   "pmid": "37139712",
+   "doi": "10.1158/1535-7163.MCT-22-0237",
+   "journal": "Mol Cancer Ther",
+   "year": "2023",
+   "full_text_read": false,
+   "pairs": [
+    {
+     "target": "AR N-terminal domain",
+     "uniprot": "P10275",
+     "ligand": "SC428",
+     "tier": "C — abstract-level",
+     "residue_level": "none",
+     "affinity": "none",
+     "mechanism": "disrupts AR-V7 homodimerisation"
+    }
+   ]
+  },
+  {
+   "pmid": "34506104",
+   "doi": "10.1021/acschembio.1c00390",
+   "journal": "ACS Chem Biol",
+   "year": "2021",
+   "full_text_read": false,
+   "pairs": [
+    {
+     "target": "AR NTD via the cochaperone BAG1L",
+     "uniprot": "P10275",
+     "ligand": "A4B17",
+     "tier": "C — the measured interaction is with the BAG1L-AR NTD interaction, not direct AR binding",
+     "residue_level": "none",
+     "affinity": "none in the abstract"
+    }
+   ]
+  },
+  {
+   "pmid": "39665260",
+   "doi": "10.1002/pro.5254",
+   "journal": "Protein Sci",
+   "year": "2025",
+   "full_text_read": false,
+   "pairs": [
+    {
+     "target": "AR-NTD constructs TAU-1 and TAU-5",
+     "uniprot": "P10275",
+     "ligand": "EPI-001",
+     "tier": "adds evidence to an existing pair, not a new pair",
+     "residue_level": "ion-mobility MS: binds separate TAU-1 and TAU-5 constructs, 1-2 molecules on a construct containing both; conformational shift mainly on TAU-5",
+     "affinity": "stoichiometry rather than affinity",
+     "note": "Measured stoichiometry for the field's flagship compound, and the first construct-level discrimination between TAU-1 and TAU-5."
+    }
+   ]
+  },
+  {
+   "pmid": "42712752",
+   "doi": "10.1039/d6cb00156d",
+   "journal": "RSC Chem Biol",
+   "year": "2026",
+   "full_text_read": false,
+   "pairs": [
+    {
+     "target": "14-3-3 / phospho-Tau pS214 and pS324 interface",
+     "uniprot": "P10636",
+     "ligand": "reversible-covalent molecular glues",
+     "tier": "pending a class decision",
+     "residue_level": "the partner papers report X-ray structures of the ternary complexes (PMID 40070456, 29722962)",
+     "affinity": "stabilising potency mapped by several biophysical assays; no constant in the abstract",
+     "mechanism": "NEW CLASS CANDIDATE: ternary-complex stabilisation of a disordered phospho-peptide inside a folded hub's groove, with selectivity engineered between two phospho-sites of the same disordered partner",
+     "flag": "Whether this belongs in Table 1 is a judged decision: the disordered segment is bound and ordered in a partner's groove, so it is the mirror image of the phospho-BRD4 entry. It is the third route to drugging an IDR without a pocket of its own, and the paper should say so either way.",
+     "counts_as": "3 papers, at least 3 pairs"
+    }
+   ]
+  },
+  {
+   "pmid": "31262091",
+   "doi": "10.3390/ijms20133230",
+   "journal": "Int J Mol Sci",
+   "year": "2019",
+   "full_text_read": false,
+   "pairs": [
+    {
+     "target": "TDP-43 tandem RRM1-RRM2",
+     "uniprot": "Q13148",
+     "ligand": "three NMR fragment hits",
+     "tier": "excluded — folded target",
+     "exclusion_reason": "RRMs are folded RNA-recognition motifs; the CSP-guided docking places the hits mainly on RRM2",
+     "note": "Documented exclusion."
+    }
+   ]
+  },
+  {
+   "pmid": "40901879",
+   "doi": "10.1073/pnas.2505320122",
+   "journal": "PNAS",
+   "year": "2025",
+   "full_text_read": false,
+   "pairs": [
+    {
+     "target": "TDP-43 low-complexity domain, amyloidogenic helical region",
+     "uniprot": "Q13148",
+     "ligand": "de novo designed protein binders",
+     "tier": "excluded — not a drug-like small molecule",
+     "affinity": "nanomolar, with NMR and mutagenesis characterisation",
+     "note": "Excluded by 2.2, but it belongs in the affinity discussion: nanomolar engagement of a low-complexity disordered region is achievable when the ligand is a designed protein. It sharpens what the small-molecule ceiling is a statement about."
+    }
+   ]
+  },
+  {
+   "pmid": "40543738",
+   "doi": "10.1016/j.abb.2025.110513",
+   "journal": "Arch Biochem Biophys",
+   "year": 2025,
+   "read": "full text, 30 November 2026, via ScienceDirect in the built-in browser",
+   "target": "NUPR1",
+   "uniprot": "O60356",
+   "region": "the two hot-spot regions S31-LAHS-35 and L66-VTKL-70, around Ala33 and Thr68",
+   "ligands": [
+    "C1 (organosilicon, trimethylsilyloxy)",
+    "C2 (phenyl-substituted)",
+    "C3 (phenyl-substituted)"
+   ],
+   "pairs": [
+    {
+     "target": "NUPR1 hot-spots around Ala33 and Thr68",
+     "uniprot": "O60356",
+     "region": "S31-LAHS-35 and L66-VTKL-70",
+     "tier": "B",
+     "residue_level": "read from: 'we demonstrated that the binding region comprised the two hot-spots of NUPR1: the regions around Ala33 and Thr68 in its sequence, by using 2D 1H,15N-HSQC NMR, which showed chemical shift changes and/or signal broadening at several cross-peaks around those residues.'",
+     "affinity": "Kd 10-20 uM for the series by ITC (100 uM compound titrated into 10 uM protein); enthalpically driven with a large entropic penalty; association confirmed by BLI. The abstract says 'around 20 uM'; the results section's range is what the manuscript quotes.",
+     "controls": "pH FAILS (HSQC at pH 4.5, acetate buffer; calorimetry in another buffer, so the site map and the affinity are not from the same conditions). self-aggregation FLAGGED BY THE AUTHORS ('we suspect that the compounds had a tendency to self-associate'). co-solvent PASSES (DMSO held at 0.4% v/v in both the reference and the ligand spectra). protein specificity partial and internal only (Asp19 and Arg45 unperturbed; no second protein tested). crowding not done. stereochemistry not applicable.",
+     "mechanism": "outside all four classes of section 3.3: site-localised engagement with the disorder preserved ('NUPR1 remained disordered'; 'bound in a fuzzy configuration ensemble')",
+     "ligand": "C1 (organosilicon, trimethylsilyloxy)",
+     "note": "TMSO group in place of the phenyls of C2 and C3, to improve solubility."
+    },
+    {
+     "target": "NUPR1 hot-spots around Ala33 and Thr68",
+     "uniprot": "O60356",
+     "region": "S31-LAHS-35 and L66-VTKL-70",
+     "tier": "B",
+     "residue_level": "read from: 'we demonstrated that the binding region comprised the two hot-spots of NUPR1: the regions around Ala33 and Thr68 in its sequence, by using 2D 1H,15N-HSQC NMR, which showed chemical shift changes and/or signal broadening at several cross-peaks around those residues.'",
+     "affinity": "Kd 10-20 uM for the series by ITC (100 uM compound titrated into 10 uM protein); enthalpically driven with a large entropic penalty; association confirmed by BLI. The abstract says 'around 20 uM'; the results section's range is what the manuscript quotes.",
+     "controls": "pH FAILS (HSQC at pH 4.5, acetate buffer; calorimetry in another buffer, so the site map and the affinity are not from the same conditions). self-aggregation FLAGGED BY THE AUTHORS ('we suspect that the compounds had a tendency to self-associate'). co-solvent PASSES (DMSO held at 0.4% v/v in both the reference and the ligand spectra). protein specificity partial and internal only (Asp19 and Arg45 unperturbed; no second protein tested). crowding not done. stereochemistry not applicable.",
+     "mechanism": "outside all four classes of section 3.3: site-localised engagement with the disorder preserved ('NUPR1 remained disordered'; 'bound in a fuzzy configuration ensemble')",
+     "ligand": "C2 (phenyl-substituted)",
+     "note": "smallest chemical-shift changes of the three."
+    },
+    {
+     "target": "NUPR1 hot-spots around Ala33 and Thr68",
+     "uniprot": "O60356",
+     "region": "S31-LAHS-35 and L66-VTKL-70",
+     "tier": "B",
+     "residue_level": "read from: 'we demonstrated that the binding region comprised the two hot-spots of NUPR1: the regions around Ala33 and Thr68 in its sequence, by using 2D 1H,15N-HSQC NMR, which showed chemical shift changes and/or signal broadening at several cross-peaks around those residues.'",
+     "affinity": "Kd 10-20 uM for the series by ITC (100 uM compound titrated into 10 uM protein); enthalpically driven with a large entropic penalty; association confirmed by BLI. The abstract says 'around 20 uM'; the results section's range is what the manuscript quotes.",
+     "controls": "pH FAILS (HSQC at pH 4.5, acetate buffer; calorimetry in another buffer, so the site map and the affinity are not from the same conditions). self-aggregation FLAGGED BY THE AUTHORS ('we suspect that the compounds had a tendency to self-associate'). co-solvent PASSES (DMSO held at 0.4% v/v in both the reference and the ligand spectra). protein specificity partial and internal only (Asp19 and Arg45 unperturbed; no second protein tested). crowding not done. stereochemistry not applicable.",
+     "mechanism": "outside all four classes of section 3.3: site-localised engagement with the disorder preserved ('NUPR1 remained disordered'; 'bound in a fuzzy configuration ensemble')",
+     "ligand": "C3 (phenyl-substituted)",
+     "note": "largest chemical-shift changes of the three."
+    }
+   ],
+   "tier": "B",
+   "tier_assigned_by": "author read of the full text, 30 Nov 2026",
+   "full_text_read": true,
+   "why_not_A": "no mutagenesis and no complex structure; the residue map is chemical-shift perturbation only",
+   "manuscript_effect": "left Supporting Information S10 and entered Table 1 and Table 3 as three graded pairs; graded pairs 31 -> 34; S10 18 provisional pairs; mechanism residuals 3 -> 4; the '20 uM' in 3.4 corrected to '10-20 uM'; the 'no loss of cell viability' clause corrected.",
+   "cellular": "read from: PLA shows no hampering of the NUPR1-G3BP interaction; 'We could only detect a slight decrease in the cell viability at the higher concentrations tested'; 'the effects tested were mild, and likely insufficient to perform any relevant biological activity'. The authors' own threshold: affinity must be more favourable than NUPR1's affinity for its partners, which 'appears to be close to 10 uM'.",
+   "control_detail": {
+    "residue_level": "read from: 'we demonstrated that the binding region comprised the two hot-spots of NUPR1: the regions around Ala33 and Thr68 in its sequence, by using 2D 1H,15N-HSQC NMR, which showed chemical shift changes and/or signal broadening at several cross-peaks around those residues.'",
+    "affinity": "read from: 'The calorimetric titrations of the three silyl compounds provided binding isotherms compatible with moderate-to-low affinity (Kd in the range 10-20 uM).' The abstract says 'around 20 uM'; the results section's range is what is quoted in the manuscript. ITC setup: 100 uM compound in the syringe into 10 uM NUPR1 in the cell. Enthalpically driven with a large entropic penalty. Association confirmed by BLI.",
+    "direct_binding": "ITC, BLI and 2D 1H,15N-HSQC",
+    "control_pH": "FAILS. read from: 'The NMR experiments ... were performed at 25 C, pH 4.5 (acetate buffer)' with the stated reason that the assignment exists at that pH and amide exchange is slower. The calorimetry used a different buffer, so the site map and the affinity are not from the same conditions.",
+    "control_self_aggregation": "FLAGGED BY THE AUTHORS. read from: 'we suspect that the compounds had a tendency to self-associate'",
+    "control_protein_specificity": "partial, internal only. read from: 'the lack of changes in chemical shifts of the cross-peaks of residues such as Asp19 or Arg45'. No second protein was tested.",
+    "control_cosolvent": "PASSES. DMSO held at 0.4% (v/v) in both the reference and the ligand spectra.",
+    "control_crowding": "not done",
+    "control_stereochemistry": "not applicable; no stereoisomer pair reported",
+    "mechanism": "outside all four classes of 3.3: site-localised engagement with the disorder preserved. read from: 'In isolation or in the presence of any of the compounds, NUPR1 remained disordered' and 'suggests that NUPR1 was bound in a fuzzy configuration ensemble'",
+    "cellular": "read from: PLA shows no hampering of the NUPR1-G3BP interaction; 'We could only detect a slight decrease in the cell viability at the higher concentrations tested'; 'the effects tested were mild, and likely insufficient to perform any relevant biological activity'. The authors' own threshold: affinity must be more favourable than NUPR1's affinity for its partners, which 'appears to be close to 10 uM'."
+   },
+   "supersedes": "the abstract-level record for the same PMID, which stood for one pair"
+  }
+ ],
+ "pending_full_text": [
+  {
+   "pmid": "41575228",
+   "doi": "10.1021/acschemneuro.5c00908",
+   "what": "alpha-syn C-terminal domain with imipramine, amitriptyline and doxepin — WaterLOGSY plus CSP, authors' own words 'nonspecific, multiligand binding'; 3 candidate pairs",
+   "route": "not in PMC — built-in browser"
+  },
+  {
+   "pmid": "36744543",
+   "what": "celastrol, high-affinity binding to monomeric alpha-synuclein — the word 'high-affinity' makes it a direct test of 3.4's ceiling",
+   "route": "not in PMC — browser"
+  },
+  {
+   "pmid": "19432426",
+   "what": "multiple independent binding sites for small-molecule inhibitors on c-Myc (JACS 2009) — the field's founding IDR fragment paper, not yet in Table 1",
+   "route": "not in PMC — browser"
+  },
+  {
+   "pmid": "22815918",
+   "pmcid": "PMC3397933",
+   "what": "small-molecule binding and the energy landscape of c-Myc"
+  },
+  {
+   "pmid": "28763125",
+   "what": "small-molecule-induced soluble oligomers of alpha-synuclein — the oligomer-stabilising class on a second target",
+   "route": "not in PMC — browser"
+  },
+  {
+   "pmid": "38116409",
+   "pmcid": "PMC10726465",
+   "what": "AR N-terminal domain small-molecule inhibitors, ACS Med Chem Lett"
+  },
+  {
+   "pmid": "42045150",
+   "pmcid": "PMC13121470",
+   "what": "drugging the AR transactivation domain, SPR and MST, 2026"
+  },
+  {
+   "pmid": "37139712",
+   "what": "AR-NTD inhibitor for castration-resistant prostate cancer",
+   "route": "browser"
+  },
+  {
+   "pmid": "32100577",
+   "pmcid": "PMC8693730",
+   "what": "drugs that directly target the AR IDR — review, use for hand-search"
+  }
+ ],
+ "access_notes": {
+  "2026-11-30 paywall check": "Europe PMC was queried for all ten pending full texts (EXT_ID search, 30 Nov 2026). Nine are isOpenAccess=N and inEPMC=N, i.e. not readable from here without a subscription. Four of those nine were nonetheless closed: three AR papers and the c-Myc energy-landscape paper are in PMC under their PMCIDs and were read through the PubMed connector (PMC8693730, PMC13121470, PMC10726465, PMC3397933), and the NUPR1 paper's full text proved readable on ScienceDirect in the built-in browser. Five remain unread and each is blocked by its publisher rather than by our pipeline: PMID 19432426 (J Am Chem Soc, 10.1021/ja900616b) and PMID 41575228 (ACS Chem Neurosci, 10.1021/acschemneuro.5c00908) sit behind a Cloudflare bot check on pubs.acs.org, which we do not attempt to pass; PMID 36744543 (J Biomol Struct Dyn, 10.1080/07391102.2023.2175379) is on Taylor & Francis, PMID 28763125 (Chemistry, 10.1002/chem.201703001) is on Wiley, and PMID 37139712 (Mol Cancer Ther, 10.1158/1535-7163.mct-22-0237) is on AACR; none of the three was reachable in this session. These five hold the remaining abstract-level pairs, including the seven original Myc inhibitors (19432426) and the celastrol affinity claim (36744543) that section 3.4 flags as unverified. They need a browser signed in to an institution, or the publisher PDFs."
+ }
+}

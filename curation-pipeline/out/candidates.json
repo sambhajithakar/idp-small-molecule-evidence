@@ -1,0 +1,4893 @@
+{
+ "generated": "2026-11-30",
+ "harvest_files": [
+  "pubmed-2026-11-28-watch.json",
+  "pubmed-ar-batch5.json",
+  "pubmed-ar-covalent-batch6.json",
+  "pubmed-asyn-batch1.json",
+  "pubmed-asyn-tau-batch2.json",
+  "pubmed-generic-idp-batch7.json",
+  "pubmed-myc-p53-batch4.json",
+  "pubmed-tau-tdp43-batch3.json"
+ ],
+ "n_records": 143,
+ "n_candidates": 123,
+ "n_dropped": 20,
+ "candidates": [
+  {
+   "pmid": "38973915",
+   "doi": "10.1021/acsomega.4c02516",
+   "title": "Identification of a Cryptic Pocket in Methionine Aminopeptidase-II Using Adaptive Bandit Molecular Dynamics Simulations and Markov State Models.",
+   "journal": "ACS Omega",
+   "year": "2024",
+   "harvest_file": "pubmed-2026-11-28-watch.json",
+   "bucket": "grade_queue_high",
+   "routing_reason": "residue-level evidence plus mutagenesis or a structure: the Tier A questions must be asked of the full text",
+   "extracted": {
+    "residue_level": [
+     "crystal structure"
+    ],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [
+      "Molecular Dynamics Simulation"
+     ],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": [
+      "active site"
+     ]
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "29645362",
+   "doi": "10.1111/febs.14469",
+   "title": "Structural plasticity of the TDRD3 Tudor domain probed by a fragment screening hit.",
+   "journal": "The FEBS journal",
+   "year": "2018",
+   "harvest_file": "pubmed-myc-p53-batch4.json",
+   "bucket": "grade_queue_high",
+   "routing_reason": "residue-level evidence plus mutagenesis or a structure: the Tier A questions must be asked of the full text",
+   "extracted": {
+    "residue_level": [
+     "crystal structure",
+     "PDB"
+    ],
+    "mutagenesis": [],
+    "direct_binding": [
+     "isothermal titration",
+     "fluorescence polari"
+    ],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "27860047",
+   "doi": "10.1002/anie.201608653",
+   "title": "Microsecond Timescale Dynamics of GDP-Bound Ras Underlies the Formation of Novel Inhibitor-Binding Pockets.",
+   "journal": "Angewandte Chemie (International ed. in English)",
+   "year": "2016",
+   "harvest_file": "pubmed-tau-tdp43-batch3.json",
+   "bucket": "grade_queue_high",
+   "routing_reason": "residue-level evidence plus mutagenesis or a structure: the Tier A questions must be asked of the full text",
+   "extracted": {
+    "residue_level": [
+     "crystal structure"
+    ],
+    "mutagenesis": [
+     "G12V"
+    ],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "24818221",
+   "doi": "10.1039/c3dt53635a",
+   "title": "Microwave-assisted synthesis of arene ruthenium(II) complexes [(\u03b7\u2076-RC\u2086H\u2085)Ru(m-MOPIP)Cl]Cl (R = -H and -CH\u2083) as groove binder to c-myc G4 DNA.",
+   "journal": "Dalton transactions (Cambridge, England : 2003)",
+   "year": "2014",
+   "harvest_file": "pubmed-myc-p53-batch4.json",
+   "bucket": "grade_queue_high",
+   "routing_reason": "residue-level evidence plus mutagenesis or a structure: the Tier A questions must be asked of the full text",
+   "extracted": {
+    "residue_level": [
+     "crystal structure"
+    ],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [
+      "docking"
+     ],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P01106"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "41559331",
+   "doi": "10.1007/s00259-025-07695-0",
+   "title": "PET imaging of alpha-synuclein: from radiotracer design through in vitro and in vivo translation.",
+   "journal": "European journal of nuclear medicine and molecular imaging",
+   "year": "2026",
+   "harvest_file": "pubmed-asyn-batch1.json",
+   "bucket": "grade_queue",
+   "routing_reason": "a direct binding or residue-level readout is claimed; full text needed for the controls",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [
+     "surface plasmon",
+     "biolayer interferometry"
+    ],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [
+      "review"
+     ],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [
+      "fibril"
+     ],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P37840",
+     "Q01844"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "40562354",
+   "doi": "10.1016/j.jmb.2025.169302",
+   "title": "NMR in the Age of Modern Biomedical Research and Drug Discovery.",
+   "journal": "Journal of molecular biology",
+   "year": "2025",
+   "harvest_file": "pubmed-generic-idp-batch7.json",
+   "bucket": "grade_queue",
+   "routing_reason": "a direct binding or residue-level readout is claimed; full text needed for the controls",
+   "extracted": {
+    "residue_level": [
+     "cryo-EM"
+    ],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "36605018",
+   "doi": "10.1002/pro.4563",
+   "title": "Distinct conformational changes occur within the intrinsically unstructured pro-domain of pro-Nerve Growth Factor in the presence of ATP and Mg^2^.",
+   "journal": "Protein science : a publication of the Protein Society",
+   "year": "2023",
+   "harvest_file": "pubmed-generic-idp-batch7.json",
+   "bucket": "grade_queue",
+   "routing_reason": "a direct binding or residue-level readout is claimed; full text needed for the controls",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [
+     "isothermal titration"
+    ],
+    "affinity_words": [
+     "dissociation constant"
+    ],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "35910789",
+   "doi": "10.7150/thno.72258",
+   "title": "A surrogate marker for very early-stage tau pathology is detectable by molecular magnetic resonance imaging.",
+   "journal": "Theranostics",
+   "year": "2022",
+   "harvest_file": "pubmed-asyn-tau-batch2.json",
+   "bucket": "grade_queue",
+   "routing_reason": "a direct binding or residue-level readout is claimed; full text needed for the controls",
+   "extracted": {
+    "residue_level": [
+     "pre"
+    ],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [
+      "fibril"
+     ],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10636"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "33941845",
+   "doi": "10.1038/s42003-021-02026-z",
+   "title": "Conformational distortion in a fibril-forming oligomer arrests alpha-Synuclein fibrillation and minimizes its toxic effects.",
+   "journal": "Communications biology",
+   "year": "2021",
+   "harvest_file": "pubmed-asyn-batch1.json",
+   "bucket": "grade_queue",
+   "routing_reason": "a direct binding or residue-level readout is claimed; full text needed for the controls",
+   "extracted": {
+    "residue_level": [
+     "Cryo-EM"
+    ],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [
+      "fibril",
+      "amyloid fibril"
+     ],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P37840"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "32649952",
+   "doi": "10.1016/j.abb.2020.108442",
+   "title": "Pentamidine inhibit S100A4 - p53 interaction and decreases cell proliferation activity.",
+   "journal": "Archives of biochemistry and biophysics",
+   "year": "2020",
+   "harvest_file": "pubmed-myc-p53-batch4.json",
+   "bucket": "grade_queue",
+   "routing_reason": "a direct binding or residue-level readout is claimed; full text needed for the controls",
+   "extracted": {
+    "residue_level": [
+     "HSQC"
+    ],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P04637"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "29476328",
+   "doi": "10.1007/s12104-018-9808-5",
+   "title": "Resonance assignments of an \u03b1-synuclein fibril prepared in Tris buffer at moderate ionic strength.",
+   "journal": "Biomolecular NMR assignments",
+   "year": "2018",
+   "harvest_file": "pubmed-asyn-tau-batch2.json",
+   "bucket": "grade_queue",
+   "routing_reason": "a direct binding or residue-level readout is claimed; full text needed for the controls",
+   "extracted": {
+    "residue_level": [
+     "PDB"
+    ],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [
+      "fibril"
+     ],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P37840"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "29530795",
+   "doi": "10.1016/j.bbagen.2018.03.009",
+   "title": "Amphipathic helical peptides hamper protein-protein interactions of the intrinsically disordered chromatin nuclear protein 1 (NUPR1).",
+   "journal": "Biochimica et biophysica acta. General subjects",
+   "year": "2018",
+   "harvest_file": "pubmed-generic-idp-batch7.json",
+   "bucket": "grade_queue",
+   "routing_reason": "a direct binding or residue-level readout is claimed; full text needed for the controls",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [
+     "ITC",
+     "isothermal titration"
+    ],
+    "affinity_words": [
+     "dissociation constant"
+    ],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [
+      "docking",
+      "in silico"
+     ],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "O60356"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "29433312",
+   "doi": "10.1021/acs.bioconjchem.7b00781",
+   "title": "Human Telomeric G-Quadruplex Selective Fluoro-Isoquinolines Induce Apoptosis in Cancer Cells.",
+   "journal": "Bioconjugate chemistry",
+   "year": "2018",
+   "harvest_file": "pubmed-myc-p53-batch4.json",
+   "bucket": "grade_queue",
+   "routing_reason": "a direct binding or residue-level readout is claimed; full text needed for the controls",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [
+     "FRET"
+    ],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P01106"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "28872299",
+   "doi": "10.1021/acschemneuro.7b00261",
+   "title": "Comparison of \u03b1-Synuclein Fibril Inhibition by Four Different Amyloid Inhibitors.",
+   "journal": "ACS chemical neuroscience",
+   "year": "2017",
+   "harvest_file": "pubmed-asyn-batch1.json",
+   "bucket": "grade_queue",
+   "routing_reason": "a direct binding or residue-level readout is claimed; full text needed for the controls",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [
+     "SPR"
+    ],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [
+      "Fibril"
+     ],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P37840"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "27583469",
+   "doi": "10.1371/journal.pone.0161948",
+   "title": "NMR WaterLOGSY Reveals Weak Binding of Bisphenol A with Amyloid Fibers of a Conserved 11 Residue Peptide from Androgen Receptor.",
+   "journal": "PloS one",
+   "year": "2016",
+   "harvest_file": "pubmed-ar-covalent-batch6.json",
+   "bucket": "grade_queue",
+   "routing_reason": "a direct binding or residue-level readout is claimed; full text needed for the controls",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [
+     "WaterLOGSY"
+    ],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10275"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "27132164",
+   "doi": "10.1016/j.ejmech.2016.04.030",
+   "title": "Alkyne-substituted diminazene as G-quadruplex binders with anticancer activities.",
+   "journal": "European journal of medicinal chemistry",
+   "year": "2016",
+   "harvest_file": "pubmed-myc-p53-batch4.json",
+   "bucket": "grade_queue",
+   "routing_reason": "a direct binding or residue-level readout is claimed; full text needed for the controls",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [
+     "FRET"
+    ],
+    "affinity_words": [
+     "dissociation constant"
+    ],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P01106"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "25734936",
+   "doi": "10.1021/jm501440q",
+   "title": "Perturbation of the c-Myc-Max protein-protein interaction via synthetic \u03b1-helix mimetics.",
+   "journal": "Journal of medicinal chemistry",
+   "year": "2015",
+   "harvest_file": "pubmed-myc-p53-batch4.json",
+   "bucket": "grade_queue",
+   "routing_reason": "a direct binding or residue-level readout is claimed; full text needed for the controls",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [
+     "surface plasmon"
+    ],
+    "affinity_words": [
+     "IC50"
+    ],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P01106"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "42895362",
+   "doi": "10.1002/anie.4950007",
+   "title": "Downsizing Electrophilic MAX-Derived Helical Zipper Peptides to Covalently Bind and Degrade Oncogenic MYC.",
+   "journal": "Angew Chem Int Ed Engl",
+   "year": "2026",
+   "harvest_file": "pubmed-2026-11-28-watch.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P01106"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "42500035",
+   "doi": "10.1021/acscentsci.5c02277",
+   "title": "Targeted Transcriptional Repression by Induced Proximity.",
+   "journal": "ACS Cent Sci",
+   "year": "2026",
+   "harvest_file": "pubmed-2026-11-28-watch.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10275"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "42319868",
+   "doi": "10.1021/acschembio.6c00258",
+   "title": "Chemical Induction of MYC Protein Degradation via MYC-MAX Disruption and 20S Proteasome Activation.",
+   "journal": "ACS Chem Biol",
+   "year": "2026",
+   "harvest_file": "pubmed-2026-11-28-watch.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P01106"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "42283695",
+   "doi": "10.1021/acs.accounts.6c00208",
+   "title": "Structures and Dynamics of Tau Assemblies from Solid-State NMR.",
+   "journal": "Accounts of chemical research",
+   "year": "2026",
+   "harvest_file": "pubmed-asyn-tau-batch2.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [
+      "fibril"
+     ],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10636"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "41319337",
+   "doi": "10.1002/cmdc.202500554",
+   "title": "Nature-Inspired MYC Inhibitor Disrupts MYC-Driven Glycolysis and Restricts Ovarian Tumor Growth.",
+   "journal": "ChemMedChem",
+   "year": "2026",
+   "harvest_file": "pubmed-myc-p53-batch4.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P01106",
+     "P04637"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "41855638",
+   "doi": "10.1016/j.bioorg.2026.109763",
+   "title": "Gossypol suppresses tumorigenesis through inhibition of multiple deubiquitinating enzymes.",
+   "journal": "Bioorganic chemistry",
+   "year": "2026",
+   "harvest_file": "pubmed-myc-p53-batch4.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P01106",
+     "O60356"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "40881400",
+   "doi": "10.1021/jacsau.5c00269",
+   "title": "Lysine-Targeting Inhibitors of Amyloidogenic Protein Aggregation: A Promise for Neurodegenerative Proteinopathies.",
+   "journal": "JACS Au",
+   "year": "2025",
+   "harvest_file": "pubmed-asyn-batch1.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P37840",
+     "P10636"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "41078085",
+   "doi": "10.1002/cbic.202500578",
+   "title": "Interactions of Neurodegenerative Disease Positron Emission Tomography Imaging Probe Candidates with the C-Terminus of \u03b1-Synuclein Fibrils.",
+   "journal": "Chembiochem : a European journal of chemical biology",
+   "year": "2025",
+   "harvest_file": "pubmed-asyn-batch1.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [
+      "Fibril"
+     ],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P37840"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "40070456",
+   "doi": "10.1039/d4md00833b",
+   "title": "Site-specific molecular glues for the 14-3-3/Tau pS214 protein-protein interaction via reversible covalent imine tethering.",
+   "journal": "RSC medicinal chemistry",
+   "year": "2025",
+   "harvest_file": "pubmed-asyn-tau-batch2.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10636"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "39912211",
+   "doi": "10.1002/anie.202420134",
+   "title": "Revealing the Potential of a Chimaera: a Peptide-Peptide Nucleic Acid Molecule Designed To Interact with the SARS-CoV-2 Nucleocapsid Protein.",
+   "journal": "Angewandte Chemie (International ed. in English)",
+   "year": "2025",
+   "harvest_file": "pubmed-generic-idp-batch7.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P0DTC9"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "40406608",
+   "doi": "10.1093/pnasnexus/pgaf152",
+   "title": "Conformational modulation of intrinsically disordered transactivation domains for cancer therapy.",
+   "journal": "PNAS nexus",
+   "year": "2025",
+   "harvest_file": "pubmed-myc-p53-batch4.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P01106",
+     "P04637",
+     "P10275"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "39908090",
+   "doi": "10.1021/acs.jpcb.4c06423",
+   "title": "Exploring the Potential Interaction between the Functional Prion Protein CPEB3 and the Amyloidogenic Pathogenic Protein Tau.",
+   "journal": "The journal of physical chemistry. B",
+   "year": "2025",
+   "harvest_file": "pubmed-tau-tdp43-batch3.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [
+      "DLS"
+     ],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [
+      "fibril"
+     ],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10636"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "39053630",
+   "doi": "10.1016/j.steroids.2024.109482",
+   "title": "Inhibitors of the transactivation domain of androgen receptor as a therapy for prostate cancer.",
+   "journal": "Steroids",
+   "year": "2024",
+   "harvest_file": "pubmed-ar-batch5.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10275"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "38950202",
+   "doi": "10.1097/cmr.0000000000000982",
+   "title": "Interfering with aggregated \u03b1-synuclein in advanced melanoma leads to a major upregulation of MHC class II proteins.",
+   "journal": "Melanoma research",
+   "year": "2024",
+   "harvest_file": "pubmed-asyn-batch1.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P37840"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "38512672",
+   "doi": "10.1007/978-1-0716-3629-9_15",
+   "title": "Phosphorylation of Tau Protein by CDK2/cyclin A and GSK3\u03b2 Recombinant Kinases: Analysis of Phosphorylation Patterns by Nuclear Magnetic Resonance Spectroscopy.",
+   "journal": "Methods in molecular biology (Clifton, N.J.)",
+   "year": "2024",
+   "harvest_file": "pubmed-asyn-tau-batch2.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [
+      "fibril"
+     ],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10636"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "38116409",
+   "doi": "10.1021/acsmedchemlett.3c00426",
+   "title": "Synthesis and Evaluation of Small Molecule Inhibitors of the Androgen Receptor N-Terminal Domain.",
+   "journal": "ACS medicinal chemistry letters",
+   "year": "2023",
+   "harvest_file": "pubmed-ar-batch5.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10275"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "36937838",
+   "doi": "10.3389/fphar.2023.1137783",
+   "title": "Urolithin A analog inhibits castration-resistant prostate cancer by targeting the androgen receptor and its variant, androgen receptor-variant 7.",
+   "journal": "Frontiers in pharmacology",
+   "year": "2023",
+   "harvest_file": "pubmed-ar-covalent-batch6.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10275"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "37037308",
+   "doi": "10.1016/j.ymeth.2023.04.002",
+   "title": "Anle138b interaction in \u03b1-synuclein aggregates by dynamic nuclear polarization NMR.",
+   "journal": "Methods (San Diego, Calif.)",
+   "year": "2023",
+   "harvest_file": "pubmed-asyn-batch1.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [
+      "fibril"
+     ],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P37840"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "36898832",
+   "doi": "10.1523/eneuro.0503-22.2023",
+   "title": "Characterization of the Tau Interactome in Human Brain Reveals Isoform-Dependent Interaction with 14-3-3 Family Proteins.",
+   "journal": "eNeuro",
+   "year": "2023",
+   "harvest_file": "pubmed-asyn-tau-batch2.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10636"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "36107327",
+   "doi": "10.1007/978-3-031-11836-4_18",
+   "title": "Drugging the Undruggable: Targeting the N-Terminal Domain of Nuclear Hormone Receptors.",
+   "journal": "Advances in experimental medicine and biology",
+   "year": "2022",
+   "harvest_file": "pubmed-ar-batch5.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10275"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "34298700",
+   "doi": "10.3390/cancers13143488",
+   "title": "Development of an Androgen Receptor Inhibitor Targeting the N-Terminal Domain of Androgen Receptor for Treatment of Castration Resistant Prostate Cancer.",
+   "journal": "Cancers",
+   "year": "2021",
+   "harvest_file": "pubmed-ar-covalent-batch6.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10275"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "34251376",
+   "doi": "10.1039/d1an00698c",
+   "title": "Electrochemical flow injection analysis of the interaction between pyrroloquinoline quinone (PQQ) and \u03b1-synuclein peptides related to Parkinson's disease.",
+   "journal": "The Analyst",
+   "year": "2021",
+   "harvest_file": "pubmed-asyn-batch1.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [
+     "E46K"
+    ],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P37840"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "34684701",
+   "doi": "10.3390/molecules26206120",
+   "title": "The Amyloid Fibril-Forming \u03b2-Sheet Regions of Amyloid \u03b2 and \u03b1-Synuclein Preferentially Interact with the Molecular Chaperone 14-3-3\u03b6.",
+   "journal": "Molecules (Basel, Switzerland)",
+   "year": "2021",
+   "harvest_file": "pubmed-asyn-batch1.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [
+     "A53T"
+    ],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [
+      "Fibril",
+      "Amyloid Fibril"
+     ],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P37840",
+     "P05067"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "32100577",
+   "doi": "10.1080/17460441.2020.1732920",
+   "title": "Discovery of drugs that directly target the intrinsically disordered region of the androgen receptor.",
+   "journal": "Expert opinion on drug discovery",
+   "year": "2020",
+   "harvest_file": "pubmed-ar-covalent-batch6.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10275"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "32223236",
+   "doi": "10.1021/acs.jmedchem.0c00224",
+   "title": "Discovery of WD Repeat-Containing Protein 5 (WDR5)-MYC Inhibitors Using Fragment-Based Methods and Structure-Based Design.",
+   "journal": "Journal of medicinal chemistry",
+   "year": "2020",
+   "harvest_file": "pubmed-myc-p53-batch4.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P01106"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "30297360",
+   "doi": "10.1158/1535-7163.mct-18-0432",
+   "title": "Hsp70 Binds to the Androgen Receptor N-terminal Domain and Modulates the Receptor Function in Prostate Cancer Cells.",
+   "journal": "Molecular cancer therapeutics",
+   "year": "2019",
+   "harvest_file": "pubmed-ar-covalent-batch6.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10275"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "31395886",
+   "doi": "10.1038/s41467-019-11594-y",
+   "title": "Hsp70 and Hsp40 inhibit an inter-domain interaction necessary for transcriptional activity in the androgen receptor.",
+   "journal": "Nature communications",
+   "year": "2019",
+   "harvest_file": "pubmed-ar-covalent-batch6.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10275"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "31217428",
+   "doi": "10.1038/s41467-019-10523-3",
+   "title": "Small-molecule targeting of MUSASHI RNA-binding activity in acute myeloid leukemia.",
+   "journal": "Nature communications",
+   "year": "2019",
+   "harvest_file": "pubmed-myc-p53-batch4.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P01106"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "29722962",
+   "doi": "10.1021/acschemneuro.8b00118",
+   "title": "Inhibition of 14-3-3/Tau by Hybrid Small-Molecule Peptides Operating via Two Different Binding Modes.",
+   "journal": "ACS chemical neuroscience",
+   "year": "2018",
+   "harvest_file": "pubmed-asyn-tau-batch2.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [
+      "fibril"
+     ],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10636"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "29539391",
+   "doi": "10.1016/j.bpj.2018.01.003",
+   "title": "Binding Modes of Phthalocyanines to Amyloid \u03b2 Peptide and Their Effects on Amyloid Fibril Formation.",
+   "journal": "Biophysical journal",
+   "year": "2018",
+   "harvest_file": "pubmed-tau-tdp43-batch3.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [
+      "Fibril",
+      "Amyloid Fibril"
+     ],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10636",
+     "P05067"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "27628492",
+   "doi": "10.1634/theoncologist.2016-0161",
+   "title": "Targeting the N-Terminal Domain of the Androgen Receptor: A New Approach for the Treatment of Advanced Prostate Cancer.",
+   "journal": "The oncologist",
+   "year": "2016",
+   "harvest_file": "pubmed-ar-batch5.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10275"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "26996940",
+   "doi": "10.1016/j.jmb.2016.03.010",
+   "title": "Regulation of Microtubule Assembly by Tau and not by Pin1.",
+   "journal": "Journal of molecular biology",
+   "year": "2016",
+   "harvest_file": "pubmed-asyn-tau-batch2.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10636"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "26286633",
+   "doi": "10.1038/srep13183",
+   "title": "A Nucleus-Imaging Probe That Selectively Stabilizes a Minor Conformation of c-MYC G-quadruplex and Down-regulates c-MYC Transcription in Human Cancer Cells.",
+   "journal": "Scientific reports",
+   "year": "2015",
+   "harvest_file": "pubmed-myc-p53-batch4.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P01106"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "25882706",
+   "doi": "10.1093/hmg/ddv135",
+   "title": "The active Hsc70/tau complex can be exploited to enhance tau turnover without damaging microtubule dynamics.",
+   "journal": "Human molecular genetics",
+   "year": "2015",
+   "harvest_file": "pubmed-tau-tdp43-batch3.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10636"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "24907278",
+   "doi": "10.1074/jbc.m114.554667",
+   "title": "How epigallocatechin gallate can inhibit \u03b1-synuclein oligomer toxicity in vitro.",
+   "journal": "The Journal of biological chemistry",
+   "year": "2014",
+   "harvest_file": "pubmed-asyn-tau-batch2.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [
+      "fibril",
+      "amyloid fibril",
+      "oligomer toxicity"
+     ],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P37840"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "23722902",
+   "doi": "10.1172/jci66398",
+   "title": "An androgen receptor N-terminal domain antagonist for treating prostate cancer.",
+   "journal": "The Journal of clinical investigation",
+   "year": "2013",
+   "harvest_file": "pubmed-ar-batch5.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10275"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "23689371",
+   "doi": "10.1074/jbc.m113.463828",
+   "title": "Structural transformation of the amyloidogenic core region of TDP-43 protein initiates its aggregation and cytoplasmic inclusion.",
+   "journal": "The Journal of biological chemistry",
+   "year": "2013",
+   "harvest_file": "pubmed-tau-tdp43-batch3.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "Q13148"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "22815918",
+   "doi": "10.1371/journal.pone.0041070",
+   "title": "The impact of small molecule binding on the energy landscape of the intrinsically disordered protein C-myc.",
+   "journal": "PloS one",
+   "year": "2012",
+   "harvest_file": "pubmed-generic-idp-batch7.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P01106"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "23106332",
+   "doi": "10.1021/ja306519h",
+   "title": "Small-molecule inhibition of c-MYC:MAX leucine zipper formation is revealed by ion mobility mass spectrometry.",
+   "journal": "Journal of the American Chemical Society",
+   "year": "2012",
+   "harvest_file": "pubmed-myc-p53-batch4.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P01106"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "21285252",
+   "doi": "10.1158/0008-5472.can_10-3398",
+   "title": "Small molecule inhibitors targeting the \"achilles' heel\" of androgen receptor activity.",
+   "journal": "Cancer research",
+   "year": "2011",
+   "harvest_file": "pubmed-ar-batch5.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10275"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "19948969",
+   "doi": "10.1073/pnas.0902603106",
+   "title": "Structural and mechanistic basis behind the inhibitory interaction of PcTS on alpha-synuclein amyloid fibril formation.",
+   "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+   "year": "2009",
+   "harvest_file": "pubmed-asyn-tau-batch2.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [
+      "fibril",
+      "aggregation inhibitor",
+      "amyloid fibril"
+     ],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P37840"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "18391200",
+   "doi": "10.1073/pnas.0801353105",
+   "title": "Structure of tumor suppressor p53 and its intrinsically disordered N-terminal transactivation domain.",
+   "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+   "year": "2008",
+   "harvest_file": "pubmed-myc-p53-batch4.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P04637"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "16212558",
+   "doi": "10.1042/bj20050823",
+   "title": "Biochemical characterization of androgen receptor-interacting protein 4.",
+   "journal": "The Biochemical journal",
+   "year": "2006",
+   "harvest_file": "pubmed-ar-covalent-batch6.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10275"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "16981712",
+   "doi": "10.1021/bi052614s",
+   "title": "Conformational properties of the SDS-bound state of alpha-synuclein probed by limited proteolysis: unexpected rigidity of the acidic C-terminal tail.",
+   "journal": "Biochemistry",
+   "year": "2006",
+   "harvest_file": "pubmed-asyn-tau-batch2.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P37840"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "17182990",
+   "doi": "10.1056/nejmoa054625",
+   "title": "PET of brain amyloid and tau in mild cognitive impairment.",
+   "journal": "The New England journal of medicine",
+   "year": "2006",
+   "harvest_file": "pubmed-tau-tdp43-batch3.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [
+      "fibril"
+     ],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10636"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "16669657",
+   "doi": "10.1021/ja061301x",
+   "title": "Site-selective binding and dual mode recognition of serum albumin by a squaraine dye.",
+   "journal": "Journal of the American Chemical Society",
+   "year": "2006",
+   "harvest_file": "pubmed-tau-tdp43-batch3.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10636"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "15628875",
+   "doi": "10.1021/bi048448q",
+   "title": "A topological model of the interaction between alpha-synuclein and sodium dodecyl sulfate micelles.",
+   "journal": "Biochemistry",
+   "year": "2005",
+   "harvest_file": "pubmed-asyn-tau-batch2.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P37840"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "15369388",
+   "doi": "10.1021/jm0497803",
+   "title": "NMR-driven discovery of benzoylanthranilic acid inhibitors of far upstream element binding protein binding to the human oncogene c-myc promoter.",
+   "journal": "Journal of medicinal chemistry",
+   "year": "2004",
+   "harvest_file": "pubmed-myc-p53-batch4.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P01106"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "11390269",
+   "doi": "10.1007/bf02668095",
+   "title": "Albumin-bound MRI contrast agents: the dilemma of the rotational correlation time.",
+   "journal": "Magma (New York, N.Y.)",
+   "year": "2001",
+   "harvest_file": "pubmed-tau-tdp43-batch3.json",
+   "bucket": "screen_again",
+   "routing_reason": "on-topic target but no readout visible in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10636"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "43093663",
+   "doi": "10.3390/pharmaceutics18111378",
+   "title": "Targeted Degradation of the c-Myc Oncoprotein: Molecular Mechanisms, Technological Platforms, and Therapeutic Perspectives in Oncology.",
+   "journal": "Pharmaceutics",
+   "year": "2026",
+   "harvest_file": "pubmed-2026-11-28-watch.json",
+   "bucket": "handsearch_source",
+   "routing_reason": "reads as a review: use it as a reference-list hand-search source, not as a pair",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [
+      "review"
+     ],
+     "computational_only": [],
+     "peptide_or_biologic": [
+      "degrader",
+      "oligonucleotide"
+     ],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P01106"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "42943275",
+   "doi": "10.3390/ph19101578",
+   "title": "Drugging the Undruggable in Oncology: Structural Computation, Machine Learning, and Generative AI for Historically Intractable Targets.",
+   "journal": "Pharmaceuticals (Basel)",
+   "year": "2026",
+   "harvest_file": "pubmed-2026-11-28-watch.json",
+   "bucket": "handsearch_source",
+   "routing_reason": "reads as a review: use it as a reference-list hand-search source, not as a pair",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [
+     "G12C"
+    ],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [
+      "review"
+     ],
+     "computational_only": [
+      "docking",
+      "Machine Learning",
+      "deep learning"
+     ],
+     "peptide_or_biologic": [
+      "degrader"
+     ],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P01106",
+     "P04637"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "42492506",
+   "doi": "10.1016/j.molcel.2026.07.004",
+   "title": "BRD4: From molecular understanding to therapeutics development.",
+   "journal": "Mol Cell",
+   "year": "2026",
+   "harvest_file": "pubmed-2026-11-28-watch.json",
+   "bucket": "handsearch_source",
+   "routing_reason": "reads as a review: use it as a reference-list hand-search source, not as a pair",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [
+      "review"
+     ],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": [
+      "Bromodomain"
+     ]
+    },
+    "targets_matched": [
+     "O60885"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "41544581",
+   "doi": "10.1016/j.ejmech.2026.118580",
+   "title": "Small-molecule modulators of the androgen receptor N-terminal domain: Advances in medicinal chemistry for prostate cancer.",
+   "journal": "European journal of medicinal chemistry",
+   "year": "2026",
+   "harvest_file": "pubmed-ar-batch5.json",
+   "bucket": "handsearch_source",
+   "routing_reason": "reads as a review: use it as a reference-list hand-search source, not as a pair",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [
+      "review"
+     ],
+     "computational_only": [],
+     "peptide_or_biologic": [
+      "degrader"
+     ],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10275"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "39359255",
+   "doi": "10.3389/fphar.2024.1451957",
+   "title": "N-terminal domain of androgen receptor is a major therapeutic barrier and potential pharmacological target for treating castration resistant prostate cancer: a comprehensive review.",
+   "journal": "Frontiers in pharmacology",
+   "year": "2024",
+   "harvest_file": "pubmed-ar-batch5.json",
+   "bucket": "handsearch_source",
+   "routing_reason": "reads as a review: use it as a reference-list hand-search source, not as a pair",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [
+      "review"
+     ],
+     "computational_only": [
+      "molecular dynamics simulation"
+     ],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10275"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "36107320",
+   "doi": "10.1007/978-3-031-11836-4_11",
+   "title": "AR Structural Variants and Prostate Cancer.",
+   "journal": "Advances in experimental medicine and biology",
+   "year": "2022",
+   "harvest_file": "pubmed-ar-batch5.json",
+   "bucket": "handsearch_source",
+   "routing_reason": "reads as a review: use it as a reference-list hand-search source, not as a pair",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [
+      "review"
+     ],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10275"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "33076388",
+   "doi": "10.3390/biomedicines8100422",
+   "title": "The Androgen Receptor in Prostate Cancer: Effect of Structure, Ligands and Spliced Variants on Therapy.",
+   "journal": "Biomedicines",
+   "year": "2020",
+   "harvest_file": "pubmed-ar-batch5.json",
+   "bucket": "handsearch_source",
+   "routing_reason": "reads as a review: use it as a reference-list hand-search source, not as a pair",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [
+      "review"
+     ],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10275"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "30569509",
+   "doi": "10.1002/med.21558",
+   "title": "A magic drug target: Androgen receptor.",
+   "journal": "Medicinal research reviews",
+   "year": "2019",
+   "harvest_file": "pubmed-ar-batch5.json",
+   "bucket": "handsearch_source",
+   "routing_reason": "reads as a review: use it as a reference-list hand-search source, not as a pair",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [
+      "review"
+     ],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10275"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "27212126",
+   "doi": "10.4103/1008-682x.181081",
+   "title": "A sting in the tail: the N-terminal domain of the androgen receptor as a drug target.",
+   "journal": "Asian journal of andrology",
+   "year": "2016",
+   "harvest_file": "pubmed-ar-batch5.json",
+   "bucket": "handsearch_source",
+   "routing_reason": "reads as a review: use it as a reference-list hand-search source, not as a pair",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [
+      "review"
+     ],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10275"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "21822504",
+   "doi": "10.1039/c1mb05249g",
+   "title": "Intrinsic disorder in the androgen receptor: identification, characterisation and drugability.",
+   "journal": "Molecular bioSystems",
+   "year": "2012",
+   "harvest_file": "pubmed-ar-batch5.json",
+   "bucket": "handsearch_source",
+   "routing_reason": "reads as a review: use it as a reference-list hand-search source, not as a pair",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [
+      "review"
+     ],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10275"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "20030610",
+   "doi": "10.2174/138161210790963850",
+   "title": "Peptide antagonist of the androgen receptor.",
+   "journal": "Current pharmaceutical design",
+   "year": "2010",
+   "harvest_file": "pubmed-ar-batch5.json",
+   "bucket": "handsearch_source",
+   "routing_reason": "reads as a review: use it as a reference-list hand-search source, not as a pair",
+   "extracted": {
+    "residue_level": [
+     "crystal structure"
+    ],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [
+      "review"
+     ],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10275"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "42579896",
+   "doi": "10.1016/j.compbiolchem.2026.109292",
+   "title": "Fused framework for predicting binding affinity to \u0251-synuclein using three-dimensional molecular graphs and attention.",
+   "journal": "Comput Biol Chem",
+   "year": "2026",
+   "harvest_file": "pubmed-2026-11-28-watch.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [
+      "deep learning"
+     ],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [
+      "fibril"
+     ],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "43001922",
+   "doi": "10.1021/acs.jcim.6c02197",
+   "title": "Drugging Pockets at the Surface of c-MYC Oncoproteins Revealed by Well-Tempered Metadynamics.",
+   "journal": "J Chem Inf Model",
+   "year": "2026",
+   "harvest_file": "pubmed-2026-11-28-watch.json",
+   "bucket": "off_topic",
+   "routing_reason": "computational only, no experimental binding readout in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [
+      "docking"
+     ],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P01106"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "42913553",
+   "doi": "10.1021/jacs.6c05891",
+   "title": "Binding without Docking: Small-Molecule Binding Paths on Disordered Proteins.",
+   "journal": "J Am Chem Soc",
+   "year": "2026",
+   "harvest_file": "pubmed-2026-11-28-watch.json",
+   "bucket": "off_topic",
+   "routing_reason": "computational only, no experimental binding readout in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [
+     "dissociation constant"
+    ],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [
+      "Docking"
+     ],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P37840",
+     "P05067"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "42668393",
+   "doi": "10.1002/asia.70961",
+   "title": "Polyphenols at the Helm: Excited State Photophysics and Mechanistic Insights Into Protein-Aggregation Inhibition Through Ultrafast Studies.",
+   "journal": "Chem Asian J",
+   "year": "2026",
+   "harvest_file": "pubmed-2026-11-28-watch.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "42227120",
+   "doi": "10.1080/07391102.2026.2671163",
+   "title": "Overinvestment in ultra\u2011rare APOE variants and highly speculative apoE-inhibitor docking risks undermining translational progress in sporadic Alzheimer's disease.",
+   "journal": "J Biomol Struct Dyn",
+   "year": "2026",
+   "harvest_file": "pubmed-2026-11-28-watch.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [
+      "docking"
+     ],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "42682201",
+   "doi": "10.1021/acschembio.6c00462",
+   "title": "Development of Oligo-PROTACs That Target C/EBP\u03b1.",
+   "journal": "ACS Chem Biol",
+   "year": "2026",
+   "harvest_file": "pubmed-2026-11-28-watch.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [
+      "PROTAC",
+      "Oligonucleotide"
+     ],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "42631698",
+   "doi": "10.1021/acschembio.6c00096",
+   "title": "Tau-Targeted PROTACs Degrade Pathology-Associated Tau and Improve Memory in Alzheimer's Disease Models.",
+   "journal": "ACS Chem Biol",
+   "year": "2026",
+   "harvest_file": "pubmed-2026-11-28-watch.json",
+   "bucket": "off_topic",
+   "routing_reason": "ligand reads as a peptide/biologic, outside \u00a72.2's drug-like small-molecule criterion",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [
+      "PROTAC",
+      "degrader"
+     ],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10636"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "42489335",
+   "doi": "10.1002/advs.76703",
+   "title": "Current Challenges of Transcription Compartmentalization Research.",
+   "journal": "Adv Sci (Weinh)",
+   "year": "2026",
+   "harvest_file": "pubmed-2026-11-28-watch.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "42405052",
+   "doi": "10.1039/d6ra04117e",
+   "title": "Inhibition of protein-protein interactions among tubulins in vitro and in cellulo using C-terminal-binding nanoparticles.",
+   "journal": "RSC Adv",
+   "year": "2026",
+   "harvest_file": "pubmed-2026-11-28-watch.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "42521655",
+   "doi": "10.1002/2211-5463.70312",
+   "title": "Adenosine triphosphate as a modulator of protein interactions and stability.",
+   "journal": "FEBS Open Bio",
+   "year": "2026",
+   "harvest_file": "pubmed-2026-11-28-watch.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [
+      "fibril"
+     ],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "43069579",
+   "doi": "10.1002/pro.70881",
+   "title": "Peptide docking methods underperform for binding pockets that are intrinsically disordered.",
+   "journal": "Protein Sci",
+   "year": "2026",
+   "harvest_file": "pubmed-2026-11-28-watch.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [
+      "docking",
+      "Deep learning"
+     ],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "42248893",
+   "doi": "10.1038/s41467-026-73863-x",
+   "title": "Targeting the intrinsically disordered AR-NTD through a machine learning-based enhanced sampling workflow.",
+   "journal": "Nature communications",
+   "year": "2026",
+   "harvest_file": "pubmed-ar-covalent-batch6.json",
+   "bucket": "off_topic",
+   "routing_reason": "computational only, no experimental binding readout in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [
+      "virtual screen",
+      "machine learning"
+     ],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10636",
+     "P10275"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "42331316",
+   "doi": "10.1016/j.jare.2026.06.026",
+   "title": "A \u03b1-synuclein aggregation inhibitor exerts neuroprotective effects via mitochondrial resilience in Parkinson's disease.",
+   "journal": "Journal of advanced research",
+   "year": "2026",
+   "harvest_file": "pubmed-asyn-batch1.json",
+   "bucket": "off_topic",
+   "routing_reason": "computational only, no experimental binding readout in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [
+     "A53T"
+    ],
+    "direct_binding": [],
+    "affinity_words": [
+     "Kd"
+    ],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [
+      "virtual screen"
+     ],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [
+      "fibril",
+      "aggregation inhibitor"
+     ],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P37840"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "43048461",
+   "doi": "10.1021/acsptsci.6c00284",
+   "title": "Pharmacological Study of Novel Small-Molecule Inhibitors Targeting B\u2011Cell Lymphoma 9/\u03b2-Catenin in the Treatment of Glioma.",
+   "journal": "ACS pharmacology & translational science",
+   "year": "2026",
+   "harvest_file": "pubmed-myc-p53-batch4.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [
+      "docking"
+     ],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "41723239",
+   "doi": "10.1038/s42004-026-01934-7",
+   "title": "Single-scan detection of ligand-binding using hyperpolarization and low-field relaxation.",
+   "journal": "Communications chemistry",
+   "year": "2026",
+   "harvest_file": "pubmed-tau-tdp43-batch3.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "40999784",
+   "doi": "10.1002/anie.202508518",
+   "title": "Sulfinyl Aziridines as Stereoselective Covalent Destabilizing Degraders of the Oncogenic Transcription Factor MYC.",
+   "journal": "Angewandte Chemie (International ed. in English)",
+   "year": "2025",
+   "harvest_file": "pubmed-ar-covalent-batch6.json",
+   "bucket": "off_topic",
+   "routing_reason": "ligand reads as a peptide/biologic, outside \u00a72.2's drug-like small-molecule criterion",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [
+     "Mutagenesis"
+    ],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [
+      "stereoisomer",
+      "Stereoselectiv",
+      "diastereomer"
+     ],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [
+      "Degrader"
+     ],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P01106"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "39990458",
+   "doi": "10.1101/2025.02.12.637117",
+   "title": "Covalent Destabilizing Degrader of AR and AR-V7 in Androgen-Independent Prostate Cancer Cells.",
+   "journal": "bioRxiv : the preprint server for biology",
+   "year": "2025",
+   "harvest_file": "pubmed-ar-covalent-batch6.json",
+   "bucket": "off_topic",
+   "routing_reason": "ligand reads as a peptide/biologic, outside \u00a72.2's drug-like small-molecule criterion",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [
+      "Degrader"
+     ],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10275"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "40060528",
+   "doi": "10.1101/2025.02.24.639755",
+   "title": "Sulfinyl Aziridines as Stereoselective Covalent Destabilizing Degraders of the Oncogenic Transcription Factor MYC.",
+   "journal": "bioRxiv : the preprint server for biology",
+   "year": "2025",
+   "harvest_file": "pubmed-ar-covalent-batch6.json",
+   "bucket": "off_topic",
+   "routing_reason": "ligand reads as a peptide/biologic, outside \u00a72.2's drug-like small-molecule criterion",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [
+     "Mutagenesis"
+    ],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [
+      "stereoisomer",
+      "Stereoselectiv",
+      "diastereomer"
+     ],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [
+      "Degrader"
+     ],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P01106"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "39708056",
+   "doi": "10.1021/acs.biochem.4c00536",
+   "title": "Disruption of Molecular Interactions between the G3BP1 Stress Granule Host Protein and the Nucleocapsid (NTD-N) Protein Impedes SARS-CoV-2 Virus Replication.",
+   "journal": "Biochemistry",
+   "year": "2025",
+   "harvest_file": "pubmed-ar-covalent-batch6.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [
+     "mutagenesis"
+    ],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [
+      "in silico"
+     ],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "40068133",
+   "doi": "10.1021/acs.biochem.5c00016",
+   "title": "Binding Sites of a PET Ligand in Tau Fibrils with the Alzheimer's Disease Fold from ^19^F and ^13^C Solid-State NMR.",
+   "journal": "Biochemistry",
+   "year": "2025",
+   "harvest_file": "pubmed-asyn-tau-batch2.json",
+   "bucket": "off_topic",
+   "routing_reason": "computational only, no experimental binding readout in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [
+      "docking"
+     ],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [
+      "Fibril",
+      "amyloid fibril"
+     ],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10636"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "40945576",
+   "doi": "10.1016/j.jmb.2025.169437",
+   "title": "Exploring the Role of Structural and Dynamic Complexity in SARS-CoV-2 Nucleocapsid Protein-Heparin Interactions by NMR.",
+   "journal": "Journal of molecular biology",
+   "year": "2025",
+   "harvest_file": "pubmed-generic-idp-batch7.json",
+   "bucket": "off_topic",
+   "routing_reason": "computational only, no experimental binding readout in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [
+      "Molecular dynamics simulation"
+     ],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P0DTC9"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "38251829",
+   "doi": "10.1021/jacs.3c11614",
+   "title": "Picosecond Dynamics of a Small Molecule in Its Bound State with an Intrinsically Disordered Protein.",
+   "journal": "Journal of the American Chemical Society",
+   "year": "2024",
+   "harvest_file": "pubmed-asyn-tau-batch2.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "36988562",
+   "doi": "10.1021/acs.jcim.2c01595",
+   "title": "Structure Determination of Challenging Protein-Peptide Complexes Combining NMR Chemical Shift Data and Molecular Dynamics Simulations.",
+   "journal": "Journal of chemical information and modeling",
+   "year": "2023",
+   "harvest_file": "pubmed-ar-covalent-batch6.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [
+      "Molecular Dynamics Simulation"
+     ],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "37847372",
+   "doi": "10.1007/s40120-023-00548-8",
+   "title": "Roadmap for C9ORF72 in Frontotemporal Dementia and Amyotrophic Lateral Sclerosis: Report on the C9ORF72 FTD/ALS Summit.",
+   "journal": "Neurology and therapy",
+   "year": "2023",
+   "harvest_file": "pubmed-tau-tdp43-batch3.json",
+   "bucket": "off_topic",
+   "routing_reason": "ligand reads as a peptide/biologic, outside \u00a72.2's drug-like small-molecule criterion",
+   "extracted": {
+    "residue_level": [
+     "pre"
+    ],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [
+      "oligonucleotide"
+     ],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "Q13148"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "35452682",
+   "doi": "10.1016/j.jbc.2022.101963",
+   "title": "\u03b1\u03b1-hub coregulator structure and flexibility determine transcription factor binding and selection in regulatory interactomes.",
+   "journal": "The Journal of biological chemistry",
+   "year": "2022",
+   "harvest_file": "pubmed-ar-covalent-batch6.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "36104315",
+   "doi": "10.1038/s41467-022-32797-w",
+   "title": "The clinical drug candidate anle138b binds in a cavity of lipidic \u03b1-synuclein fibrils.",
+   "journal": "Nature communications",
+   "year": "2022",
+   "harvest_file": "pubmed-asyn-batch1.json",
+   "bucket": "off_topic",
+   "routing_reason": "computational only, no experimental binding readout in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [
+      "molecular dynamics simulation"
+     ],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [
+      "fibril"
+     ],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P37840"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "35919434",
+   "doi": "10.1039/d2sc02819k",
+   "title": "Epitope alteration by small molecules and applications in drug discovery.",
+   "journal": "Chemical science",
+   "year": "2022",
+   "harvest_file": "pubmed-asyn-tau-batch2.json",
+   "bucket": "off_topic",
+   "routing_reason": "ligand reads as a peptide/biologic, outside \u00a72.2's drug-like small-molecule criterion",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [
+      "antibody"
+     ],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10636",
+     "P05067"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "35655760",
+   "doi": "10.3389/fmolb.2022.906437",
+   "title": "AlphaFold 2 and NMR Spectroscopy: Partners to Understand Protein Structure, Dynamics and Function.",
+   "journal": "Frontiers in molecular biosciences",
+   "year": "2022",
+   "harvest_file": "pubmed-generic-idp-batch7.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "34516045",
+   "doi": "10.1002/pro.4181",
+   "title": "nightshift: A Python program for plotting simulated NMR spectra from assigned chemical shifts from the Biological Magnetic Resonance Data Bank.",
+   "journal": "Protein science : a publication of the Protein Society",
+   "year": "2022",
+   "harvest_file": "pubmed-generic-idp-batch7.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "34687712",
+   "doi": "10.1016/j.jmb.2021.167320",
+   "title": "Flanking Disorder of the Folded \u03b1\u03b1-Hub Domain from Radical Induced Cell Death1 Affects Transcription Factor Binding by Ensemble Redistribution.",
+   "journal": "Journal of molecular biology",
+   "year": "2021",
+   "harvest_file": "pubmed-generic-idp-batch7.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "34019284",
+   "doi": "10.1007/978-1-0716-1476-1_2",
+   "title": "Methods of Expression, Purification, and Preparation of the c-Myc b-HLH-LZ for Its Biophysical Characterization.",
+   "journal": "Methods in molecular biology (Clifton, N.J.)",
+   "year": "2021",
+   "harvest_file": "pubmed-myc-p53-batch4.json",
+   "bucket": "off_topic",
+   "routing_reason": "computational only, no experimental binding readout in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [
+      "docking"
+     ],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P01106"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "31678143",
+   "doi": "10.1016/j.bbagen.2019.129456",
+   "title": "How does the mood stabilizer lithium bind ATP, the energy currency of the cell: Insights from solid-state NMR.",
+   "journal": "Biochimica et biophysica acta. General subjects",
+   "year": "2020",
+   "harvest_file": "pubmed-tau-tdp43-batch3.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "30234016",
+   "doi": "10.3389/fonc.2018.00353",
+   "title": "Osmolyte Induced Tumorigenesis and Metastasis: Interactions With Intrinsically Disordered Proteins.",
+   "journal": "Frontiers in oncology",
+   "year": "2018",
+   "harvest_file": "pubmed-generic-idp-batch7.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "29407909",
+   "doi": "10.1016/j.jinorgbio.2018.01.006",
+   "title": "Dynamics of dehaloperoxidase-hemoglobin A derived from NMR relaxation spectroscopy and molecular dynamics simulation.",
+   "journal": "Journal of inorganic biochemistry",
+   "year": "2018",
+   "harvest_file": "pubmed-tau-tdp43-batch3.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [
+      "molecular dynamics simulation"
+     ],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "28075555",
+   "doi": "10.1021/acschemneuro.6b00406",
+   "title": "Familial Mutations May Switch Conformational Preferences in \u03b1-Synuclein Fibrils.",
+   "journal": "ACS chemical neuroscience",
+   "year": "2017",
+   "harvest_file": "pubmed-asyn-tau-batch2.json",
+   "bucket": "off_topic",
+   "routing_reason": "computational only, no experimental binding readout in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [
+      "molecular dynamics simulation"
+     ],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [
+      "Fibril"
+     ],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P37840",
+     "P10636"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "28111343",
+   "doi": "10.1016/j.bbrc.2017.01.089",
+   "title": "Thermodynamic contribution of backbone conformational entropy in the binding between SH3 domain and proline-rich motif.",
+   "journal": "Biochemical and biophysical research communications",
+   "year": "2017",
+   "harvest_file": "pubmed-generic-idp-batch7.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [
+     "C3G"
+    ],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "28890360",
+   "doi": "10.1016/j.str.2017.07.019",
+   "title": "Synergistic Regulation of Coregulator/Nuclear Receptor Interaction by Ligand and DNA.",
+   "journal": "Structure (London, England : 1993)",
+   "year": "2017",
+   "harvest_file": "pubmed-generic-idp-batch7.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "29138501",
+   "doi": "10.1038/s41598-017-15502-6",
+   "title": "Targeting SxIP-EB1 interaction: An integrated approach to the discovery of small molecule modulators of dynamic binding sites.",
+   "journal": "Scientific reports",
+   "year": "2017",
+   "harvest_file": "pubmed-generic-idp-batch7.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [
+      "virtual screen"
+     ],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "27668215",
+   "doi": "10.3389/fmolb.2016.00047",
+   "title": "Identifying and Visualizing Macromolecular Flexibility in Structural Biology.",
+   "journal": "Frontiers in molecular biosciences",
+   "year": "2016",
+   "harvest_file": "pubmed-generic-idp-batch7.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [
+      "review",
+      "we review"
+     ],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "25826665",
+   "doi": "10.1080/15476286.2015.1017214",
+   "title": "Structural determinants for alternative splicing regulation of the MAPT pre-mRNA.",
+   "journal": "RNA biology",
+   "year": "2015",
+   "harvest_file": "pubmed-tau-tdp43-batch3.json",
+   "bucket": "off_topic",
+   "routing_reason": "ligand reads as a peptide/biologic, outside \u00a72.2's drug-like small-molecule criterion",
+   "extracted": {
+    "residue_level": [
+     "pre"
+    ],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [
+      "oligonucleotide"
+     ],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10636"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "25797012",
+   "doi": "10.1016/j.jmr.2014.12.020",
+   "title": "REDOR solid-state NMR as a probe of the membrane locations of membrane-associated peptides and proteins.",
+   "journal": "Journal of magnetic resonance (San Diego, Calif. : 1997)",
+   "year": "2015",
+   "harvest_file": "pubmed-tau-tdp43-batch3.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "22807444",
+   "doi": "10.1074/jbc.m112.369793",
+   "title": "Competitive binding between dynamic p53 transactivation subdomains to human MDM2 protein: implications for regulating the p53\u00b7MDM2/MDMX interaction.",
+   "journal": "The Journal of biological chemistry",
+   "year": "2012",
+   "harvest_file": "pubmed-myc-p53-batch4.json",
+   "bucket": "off_topic",
+   "routing_reason": "computational only, no experimental binding readout in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [
+     "mutagenesis"
+    ],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [
+      "molecular dynamics simulation"
+     ],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P04637"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "19855925",
+   "doi": "10.1007/s00726-009-0364-2",
+   "title": "Structural analysis of the complex between calmodulin and full-length myelin basic protein, an intrinsically disordered molecule.",
+   "journal": "Amino acids",
+   "year": "2010",
+   "harvest_file": "pubmed-generic-idp-batch7.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "20616042",
+   "doi": "10.1073/pnas.1001693107",
+   "title": "Conformational selection in the molten globule state of the nuclear coactivator binding domain of CBP.",
+   "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+   "year": "2010",
+   "harvest_file": "pubmed-generic-idp-batch7.json",
+   "bucket": "off_topic",
+   "routing_reason": "no known IDP target alias and no binding measurement in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": []
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "14636053",
+   "doi": "10.1021/bi035015z",
+   "title": "Increased rigidity of eglin c at acidic pH: evidence from NMR spin relaxation and MD simulations.",
+   "journal": "Biochemistry",
+   "year": "2003",
+   "harvest_file": "pubmed-tau-tdp43-batch3.json",
+   "bucket": "off_topic",
+   "routing_reason": "computational only, no experimental binding readout in the abstract",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [
+      "Molecular dynamics simulation"
+     ],
+     "peptide_or_biologic": [],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10636"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  },
+  {
+   "pmid": "10913317",
+   "doi": "10.1021/bi0004807",
+   "title": "Role of phosphorylation in the conformation of tau peptides implicated in Alzheimer's disease.",
+   "journal": "Biochemistry",
+   "year": "2000",
+   "harvest_file": "pubmed-tau-tdp43-batch3.json",
+   "bucket": "off_topic",
+   "routing_reason": "ligand reads as a peptide/biologic, outside \u00a72.2's drug-like small-molecule criterion",
+   "extracted": {
+    "residue_level": [],
+    "mutagenesis": [],
+    "direct_binding": [],
+    "affinity_words": [],
+    "affinity_values": [],
+    "controls": {
+     "ph": [],
+     "self_aggregation": [],
+     "protein_specificity": [],
+     "crowding": [],
+     "stereochemistry": [],
+     "cosolvent": []
+    },
+    "disqualifiers": {
+     "review_article": [],
+     "computational_only": [],
+     "peptide_or_biologic": [
+      "antibody"
+     ],
+     "aggregate_or_fibril_only": [],
+     "folded_target": []
+    },
+    "targets_matched": [
+     "P10636"
+    ]
+   },
+   "tier": null,
+   "tier_assigned_by": null,
+   "full_text_read": false
+  }
+ ]
+}
