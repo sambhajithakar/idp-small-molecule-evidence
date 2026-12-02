@@ -1,0 +1,14 @@
+{
+ "unit": "U21",
+ "tier": "B",
+ "blocking_criterion": "map_unconfirmed",
+ "decisive_quote": "The most perturbed signals correspond to residues Y125, E126, M127, S129, Y133, Q134, and Y136, highlighting the involvement of a very similar region to that involved in sensing calcium ions",
+ "confidence": "",
+ "trace": [
+  "ligand_class=small-molecule",
+  "direct_binding=True",
+  "residue_map=True",
+  "confirmation=none"
+ ],
+ "notes": "[CRAG] blocking criterion: map_unconfirmed"
+}

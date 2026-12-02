@@ -1,0 +1,20 @@
+{
+ "file": "PMC3113564.txt",
+ "idp_claim": true,
+ "idp_protein": "E. coli Hfq C-terminus",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Ligand is RNA (fluorescence annealing, NMR, SRCD); no small molecule. C-terminal truncations (Hfq65/75/85) are not point mutants or internal deletions."
+}

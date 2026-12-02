@@ -1,0 +1,13 @@
+{
+  "unit": "U15",
+  "tier": "B",
+  "best_compound": "NSC37215",
+  "decisive_quote": "The K_d_ values were successfully determined for NSC37215 and NSC292217, whereas the measurements for NSC37203 and NSC37204 were hindered due to precipitation or signal interference.",
+  "residue_map": false,
+  "confirmation": "structure",
+  "ph_control": "not applicable",
+  "covalent": false,
+  "reactivity_matched_control": "not applicable",
+  "confidence": "medium",
+  "notes": "Direct binding is shown by intrinsic tryptophan fluorescence (Kd for NSC37215 and NSC292217, values only in Fig. 1F, not in text), which is a Tier B method; NSC37203 and NSC37204 have no Kd (precipitation or signal interference), so they fall below NSC37215. The complex X-ray structures place the compounds on the alpha7-alpha8 loop, but a crystal structure is not one of the rubric's residue-map methods and no independent binding mutagenesis of the loop is reported, so no Tier A. Confidence is medium because the ITF Kd is measured on TREX1 as a whole and the binding-to-IDR link rests on the crystal structures. Sulfonated PV6R dye derivatives are treated as small molecules (not excluded). Cellular IFNB1 readouts and DNA-binding IC50 by fluorescence anisotropy are not direct binding evidence."
+}

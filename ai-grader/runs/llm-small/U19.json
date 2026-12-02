@@ -1,0 +1,13 @@
+{
+  "unit": "U19",
+  "tier": "B",
+  "best_compound": "EN4",
+  "decisive_quote": "As such, we next used liquid-chromatography-tandem mass spectrometry (LC-MS/MS) to identify the single site of EN4 labeling on pure human MYC as C171 (Fig. 2b, Fig. S1c).",
+  "residue_map": true,
+  "confirmation": "mutagenesis-binding",
+  "ph_control": "not applicable",
+  "covalent": true,
+  "reactivity_matched_control": "not reported",
+  "confidence": "high",
+  "notes": "LC-MS/MS gives a residue-level covalent site (C171) that is confirmed by C171Y mutagenesis read out as labelling of the alkyne probe (EN4-alkyne-2 labelling lost in C171Y), and by C171Y attenuating EN4 inhibition of MYC/MAX DNA binding in vitro, so the map and confirmation would meet Tier A on their own. Demoted to B under the covalent rule because no reactivity-matched negative control is reported: the only non-reactive analogue, EN4-18, is a non-electrophile and is described as active in the reporter and DNA-binding assays, so it does not match the electrophilicity of EN4; EN4-3 (chloroacetamide) and EN4-6 (CF3 acrylamide) lose activity but are not reported as matched controls. The site is described as a predicted intrinsically disordered region (no structure), so the disordered-region criterion is met on prediction. EN4-2 and EN4-alkyne-4 are more potent in the reporter (EC50 1.7 and 1.4 μM vs 12.5 μM for EN4) but have no residue-level or binding evidence in the text, so they fall below EN4 on evidence; EN4-alkyne-4 is a probe."
+}

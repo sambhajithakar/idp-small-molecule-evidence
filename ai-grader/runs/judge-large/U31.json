@@ -1,0 +1,13 @@
+{
+ "unit": "U31",
+ "tier": "B",
+ "best_compound": "Zn(II)-BnPyP",
+ "decisive_quote": "Significant spectral perturbations were evident in two distinct PrP^C^ regions: i) the \u03b12 helix and the C-terminus of the \u03b13 helix of the globular domain, ii) the OR and the non-OR region of the N-terminal tail (Figure 4A).",
+ "residue_map": true,
+ "confirmation": "mutagenesis-other-readout",
+ "ph_control": "reported",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "confidence": "medium",
+ "notes": "[judge: map not confirmed (confirmation=mutagenesis-other-readout)] model's own tier was B"
+}

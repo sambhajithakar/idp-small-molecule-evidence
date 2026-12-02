@@ -1,0 +1,20 @@
+{
+ "file": "PMC11888305.txt",
+ "idp_claim": true,
+ "idp_protein": "MYC",
+ "small_molecule": "KL2-236 (sulfinyl aziridine)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "MS-covalent",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": true,
+ "mutagenesis_readout": "cellular",
+ "ph_control": "not applicable",
+ "map_pH": "not applicable",
+ "affinity_pH": "not applicable",
+ "covalent": true,
+ "reactivity_matched_control": "reported",
+ "decisive_quote": "However, we observed complete attenuation of MYC degradation with the MYC D205A/C203A double mutant (Figure 4c-4d).",
+ "notes": "MS labelling of purified MYC/MAX (pH 7.0) maps C203 (E202 not excluded). Mutants C203A, E202A, D205A, double mutants read out as MYC degradation in HEK293T cells, not labelling; C203A alone still degraded. Diastereomer KL4-019 had similar GSH/peptide reactivity but was inactive."
+}

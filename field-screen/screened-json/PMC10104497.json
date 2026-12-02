@@ -1,0 +1,20 @@
+{
+ "idp_claim": true,
+ "idp_protein": "alpha-synuclein",
+ "small_molecule": "UCB0599",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not reported",
+ "map_pH": "not printed",
+ "affinity_pH": "6 (HSQC/DEST displacement titration, 50 mM phosphate); 5.5 for SDS-micelle assignment only",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Compound effect read as displacement of liposome-bound alpha-synuclein by HSQC intensity plus XL-MS cross-link changes; no residue-level map of compound engagement. A30P/A53T forms appear only in XL-MS interface comparisons, not in a compound binding measurement.",
+ "file": "PMC10104497.txt"
+}

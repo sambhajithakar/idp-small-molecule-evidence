@@ -1,0 +1,14 @@
+{
+ "unit": "U31",
+ "tier": "B",
+ "blocking_criterion": "mutagenesis_readout_is_not_binding",
+ "decisive_quote": "Zn(II)-BnPyP downregulated PrP H/W→A significantly less than PrP wt",
+ "confidence": "",
+ "trace": [
+  "ligand_class=small-molecule",
+  "direct_binding=True",
+  "residue_map=True",
+  "confirmation=mutagenesis-other-readout"
+ ],
+ "notes": "[CRAG] blocking criterion: mutagenesis_readout_is_not_binding"
+}

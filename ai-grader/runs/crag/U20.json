@@ -1,0 +1,14 @@
+{
+ "unit": "U20",
+ "tier": "B",
+ "blocking_criterion": "no_residue_level_map",
+ "decisive_quote": "^15^N–^1^H HSQC titration experiments of this compound with αS bound to POPG were performed as described previously (37).",
+ "confidence": "",
+ "trace": [
+  "ligand_class=small-molecule",
+  "direct_binding=True",
+  "residue_map=False",
+  "confirmation=none"
+ ],
+ "notes": "[CRAG] blocking criterion: no_residue_level_map"
+}

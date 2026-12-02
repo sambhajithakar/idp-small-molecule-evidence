@@ -1,0 +1,20 @@
+{
+ "file": "PMC13741821.txt",
+ "idp_claim": true,
+ "idp_protein": "alpha-synuclein",
+ "small_molecule": "calix[4]arene ligands CLX4Py, CLX4N, CLX4S",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "reported",
+ "map_pH": "7.2",
+ "affinity_pH": "7.2",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Calixarenes are multivalent macrocycles (borderline drug-like). Ligand stocks made in the same TRIS/KCl buffer as the protein. Kd for CLX4S from CSP fitting in 2D CON spectra. No mutants."
+}

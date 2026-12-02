@@ -1,0 +1,20 @@
+{
+ "file": "PMC13510533.txt",
+ "idp_claim": true,
+ "idp_protein": "LMTK3 C-terminal IDR",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "binding",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "The phospho-mimetic fragment exhibited a 40-fold decrease in binding affinity to WT LMTK3-KD (K_d_ = 13.6 \u00b1 0.47 \u03bcM) relative to the unmodified C-terminal fragment (Figure 2C and Figure S8), but showed enhanced binding to the constitutively active LMTK3-KD^L313R^ mutant (K_d_ = 0.89 \u00b1 0.52 \u03bcM, Figure 2D and Figure S9).",
+ "notes": "No small molecule; protein-fragment interactions by MST. Interaction site localised by AlphaFold3 (computational), so no experimental residue map; S1258D lies in the predicted helix 2 but map is not experimental. S1258A also tested in cells."
+}

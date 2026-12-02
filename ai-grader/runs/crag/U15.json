@@ -1,0 +1,14 @@
+{
+ "unit": "U15",
+ "tier": "B",
+ "blocking_criterion": "no_residue_level_map",
+ "decisive_quote": "The crystal structures of mTREX1–inhibitor complexes resolved here",
+ "confidence": "",
+ "trace": [
+  "ligand_class=small-molecule",
+  "direct_binding=True",
+  "residue_map=False",
+  "confirmation=structure"
+ ],
+ "notes": "[CRAG] blocking criterion: no_residue_level_map"
+}

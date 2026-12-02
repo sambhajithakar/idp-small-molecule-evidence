@@ -1,0 +1,20 @@
+{
+ "file": "PMC7038631.txt",
+ "idp_claim": true,
+ "idp_protein": "tau",
+ "small_molecule": "MK-886",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "cellular",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "We also performed a FRET dose response using P301L tau FRET biosensor.",
+ "notes": "SPR shows dose-dependent binding to purified WT tau. P301L is a disease mutant used in cell FRET/cytotoxicity; no residue map, so not at a mapped site."
+}

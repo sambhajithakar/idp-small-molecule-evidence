@@ -1,0 +1,20 @@
+{
+ "file": "PMC10874073.txt",
+ "idp_claim": false,
+ "idp_protein": "",
+ "small_molecule": "",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "computational-only",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Drug-target affinity prediction model (GLCN-DTA); computational only. IDPs mentioned only as a limitation (model does not distinguish ordered from disordered proteins), so no IDP claim about a target."
+}

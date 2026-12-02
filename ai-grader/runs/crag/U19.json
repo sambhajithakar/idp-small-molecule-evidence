@@ -1,0 +1,14 @@
+{
+ "unit": "U19",
+ "tier": "B",
+ "blocking_criterion": "mutagenesis_readout_is_not_binding",
+ "decisive_quote": "we next used liquid-chromatography-tandem mass spectrometry (LC-MS/MS) to identify the single site of EN4 labeling on pure human MYC as C171",
+ "confidence": "",
+ "trace": [
+  "ligand_class=small-molecule",
+  "direct_binding=True",
+  "residue_map=True",
+  "confirmation=mutagenesis-other-readout"
+ ],
+ "notes": "[CRAG] blocking criterion: mutagenesis_readout_is_not_binding"
+}

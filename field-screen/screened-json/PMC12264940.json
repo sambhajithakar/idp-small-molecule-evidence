@@ -1,0 +1,20 @@
+{
+ "file": "PMC12264940.txt",
+ "idp_claim": true,
+ "idp_protein": "alpha-synuclein (C-terminal fragment 121-140)",
+ "small_molecule": "Fasudil, Ligand 47, Ligand 23",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "computational-only",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Ensemble docking/MD; experimental NMR affinities cited from prior work, no new measurements."
+}

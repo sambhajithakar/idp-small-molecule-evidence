@@ -1,0 +1,173 @@
+[
+ {
+  "unit": "U01",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "AM-7209 is a non-covalent MDM2 inhibitor; no covalent labelling in the supplied text."
+ },
+ {
+  "unit": "U02",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "No covalent adduct; fragment-like aromatic binders by NMR."
+ },
+ {
+  "unit": "U04",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "K53 designed for non-covalent pi-stacking; paper says covalent chemistry of EPI-002 not modelled; K53 not shown to be covalent."
+ },
+ {
+  "unit": "U06",
+  "answer": {
+   "covalent": true,
+   "reactivity_matched_control": "reported"
+  },
+  "quote": "We also tested the in vitro stability of KL2-236 and KL4-019 in the presence of glutathione (GSH) and observed comparable GSH half-lives of 50.6 minutes for KL2-236 and 59.4 minutes for KL4-019, respectively.",
+  "notes": "Diastereomer KL4-019 has comparable GSH half-life and similar reactivity with cysteine in peptide, yet is less active/enriched at MYC (stereoselective enrichment in cells)."
+ },
+ {
+  "unit": "U07",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "No covalent adduct reported; non-covalent/unspecified binding."
+ },
+ {
+  "unit": "U08",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "No covalent adduct reported; non-covalent/unspecified binding."
+ },
+ {
+  "unit": "U10",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "FOXO4-DRI is a peptide; no covalent adduct."
+ },
+ {
+  "unit": "U11",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "No covalent mechanism reported in text."
+ },
+ {
+  "unit": "U14",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "No covalent adduct reported; non-covalent/unspecified binding."
+ },
+ {
+  "unit": "U15",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "No covalent adduct reported."
+ },
+ {
+  "unit": "U17",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "nESI-MS shows non-covalent complexes."
+ },
+ {
+  "unit": "U18",
+  "answer": {
+   "covalent": true,
+   "reactivity_matched_control": "not reported"
+  },
+  "quote": "Some of the tested ARTADIs were expected to act as covalent binders to ARTAD, as they contain the same chlorohydrin group as EPI-001.",
+  "notes": "BU3-12 and BU170 form slow covalent adducts at Cys129 (LC-MS/MS) after 20 h; masofaniten has no chlorohydrin and no covalent modification reported. Chlorohydrin-lacking analogs (BU27, BU130) differ in electrophile, so are not reactivity-matched controls; no matched-reactivity inactive comparator reported."
+ },
+ {
+  "unit": "U19",
+  "answer": {
+   "covalent": true,
+   "reactivity_matched_control": "not reported"
+  },
+  "quote": "We expected that EN4 would undergo Michael addition to a cysteine on MYC (Fig. 2a). As such, we next used liquid-chromatography-tandem mass spectrometry (LC-MS/MS) to identify the single site of EN4 labeling on pure human MYC as C171",
+  "notes": "EN4 acrylamide labels C171 (MS). Analogs with altered warhead (CF3-acrylamide EN4-6, chloroacetamide EN4-3) lost activity, but no equal-electrophilicity compound with measured matched reactivity reported; non-reactive analog EN4-18 is not matched electrophile."
+ },
+ {
+  "unit": "U20",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "No covalent adduct reported; non-covalent/unspecified binding."
+ },
+ {
+  "unit": "U21",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "No covalent adduct reported; non-covalent/unspecified binding."
+ },
+ {
+  "unit": "U22",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "No covalent adduct reported; non-covalent/unspecified binding."
+ },
+ {
+  "unit": "U31",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "No covalent adduct reported; non-covalent/unspecified binding."
+ },
+ {
+  "unit": "U32",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "MSI-1436 binds non-covalently (allosteric); covalent hits relate only to bead immobilisation."
+ },
+ {
+  "unit": "U33",
+  "answer": {
+   "covalent": true,
+   "reactivity_matched_control": "not reported"
+  },
+  "quote": "Stabilization of the pocket and covalent modification of the cysteine residues found in the AR AD trap it in a conformation that disfavors interactions with effector partners.",
+  "notes": "Weak: covalent modification of AR AD cysteines is asserted in Discussion for the chlorine-containing EPI-type compounds incl. 1aa; no adduct MS data or matched-reactivity control seen in supplied text."
+ }
+]

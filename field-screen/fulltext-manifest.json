@@ -1,0 +1,794 @@
+[
+ {
+  "file": "PMC10046839.txt",
+  "pmcid": "PMC10046839",
+  "title": "Biophysical and Integrative Characterization of Protein Intrinsic Disorder as a Prime Target for Drug Discovery",
+  "doi": "10.3390/biom13030530"
+ },
+ {
+  "file": "PMC10104497.txt",
+  "pmcid": "PMC10104497",
+  "title": "High-resolution structural information of membrane-bound α-synuclein provides insight into the MoA of the anti-Parkinson drug UCB0599",
+  "doi": "10.1073/pnas.2201910120"
+ },
+ {
+  "file": "PMC10150588.txt",
+  "pmcid": "PMC10150588",
+  "title": "Structure Determination of Challenging Protein–Peptide Complexes Combining NMR Chemical Shift Data and Molecular Dynamics Simulations",
+  "doi": "10.1021/acs.jcim.2c01595"
+ },
+ {
+  "file": "PMC10348882.txt",
+  "pmcid": "PMC10348882",
+  "title": "pH Effects Can Dominate Chemical Shift Perturbations in ^1^H,^15^N-HSQC NMR Spectroscopy for Studies of Small Molecule/α-Synuclein Interactions",
+  "doi": "10.1021/acschemneuro.2c00782"
+ },
+ {
+  "file": "PMC10457384.txt",
+  "pmcid": "PMC10457384",
+  "title": "Visualizing single-molecule conformational transition and binding dynamics of intrinsically disordered proteins",
+  "doi": "10.1038/s41467-023-41018-x"
+ },
+ {
+  "file": "PMC10655391.txt",
+  "pmcid": "PMC10655391",
+  "title": "Inhibition of Hsp110-STAT3 interaction in endothelial cells alleviates vascular remodeling in hypoxic pulmonary arterial Hypertension model",
+  "doi": "10.1186/s12931-023-02600-5"
+ },
+ {
+  "file": "PMC10699601.txt",
+  "pmcid": "PMC10699601",
+  "title": "IDP-LM: Prediction of protein intrinsic disorder and disorder functions based on language models",
+  "doi": "10.1371/journal.pcbi.1011657"
+ },
+ {
+  "file": "PMC10786272.txt",
+  "pmcid": "PMC10786272",
+  "title": "Decreasing the intrinsically disordered protein α-synuclein levels by targeting its structured mRNA with a ribonuclease-targeting chimera",
+  "doi": "10.1073/pnas.2306682120"
+ },
+ {
+  "file": "PMC10862865.txt",
+  "pmcid": "PMC10862865",
+  "title": "Tryptanthrin Analogs Substoichiometrically Inhibit Seeded and Unseeded Tau4RD Aggregation",
+  "doi": "10.1101/2024.02.02.578649"
+ },
+ {
+  "file": "PMC10874073.txt",
+  "pmcid": "PMC10874073",
+  "title": "Drug–target affinity prediction with extended graph learning-convolutional networks",
+  "doi": "10.1186/s12859-024-05698-6"
+ },
+ {
+  "file": "PMC10939359.txt",
+  "pmcid": "PMC10939359",
+  "title": "Checkpoint activation by Spd1: a competition-based system relying on tandem disordered PCNA binding motifs",
+  "doi": "10.1093/nar/gkae011"
+ },
+ {
+  "file": "PMC11026519.txt",
+  "pmcid": "PMC11026519",
+  "title": "Affinity chromatography reveals direct binding of the GATA4–NKX2-5 interaction inhibitor (3i-1000) with GATA4",
+  "doi": "10.1038/s41598-024-59418-4"
+ },
+ {
+  "file": "PMC11042303.txt",
+  "pmcid": "PMC11042303",
+  "title": "SON-dependent nuclear speckle rehabilitation alleviates proteinopathies",
+  "doi": "10.1101/2024.04.18.590103"
+ },
+ {
+  "file": "PMC11213509.txt",
+  "pmcid": "PMC11213509",
+  "title": "Peripherally targeted analgesia via AAV-mediated sensory neuron–specific inhibition of multiple pronociceptive sodium channels",
+  "doi": "10.1172/JCI170813"
+ },
+ {
+  "file": "PMC11234457.txt",
+  "pmcid": "PMC11234457",
+  "title": "Antitumor Effect of Anti‐c‐Myc Aptamer‐Based PROTAC for Degradation of the c‐Myc Protein",
+  "doi": "10.1002/advs.202309639"
+ },
+ {
+  "file": "PMC11242915.txt",
+  "pmcid": "PMC11242915",
+  "title": "Molecular Simulations Integrated with Experiments for Probing the Interaction Dynamics and Binding Mechanisms of Intrinsically Disordered Proteins",
+  "doi": "10.1016/j.sbi.2023.102756"
+ },
+ {
+  "file": "PMC11335349.txt",
+  "pmcid": "PMC11335349",
+  "title": "Target-specific requirements for RNA interference can arise through restricted RNA amplification despite the lack of specialized pathways",
+  "doi": "10.7554/eLife.97487"
+ },
+ {
+  "file": "PMC11389844.txt",
+  "pmcid": "PMC11389844",
+  "title": "Programmability and biomedical utility of intrinsically-disordered protein polymers",
+  "doi": "10.1016/j.addr.2024.115418"
+ },
+ {
+  "file": "PMC11395565.txt",
+  "pmcid": "PMC11395565",
+  "title": "Utilizing Molecular Dynamics Simulations, Machine Learning, Cryo-EM, and NMR Spectroscopy to Predict and Validate Protein Dynamics",
+  "doi": "10.3390/ijms25179725"
+ },
+ {
+  "file": "PMC11511649.txt",
+  "pmcid": "PMC11511649",
+  "title": "Application of Artificial Intelligence and Machine Learning Techniques to the Analysis of Dynamic Protein Sequences",
+  "doi": "10.1002/prot.26704"
+ },
+ {
+  "file": "PMC11542454.txt",
+  "pmcid": "PMC11542454",
+  "title": "Protein-small molecule binding site prediction based on a pre-trained protein language model with contrastive learning",
+  "doi": "10.1186/s13321-024-00920-2"
+ },
+ {
+  "file": "PMC11558822.txt",
+  "pmcid": "PMC11558822",
+  "title": "Myc 9aaTAD activation domain binds to mediator of transcription with superior high affinity",
+  "doi": "10.1186/s10020-024-00896-7"
+ },
+ {
+  "file": "PMC11615248.txt",
+  "pmcid": "PMC11615248",
+  "title": "Site-specific incorporation of ^19^F-nuclei at protein C-terminus to probe allosteric conformational transitions of metalloproteins",
+  "doi": "10.1038/s42003-024-07331-x"
+ },
+ {
+  "file": "PMC11635395.txt",
+  "pmcid": "PMC11635395",
+  "title": "Ion mobility mass spectrometry unveils conformational effects of drug lead EPI‐001 on the intrinsically disordered N‐terminal domain of the androgen receptor",
+  "doi": "10.1002/pro.5254"
+ },
+ {
+  "file": "PMC11806025.txt",
+  "pmcid": "PMC11806025",
+  "title": "FusOn-pLM: a fusion oncoprotein-specific language model via adjusted rate masking",
+  "doi": "10.1038/s41467-025-56745-6"
+ },
+ {
+  "file": "PMC11844536.txt",
+  "pmcid": "PMC11844536",
+  "title": "Covalent Destabilizing Degrader of AR and AR-V7 in Androgen-Independent Prostate Cancer Cells",
+  "doi": "10.1101/2025.02.12.637117"
+ },
+ {
+  "file": "PMC11883864.txt",
+  "pmcid": "PMC11883864",
+  "title": "The androgen receptor amino-terminal domain: structure, function and therapeutic potential",
+  "doi": "10.1530/EO-24-0061"
+ },
+ {
+  "file": "PMC11888305.txt",
+  "pmcid": "PMC11888305",
+  "title": "Sulfinyl Aziridines as Stereoselective Covalent Destabilizing Degraders of the Oncogenic Transcription Factor MYC",
+  "doi": "10.1101/2025.02.24.639755"
+ },
+ {
+  "file": "PMC12010962.txt",
+  "pmcid": "PMC12010962",
+  "title": "Localizatome: a database for stress-dependent subcellular localization changes in proteins",
+  "doi": "10.1093/database/baaf028"
+ },
+ {
+  "file": "PMC12022973.txt",
+  "pmcid": "PMC12022973",
+  "title": "Proteomimetic Strategy for the Modulation of Intrinsically Disordered Protein MYC",
+  "doi": "10.1021/jacs.4c18144"
+ },
+ {
+  "file": "PMC12080126.txt",
+  "pmcid": "PMC12080126",
+  "title": "Small Molecules Targeting the Structural Dynamics of AR-V7 Partially Disordered Proteins Using Deep Ensemble Docking",
+  "doi": "10.1021/acs.jctc.5c00171"
+ },
+ {
+  "file": "PMC12096364.txt",
+  "pmcid": "PMC12096364",
+  "title": "Conformational modulation of intrinsically disordered transactivation domains for cancer therapy",
+  "doi": "10.1093/pnasnexus/pgaf152"
+ },
+ {
+  "file": "PMC12126802.txt",
+  "pmcid": "PMC12126802",
+  "title": "Recent progress and future challenges in structure-based protein-protein interaction prediction",
+  "doi": "10.1016/j.ymthe.2025.04.003"
+ },
+ {
+  "file": "PMC12264940.txt",
+  "pmcid": "PMC12264940",
+  "title": "Ensemble Docking for Intrinsically Disordered Proteins",
+  "doi": "10.1021/acs.jcim.5c00370"
+ },
+ {
+  "file": "PMC12313641.txt",
+  "pmcid": "PMC12313641",
+  "title": "IDRdecoder: a machine learning approach for rational drug discovery toward intrinsically disordered regions",
+  "doi": "10.3389/fbinf.2025.1627836"
+ },
+ {
+  "file": "PMC12449476.txt",
+  "pmcid": "PMC12449476",
+  "title": "Transient ligand contacts of the intrinsically disordered N-terminus of neuropeptide Y_2_ receptor regulate arrestin-3 recruitment",
+  "doi": "10.1038/s41467-025-64051-4"
+ },
+ {
+  "file": "PMC12468391.txt",
+  "pmcid": "PMC12468391",
+  "title": "PA2G4 Functions as a Cofactor for MYC Family Oncoproteins in MYC-Driven Malignancies",
+  "doi": "10.3390/cells14181422"
+ },
+ {
+  "file": "PMC12582467.txt",
+  "pmcid": "PMC12582467",
+  "title": "Sequestration and suppressed synthesis of oncogenic HMGA1 using engineered adenoviruses decreases human pancreatic and breast cancer cell characteristics",
+  "doi": "10.1371/journal.pone.0335934"
+ },
+ {
+  "file": "PMC12809809.txt",
+  "pmcid": "PMC12809809",
+  "title": "Restoration of the Y220C p53 Full-Length Mutant by PK11000: a Molecular Dynamics Study of an Intrinsically Disordered Protein",
+  "doi": "10.1021/acsomega.5c05639"
+ },
+ {
+  "file": "PMC12816732.txt",
+  "pmcid": "PMC12816732",
+  "title": "Targeting the undruggable transcription factor, KLF5, with a peptidomimetic small molecule, NC114, attenuates pressure overload-induced cardiac remodeling and fibrosis",
+  "doi": "10.1038/s41598-025-32155-y"
+ },
+ {
+  "file": "PMC12834908.txt",
+  "pmcid": "PMC12834908",
+  "title": "Ser500 phosphorylation acts as a conformational switch to prime eEF-2K for activation",
+  "doi": "10.1016/j.jbc.2025.111087"
+ },
+ {
+  "file": "PMC12879654.txt",
+  "pmcid": "PMC12879654",
+  "title": "The isolated Stachel peptide of the adhesion G protein-coupled receptor GPR126 is intrinsically disordered",
+  "doi": "10.64898/2026.01.16.700034"
+ },
+ {
+  "file": "PMC12893577.txt",
+  "pmcid": "PMC12893577",
+  "title": "QuPepFold: A python package for hybrid quantum-classical protein folding simulations with CVaR-optimized VQE",
+  "doi": "10.1371/journal.pone.0342012"
+ },
+ {
+  "file": "PMC13001099.txt",
+  "pmcid": "PMC13001099",
+  "title": "The Power of Protein Dynamics in Binding and Allostery",
+  "doi": "10.1021/acs.biochem.5c00782"
+ },
+ {
+  "file": "PMC13088183.txt",
+  "pmcid": "PMC13088183",
+  "title": "Molecular Interplay of Small Molecules and Calcium Ions with α‑Synuclein Revealed by NMR and Molecular Dynamics Simulations",
+  "doi": "10.1021/acschemneuro.6c00106"
+ },
+ {
+  "file": "PMC13254127.txt",
+  "pmcid": "PMC13254127",
+  "title": "Peptide ligands to explore interactions with intrinsically disordered multidomain proteins: the case of SARS-CoV-2 nucleocapsid protein",
+  "doi": "10.1038/s41598-026-46442-9"
+ },
+ {
+  "file": "PMC13315918.txt",
+  "pmcid": "PMC13315918",
+  "title": "EBF2 condensates enable adipose thermogenesis through ZFP423 sequestration and epigenetic remodeling",
+  "doi": "10.1038/s41467-026-72233-x"
+ },
+ {
+  "file": "PMC13396667.txt",
+  "pmcid": "PMC13396667",
+  "title": "Targeting the intrinsically disordered AR-NTD through a machine learning-based enhanced sampling workflow",
+  "doi": "10.1038/s41467-026-73863-x"
+ },
+ {
+  "file": "PMC13403295.txt",
+  "pmcid": "PMC13403295",
+  "title": "Comparing Enhanced Sampling Methods in Exploring the Conformational Space of β‑Catenin_17–48_",
+  "doi": "10.1021/acs.jpcb.6c02031"
+ },
+ {
+  "file": "PMC13510533.txt",
+  "pmcid": "PMC13510533",
+  "title": "A Regulatory Element in the Intrinsically Disordered C-Terminal Region of LMTK3 Modulates Its Kinase Domain Interactions and Breast Cancer Phenotypes",
+  "doi": "10.3390/cells15161473"
+ },
+ {
+  "file": "PMC13541284.txt",
+  "pmcid": "PMC13541284",
+  "title": "Comprehensive evaluation of AlphaFold/OpenFold prediction of experimentally unresolved proteins through novel metrics",
+  "doi": "10.1093/bib/bbag461"
+ },
+ {
+  "file": "PMC13551062.txt",
+  "pmcid": "PMC13551062",
+  "title": "14-3-3/Tau molecular glues modulate in vitro tau condensation",
+  "doi": "10.1039/d6cb00156d"
+ },
+ {
+  "file": "PMC13558723.txt",
+  "pmcid": "PMC13558723",
+  "title": "EphB4 inhibition defines a druggable synthetic-lethal vulnerability in MYC-driven triple-negative breast cancer",
+  "doi": "10.1038/s41419-026-09020-5"
+ },
+ {
+  "file": "PMC13576623.txt",
+  "pmcid": "PMC13576623",
+  "title": "Conformational reprogramming of c-Myc via intracellular cyclisation",
+  "doi": "10.1039/d6cb00191b"
+ },
+ {
+  "file": "PMC13674065.txt",
+  "pmcid": "PMC13674065",
+  "title": "Binding without Docking: Small-Molecule Binding Paths on Disordered Proteins",
+  "doi": "10.1021/jacs.6c05891"
+ },
+ {
+  "file": "PMC13708071.txt",
+  "pmcid": "PMC13708071",
+  "title": "Peptide-Based Molecular Glues for Targeted Protein Degradation",
+  "doi": "10.3390/pharmaceutics18101208"
+ },
+ {
+  "file": "PMC13741821.txt",
+  "pmcid": "PMC13741821",
+  "title": "Toward the Rational Design of Tailored Ligands for Intrinsically Disordered Proteins through NMR",
+  "doi": "10.1021/jacs.6c16561"
+ },
+ {
+  "file": "PMC13759331.txt",
+  "pmcid": "PMC13759331",
+  "title": "Integrative biophysical illumination of the 3D GPCRome dynamics",
+  "doi": "10.1038/s41594-026-01891-8"
+ },
+ {
+  "file": "PMC13779346.txt",
+  "pmcid": "PMC13779346",
+  "title": "Pharmacological enhancement of 20S proteasome-mediated degradation exposes a vulnerability in human papillomavirus (HPV)-driven cervical cancer",
+  "doi": "10.21203/rs.3.rs-11244820/v1"
+ },
+ {
+  "file": "PMC13789529.txt",
+  "pmcid": "PMC13789529",
+  "title": "Targeting the Intrinsically Disordered N‐Terminal Domain of the Prion Protein: A New Frontier for Antiprion Therapeutics",
+  "doi": "10.1002/cmdc.70562"
+ },
+ {
+  "file": "PMC2559873.txt",
+  "pmcid": "PMC2559873",
+  "title": "The unfoldomics decade: an update on intrinsically disordered proteins",
+  "doi": "10.1186/1471-2164-9-S2-S1"
+ },
+ {
+  "file": "PMC2756448.txt",
+  "pmcid": "PMC2756448",
+  "title": "FUNCTIONALIZATION OF A NANOPORE: THE NUCLEAR PORE COMPLEX PARADIGM",
+  "doi": "10.1016/j.bbamcr.2009.06.003"
+ },
+ {
+  "file": "PMC2777681.txt",
+  "pmcid": "PMC2777681",
+  "title": "Small molecule selected to disrupt oncogenic protein EWS-FLI1 interaction with RNA Helicase A inhibits Ewing's Sarcoma",
+  "doi": "10.1038/nm.1983"
+ },
+ {
+  "file": "PMC2830820.txt",
+  "pmcid": "PMC2830820",
+  "title": "Structure of the flexible amino terminal domain of prion protein bound to a sulfated glycan",
+  "doi": "10.1016/j.jmb.2009.10.075"
+ },
+ {
+  "file": "PMC3113564.txt",
+  "pmcid": "PMC3113564",
+  "title": "Structural insights into the dynamics and function of the C-terminus of the E. coli RNA chaperone Hfq",
+  "doi": "10.1093/nar/gkq1346"
+ },
+ {
+  "file": "PMC3397933.txt",
+  "pmcid": "PMC3397933",
+  "title": "The Impact of Small Molecule Binding on the Energy Landscape of the Intrinsically Disordered Protein C-Myc",
+  "doi": "10.1371/journal.pone.0041070"
+ },
+ {
+  "file": "PMC3789766.txt",
+  "pmcid": "PMC3789766",
+  "title": "Ligand Clouds around Protein Clouds: A Scenario of Ligand Binding with Intrinsically Disordered Proteins",
+  "doi": "10.1371/journal.pcbi.1003249"
+ },
+ {
+  "file": "PMC3819638.txt",
+  "pmcid": "PMC3819638",
+  "title": "The N-terminal cytoplasmic region of NCBE displays features of an intrinsic disordered structure and represents a novel target for specific drug screening",
+  "doi": "10.3389/fphys.2013.00320"
+ },
+ {
+  "file": "PMC3960108.txt",
+  "pmcid": "PMC3960108",
+  "title": "High-Throughput Screening Reveals Alsterpaullone, 2-Cyanoethyl as a Potent p27^Kip1^ Transcriptional Inhibitor",
+  "doi": "10.1371/journal.pone.0091173"
+ },
+ {
+  "file": "PMC4101727.txt",
+  "pmcid": "PMC4101727",
+  "title": "Magnetic Resonance Access to Transiently Formed Protein Complexes**",
+  "doi": "10.1002/open.201402008"
+ },
+ {
+  "file": "PMC4266924.txt",
+  "pmcid": "PMC4266924",
+  "title": "The proline-rich region of 18.5 kDa myelin basic protein binds to the SH3-domain of Fyn tyrosine kinase with the aid of an upstream segment to form a dynamic complex in vitro",
+  "doi": "10.1042/BSR20140149"
+ },
+ {
+  "file": "PMC4303689.txt",
+  "pmcid": "PMC4303689",
+  "title": "The H50Q Mutation Induces a 10-fold Decrease in the Solubility of α-Synuclein*",
+  "doi": "10.1074/jbc.M114.610527"
+ },
+ {
+  "file": "PMC4425024.txt",
+  "pmcid": "PMC4425024",
+  "title": "Identification of Inhibitors of Biological Interactions Involving Intrinsically Disordered Proteins",
+  "doi": "10.3390/ijms16047394"
+ },
+ {
+  "file": "PMC4519904.txt",
+  "pmcid": "PMC4519904",
+  "title": "An Overview of Practical Applications of Protein Disorder Prediction and Drive for Faster, More Accurate Predictions",
+  "doi": "10.3390/ijms160715384"
+ },
+ {
+  "file": "PMC4530887.txt",
+  "pmcid": "PMC4530887",
+  "title": "NMR and MD Studies Reveal That the Isolated Dengue NS3 Protease Is an Intrinsically Disordered Chymotrypsin Fold Which Absolutely Requests NS2B for Correct Folding and Functional Dynamics",
+  "doi": "10.1371/journal.pone.0134823"
+ },
+ {
+  "file": "PMC4646010.txt",
+  "pmcid": "PMC4646010",
+  "title": "Small Molecules Detected by Second-Harmonic Generation Modulate the Conformation of Monomeric α-Synuclein and Reduce Its Aggregation in Cells*",
+  "doi": "10.1074/jbc.M114.636027"
+ },
+ {
+  "file": "PMC4788685.txt",
+  "pmcid": "PMC4788685",
+  "title": "^1^H, ^15^N, ^13^C resonance assignment of human GAP-43",
+  "doi": "10.1007/s12104-015-9660-9"
+ },
+ {
+  "file": "PMC5011423.txt",
+  "pmcid": "PMC5011423",
+  "title": "Identification of small-molecule binding pockets in the soluble monomeric form of the Aβ42 peptide",
+  "doi": "10.1063/1.4811831"
+ },
+ {
+  "file": "PMC5016524.txt",
+  "pmcid": "PMC5016524",
+  "title": "Identifying and Visualizing Macromolecular Flexibility in Structural Biology",
+  "doi": "10.3389/fmolb.2016.00047"
+ },
+ {
+  "file": "PMC5213423.txt",
+  "pmcid": "PMC5213423",
+  "title": "Identification of a Drug Targeting an Intrinsically Disordered Protein Involved in Pancreatic Adenocarcinoma",
+  "doi": "10.1038/srep39732"
+ },
+ {
+  "file": "PMC5242334.txt",
+  "pmcid": "PMC5242334",
+  "title": "Variation of free‐energy landscape of the p53 C‐terminal domain induced by acetylation: Enhanced conformational sampling",
+  "doi": "10.1002/jcc.24494"
+ },
+ {
+  "file": "PMC5290273.txt",
+  "pmcid": "PMC5290273",
+  "title": "Structural basis for ELL2 and AFF4 activation of HIV-1 proviral transcription",
+  "doi": "10.1038/ncomms14076"
+ },
+ {
+  "file": "PMC5342629.txt",
+  "pmcid": "PMC5342629",
+  "title": "Dynamic protein interaction networks and new structural paradigms in signaling",
+  "doi": "10.1021/acs.chemrev.5b00548"
+ },
+ {
+  "file": "PMC5427130.txt",
+  "pmcid": "PMC5427130",
+  "title": "The Recombinant Sea Urchin Immune Effector Protein, rSpTransformer-E1, Binds to Phosphatidic Acid and Deforms Membranes",
+  "doi": "10.3389/fimmu.2017.00481"
+ },
+ {
+  "file": "PMC5647543.txt",
+  "pmcid": "PMC5647543",
+  "title": "The Two-State Prehensile Tail of the Antibacterial Toxin Colicin N",
+  "doi": "10.1016/j.bpj.2017.08.030"
+ },
+ {
+  "file": "PMC5653230.txt",
+  "pmcid": "PMC5653230",
+  "title": "Synergistic regulation of coregulator/nuclear receptor interaction by ligand and DNA",
+  "doi": "10.1016/j.str.2017.07.019"
+ },
+ {
+  "file": "PMC5686072.txt",
+  "pmcid": "PMC5686072",
+  "title": "Targeting SxIP-EB1 interaction: An integrated approach to the discovery of small molecule modulators of dynamic binding sites",
+  "doi": "10.1038/s41598-017-15502-6"
+ },
+ {
+  "file": "PMC5806135.txt",
+  "pmcid": "PMC5806135",
+  "title": "Fluorescent Probe DCVJ Shows High Sensitivity for Characterization of Amyloid β-Peptide Early in the Lag Phase",
+  "doi": "10.1002/cbic.201700387"
+ },
+ {
+  "file": "PMC6096522.txt",
+  "pmcid": "PMC6096522",
+  "title": "Late metabolic precursors for selective aromatic residue labeling",
+  "doi": "10.1007/s10858-018-0188-z"
+ },
+ {
+  "file": "PMC6127622.txt",
+  "pmcid": "PMC6127622",
+  "title": "Osmolyte Induced Tumorigenesis and Metastasis: Interactions With Intrinsically Disordered Proteins",
+  "doi": "10.3389/fonc.2018.00353"
+ },
+ {
+  "file": "PMC6135854.txt",
+  "pmcid": "PMC6135854",
+  "title": "The lineage-specific, intrinsically disordered N-terminal extension of monothiol glutaredoxin 1 from trypanosomes contains a regulatory region",
+  "doi": "10.1038/s41598-018-31817-4"
+ },
+ {
+  "file": "PMC6358717.txt",
+  "pmcid": "PMC6358717",
+  "title": "Structure of the lipoprotein lipase–GPIHBP1 complex that mediates plasma triglyceride hydrolysis",
+  "doi": "10.1073/pnas.1817984116"
+ },
+ {
+  "file": "PMC6386852.txt",
+  "pmcid": "PMC6386852",
+  "title": "Structural Perspective on Revealing and Altering Molecular Functions of Genetic Variants Linked with Diseases",
+  "doi": "10.3390/ijms20030548"
+ },
+ {
+  "file": "PMC6468375.txt",
+  "pmcid": "PMC6468375",
+  "title": "p53 Phosphomimetics Preserve Transient Secondary Structure but Reduce Binding to Mdm2 and MdmX",
+  "doi": "10.3390/biom9030083"
+ },
+ {
+  "file": "PMC6679956.txt",
+  "pmcid": "PMC6679956",
+  "title": "Consideration of Binding Kinetics in the Design of Stapled Peptide Mimics of the Disordered Proteins Eukaryotic Translation Initiation Factor 4E-Binding Protein 1 and Eukaryotic Translation Initiation Factor 4G",
+  "doi": "10.1021/acs.jmedchem.9b00068"
+ },
+ {
+  "file": "PMC6747279.txt",
+  "pmcid": "PMC6747279",
+  "title": "Structure Determination by Single-Particle Cryo-Electron Microscopy: Only the Sky (and Intrinsic Disorder) is the Limit",
+  "doi": "10.3390/ijms20174186"
+ },
+ {
+  "file": "PMC6802120.txt",
+  "pmcid": "PMC6802120",
+  "title": "Concatenation of 14-3-3 with partner phosphoproteins as a tool to study their interaction",
+  "doi": "10.1038/s41598-019-50941-3"
+ },
+ {
+  "file": "PMC6881253.txt",
+  "pmcid": "PMC6881253",
+  "title": "The PCNA interaction motifs revisited: thinking outside the PIP-box",
+  "doi": "10.1007/s00018-019-03150-0"
+ },
+ {
+  "file": "PMC6934143.txt",
+  "pmcid": "PMC6934143",
+  "title": "Modulation of p53 Transactivation Domain Conformations by Ligand Binding and Cancer-Associated Mutations",
+  "doi": ""
+ },
+ {
+  "file": "PMC7038631.txt",
+  "pmcid": "PMC7038631",
+  "title": "Targeting the ensemble of heterogeneous tau oligomers in cells: A novel small molecule screening platform for tauopathies",
+  "doi": "10.1016/j.jalz.2019.06.4954"
+ },
+ {
+  "file": "PMC7190594.txt",
+  "pmcid": "PMC7190594",
+  "title": "Targeting intrinsically disordered proteins involved in cancer",
+  "doi": "10.1007/s00018-019-03347-3"
+ },
+ {
+  "file": "PMC7226237.txt",
+  "pmcid": "PMC7226237",
+  "title": "Structural and Biophysical Insights into the Function of the Intrinsically Disordered Myc Oncoprotein",
+  "doi": "10.3390/cells9041038"
+ },
+ {
+  "file": "PMC7408373.txt",
+  "pmcid": "PMC7408373",
+  "title": "Analysis of Protein Disorder Predictions in the Light of a Protein Structural Alphabet",
+  "doi": "10.3390/biom10071080"
+ },
+ {
+  "file": "PMC7432763.txt",
+  "pmcid": "PMC7432763",
+  "title": "Drug Discovery Targeting the Disorder-To-Order Transition Regions through the Conformational Diversity Mimicking and Statistical Analysis",
+  "doi": "10.3390/ijms21155248"
+ },
+ {
+  "file": "PMC7432903.txt",
+  "pmcid": "PMC7432903",
+  "title": "Exploring IDP–Ligand Interactions: Tau K18 as a Test Case",
+  "doi": "10.3390/ijms21155257"
+ },
+ {
+  "file": "PMC7485968.txt",
+  "pmcid": "PMC7485968",
+  "title": "­­A high-throughput screen identifies inhibitors of the interaction between the oncogenic transcription factor ERG and the cofactor EWS",
+  "doi": "10.1371/journal.pone.0238999"
+ },
+ {
+  "file": "PMC7616887.txt",
+  "pmcid": "PMC7616887",
+  "title": "Intrinsically disordered proteins and biomolecular condensates as drug targets",
+  "doi": "10.1016/j.cbpa.2021.02.009"
+ },
+ {
+  "file": "PMC7643343.txt",
+  "pmcid": "PMC7643343",
+  "title": "The intrinsically disordered region of GCE protein adopts a more fixed structure by interacting with the LBD of the nuclear receptor FTZ-F1",
+  "doi": "10.1186/s12964-020-00662-2"
+ },
+ {
+  "file": "PMC7730420.txt",
+  "pmcid": "PMC7730420",
+  "title": "Liquid–Liquid Phase Separation by Intrinsically Disordered Protein Regions of Viruses: Roles in Viral Life Cycle and Control of Virus–Host Interactions",
+  "doi": "10.3390/ijms21239045"
+ },
+ {
+  "file": "PMC7744460.txt",
+  "pmcid": "PMC7744460",
+  "title": "New Insights Into Drug Discovery Targeting Tau Protein",
+  "doi": "10.3389/fnmol.2020.590896"
+ },
+ {
+  "file": "PMC7752083.txt",
+  "pmcid": "PMC7752083",
+  "title": "Intrinsically disordered proteins and membranes: a marriage of convenience for cell signalling?",
+  "doi": "10.1042/BST20200467"
+ },
+ {
+  "file": "PMC7855142.txt",
+  "pmcid": "PMC7855142",
+  "title": "Turning up the Heat on MYC: progress in small molecule inhibitors",
+  "doi": "10.1158/0008-5472.CAN-20-2959"
+ },
+ {
+  "file": "PMC7881117.txt",
+  "pmcid": "PMC7881117",
+  "title": "EGCG binds intrinsically disordered N-terminal domain of p53 and disrupts p53-MDM2 interaction",
+  "doi": "10.1038/s41467-021-21258-5"
+ },
+ {
+  "file": "PMC7949123.txt",
+  "pmcid": "PMC7949123",
+  "title": "Kinase inhibitors allosterically disrupt a regulatory interaction to enhance PKCα membrane translocation",
+  "doi": "10.1016/j.jbc.2021.100339"
+ },
+ {
+  "file": "PMC8159228.txt",
+  "pmcid": "PMC8159228",
+  "title": "A straightforward approach to antibodies recognising cancer specific glycopeptidic neoepitopes†",
+  "doi": "10.1039/d0sc00317d"
+ },
+ {
+  "file": "PMC8179679.txt",
+  "pmcid": "PMC8179679",
+  "title": "Single-molecule analysis of interaction between p53TAD and MDM2 using aerolysin nanopores†",
+  "doi": "10.1039/d1sc00386k"
+ },
+ {
+  "file": "PMC8240852.txt",
+  "pmcid": "PMC8240852",
+  "title": "The long journey to bring a Myc inhibitor to the clinic",
+  "doi": "10.1083/jcb.202103090"
+ },
+ {
+  "file": "PMC8465649.txt",
+  "pmcid": "PMC8465649",
+  "title": "Semaphorin 3A—Glycosaminoglycans Interaction as Therapeutic Target for Axonal Regeneration",
+  "doi": "10.3390/ph14090906"
+ },
+ {
+  "file": "PMC8494798.txt",
+  "pmcid": "PMC8494798",
+  "title": "The structure of a plant-specific partitivirus capsid reveals a unique coat protein domain architecture with an intrinsically disordered protrusion",
+  "doi": "10.1038/s42003-021-02687-w"
+ },
+ {
+  "file": "PMC8509255.txt",
+  "pmcid": "PMC8509255",
+  "title": "An Overview of Several Inhibitors for Alzheimer’s Disease: Characterization and Failure",
+  "doi": "10.3390/ijms221910798"
+ },
+ {
+  "file": "PMC8658733.txt",
+  "pmcid": "PMC8658733",
+  "title": "Small molecule sequestration of the intrinsically disordered protein, p27^Kip1^, within soluble oligomers",
+  "doi": "10.1016/j.jmb.2021.167120"
+ },
+ {
+  "file": "PMC8671326.txt",
+  "pmcid": "PMC8671326",
+  "title": "Xist nucleates local protein gradients to propagate silencing across the X chromosome",
+  "doi": "10.1016/j.cell.2021.10.022"
+ },
+ {
+  "file": "PMC8855421.txt",
+  "pmcid": "PMC8855421",
+  "title": "Molecular Basis of Small-Molecule Binding to α-Synuclein",
+  "doi": "10.1021/jacs.1c07591"
+ },
+ {
+  "file": "PMC8967867.txt",
+  "pmcid": "PMC8967867",
+  "title": "The dynamic properties of a nuclear coactivator binding domain are evolutionarily conserved",
+  "doi": "10.1038/s42003-022-03217-y"
+ },
+ {
+  "file": "PMC9093188.txt",
+  "pmcid": "PMC9093188",
+  "title": "Energetics of a protein disorder–order transition in small molecule recognition†",
+  "doi": "10.1039/d2sc00028h"
+ },
+ {
+  "file": "PMC9134807.txt",
+  "pmcid": "PMC9134807",
+  "title": "Topological dynamics of an intrinsically disordered N‐terminal domain of the human androgen receptor",
+  "doi": "10.1002/pro.4334"
+ },
+ {
+  "file": "PMC9179656.txt",
+  "pmcid": "PMC9179656",
+  "title": "Alpha-Synuclein Aggregation Pathway in Parkinson’s Disease: Current Status and Novel Therapeutic Approaches",
+  "doi": "10.3390/cells11111732"
+ },
+ {
+  "file": "PMC9204762.txt",
+  "pmcid": "PMC9204762",
+  "title": "A Small Molecule Stabilizes the Disordered Native State of the Alzheimer’s Aβ Peptide",
+  "doi": "10.1021/acschemneuro.2c00116"
+ },
+ {
+  "file": "PMC9214679.txt",
+  "pmcid": "PMC9214679",
+  "title": "A review of the effects of ATP and hydroxychloroquine on the phase separation of the SARS-CoV-2 nucleocapsid protein",
+  "doi": "10.1007/s12551-022-00957-3"
+ },
+ {
+  "file": "PMC9547791.txt",
+  "pmcid": "PMC9547791",
+  "title": "Stress-inducible phosphoprotein 1 (HOP/STI1/STIP1) regulates the accumulation and toxicity of α-synuclein in vivo",
+  "doi": "10.1007/s00401-022-02491-8"
+ },
+ {
+  "file": "PMC9674156.txt",
+  "pmcid": "PMC9674156",
+  "title": "DMFpred: Predicting protein disorder molecular functions based on protein cubic language model",
+  "doi": "10.1371/journal.pcbi.1010668"
+ },
+ {
+  "file": "PMC9775153.txt",
+  "pmcid": "PMC9775153",
+  "title": "Portability of a Small-Molecule Binding Site between Disordered Proteins",
+  "doi": "10.3390/biom12121887"
+ }
+]

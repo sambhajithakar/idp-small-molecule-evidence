@@ -1,0 +1,20 @@
+{
+ "file": "PMC10150588.txt",
+ "idp_claim": true,
+ "idp_protein": "ET-binding disordered regions (NSD3, MLV IN tail peptides) binding BRD3-ET",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not reported",
+ "map_pH": "not printed",
+ "affinity_pH": "7.5",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Ligands are peptides, no small molecule; MELD simulation guided by backbone CSP data, ITC Kd for peptides. No mutants."
+}

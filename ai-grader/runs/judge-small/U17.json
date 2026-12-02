@@ -1,0 +1,13 @@
+{
+ "unit": "U17",
+ "tier": "B",
+ "best_compound": "YX-I-1",
+ "decisive_quote": "Accordingly, the K_d_ and binding stoichiometry of YX-I-1 binding to hIAPP could be determined using the modified Stern-Volmer equation (see Methods), yielding values of 32 \u03bcM and ~1:1, respectively (Supplementary Table 2).",
+ "residue_map": true,
+ "confirmation": "none",
+ "ph_control": "not reported",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "confidence": "high",
+ "notes": "[judge: map not confirmed (confirmation=none)] model's own tier was B"
+}

@@ -1,0 +1,20 @@
+{
+ "idp_claim": true,
+ "idp_protein": "NUPR1",
+ "small_molecule": "15 FDA-approved compounds (e.g. Compound-15 trifluoperazine, Compound-13)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not reported",
+ "map_pH": "4.5",
+ "affinity_pH": "7 (ITC and thermal shift, 20 mM sodium phosphate)",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "No chemical shift changes; map is from HSQC signal broadening of a few residues (Ala33, Thr68 etc). Compounds dissolved in DMSO; no buffer-matched/pH control for NMR stated. NMR pH differs from ITC pH. NUPR1 knock-out cells used, but no point mutants of the protein.",
+ "file": "PMC5213423.txt"
+}

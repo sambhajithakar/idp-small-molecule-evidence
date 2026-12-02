@@ -1,0 +1,20 @@
+{
+ "file": "PMC5290273.txt",
+ "idp_claim": true,
+ "idp_protein": "AFF4 (ELLBow region) bound to ELL2",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "crystal",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": true,
+ "mutagenesis_readout": "binding",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "The assay monitored the displacement of fluorescently labelled wild-type AFF1^ELLBow^ peptide by unlabelled mutant peptides 301\u2013351.",
+ "notes": "No small molecule; only a cavity suggested for future small molecules. Crystal structure of AFF4 peptide-ELL2; FP competition on interface mutants (e.g. I319D/L320D >25-fold loss)."
+}

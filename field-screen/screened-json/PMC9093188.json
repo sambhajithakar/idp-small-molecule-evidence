@@ -1,0 +1,20 @@
+{
+ "idp_claim": true,
+ "idp_protein": "MDM2 lid region",
+ "small_molecule": "AM-7209 (also Nutlin-3a)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "ITC on MDM2 6-125 vs 17-125 (N-terminal lid truncation, 250-fold Kd change for AM-7209) plus MD/alchemical free energies. Truncation is not a point mutant or internal deletion so mutagenesis_present is false; borderline. No experimental residue map in this text.",
+ "file": "PMC9093188.txt"
+}

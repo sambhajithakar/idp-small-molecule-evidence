@@ -1,0 +1,20 @@
+{
+ "file": "PMC7881117.txt",
+ "idp_claim": true,
+ "idp_protein": "p53 N-terminal domain",
+ "small_molecule": "EGCG",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not reported",
+ "map_pH": "6.8",
+ "affinity_pH": "7.2",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "SPR Kd at pH 7.2 (Tris) versus NCO NMR titration at pH 6.8 (phosphate); no buffer-matched EGCG stock or pH-only control stated for the NMR map (only the SAXS samples state a buffer match). No mutants. EGCG reactivity or oxidation not addressed in the text. Map is 15N-13C NCO CSPs (W23-K24, P47-T55)."
+}

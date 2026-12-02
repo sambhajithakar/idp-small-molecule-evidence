@@ -1,0 +1,20 @@
+{
+ "file": "PMC13674065.txt",
+ "idp_claim": true,
+ "idp_protein": "Abeta42; alpha-synuclein",
+ "small_molecule": "10074-G5; fasudil",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "computational-only",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "MD plus Markov state model; Kd computed from simulation and compared to published experiments. No new wet-lab data or mutants."
+}

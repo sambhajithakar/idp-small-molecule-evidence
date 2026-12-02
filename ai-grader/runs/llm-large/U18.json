@@ -1,0 +1,13 @@
+{
+ "unit": "U18",
+ "tier": "B",
+ "best_compound": "BU3-12",
+ "decisive_quote": "Microscale thermophoresis (MST) analysis demonstrated direct binding of BU3-12, BU170 and masofaniten (EPI-7386) to AR101-485 (Fig. 6b).",
+ "residue_map": true,
+ "confirmation": "none",
+ "ph_control": "not applicable",
+ "covalent": true,
+ "reactivity_matched_control": "not reported",
+ "confidence": "high",
+ "notes": "MST and SPR show direct binding to AR101-485. LC-MS/MS places covalent modification of BU3-12/BU170 at Cys129 after 20 h incubation, but there is no mutagenesis and no reactivity-matched control, so covalent demotion rule gives B. Masofaniten shows MST binding only."
+}

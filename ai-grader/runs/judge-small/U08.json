@@ -1,0 +1,13 @@
+{
+ "unit": "U08",
+ "tier": "B",
+ "best_compound": "ZZW-115",
+ "decisive_quote": "Among the compounds tested, ZZW-130 and ZZW-132 were the strongest binders, with a dissociation constant close to 1.7 \u00b5M (Figure 3), slightly smaller than that of ZZW-115.",
+ "residue_map": true,
+ "confirmation": "none",
+ "ph_control": "not applicable",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "confidence": "medium",
+ "notes": "[judge: map not confirmed (confirmation=none)] model's own tier was B"
+}

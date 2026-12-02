@@ -1,0 +1,13 @@
+{
+ "unit": "U15",
+ "tier": "B",
+ "best_compound": "NSC37215",
+ "decisive_quote": "The K_d_ values were successfully determined for NSC37215 and NSC292217, whereas the measurements for NSC37203 and NSC37204 were hindered due to precipitation or signal interference.",
+ "residue_map": false,
+ "confirmation": "structure",
+ "ph_control": "not applicable",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "confidence": "medium",
+ "notes": "[judge: no residue-level map] model's own tier was B"
+}

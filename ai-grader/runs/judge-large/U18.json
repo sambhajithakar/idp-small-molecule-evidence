@@ -1,0 +1,13 @@
+{
+ "unit": "U18",
+ "tier": "B",
+ "best_compound": "BU3-12",
+ "decisive_quote": "Microscale thermophoresis (MST) analysis demonstrated direct binding of BU3-12, BU170 and masofaniten (EPI-7386) to AR101-485 (Fig. 6b).",
+ "residue_map": true,
+ "confirmation": "none",
+ "ph_control": "not applicable",
+ "covalent": true,
+ "reactivity_matched_control": "not reported",
+ "confidence": "high",
+ "notes": "[judge: map not confirmed (confirmation=none)] model's own tier was B"
+}

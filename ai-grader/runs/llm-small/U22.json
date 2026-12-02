@@ -1,0 +1,13 @@
+{
+  "unit": "U22",
+  "tier": "B",
+  "best_compound": "iminosugar 3",
+  "decisive_quote": "The data thus confirm that a direct interaction occurs between iminosugar derivatives and α-syn, in particular, for compound 3.",
+  "residue_map": true,
+  "confirmation": "none",
+  "ph_control": "not reported",
+  "covalent": false,
+  "reactivity_matched_control": "not applicable",
+  "confidence": "high",
+  "notes": "Residue-level HSQC/CON chemical-shift perturbations on monomeric full-length alpha-synuclein show direct binding of compound 3 to the disordered state, but no mutagenesis, structure or pH control confirms the residue map, so Tier A is not met. Compounds 1 and 2 also perturb the spectrum but less strongly than 3; the trihydroxypiperidine S1 is a negative control. The GCase chaperone data are cellular and do not bear on the alpha-synuclein binding claim."
+}

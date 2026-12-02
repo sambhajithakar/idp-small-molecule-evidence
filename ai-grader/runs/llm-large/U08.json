@@ -1,0 +1,13 @@
+{
+ "unit": "U08",
+ "tier": "B",
+ "best_compound": "ZZW-115",
+ "decisive_quote": "The interaction between ZZW-115-Derived compounds and NUPR1 was studied by using ITC, the gold-standard technique in binding-affinity determination, to test our theoretical prediction.",
+ "residue_map": false,
+ "confirmation": "none",
+ "ph_control": "not applicable",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "confidence": "medium",
+ "notes": "ITC shows low-micromolar binding of ZZW-115 derivatives to NUPR1. The Ala33/Thr68 NMR site is only cited from earlier work, with no map, confirming mutation or structure in the supplied text, and docking/MD does not confirm. Trifluoperazine has weaker affinity and is not better supported."
+}

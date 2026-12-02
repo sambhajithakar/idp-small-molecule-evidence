@@ -1,0 +1,14 @@
+{
+ "unit": "U11",
+ "tier": "B",
+ "blocking_criterion": "no_residue_level_map",
+ "decisive_quote": "c.",
+ "confidence": "",
+ "trace": [
+  "ligand_class=small-molecule",
+  "direct_binding=True",
+  "residue_map=False",
+  "confirmation=none"
+ ],
+ "notes": "[CRAG] blocking criterion: no_residue_level_map"
+}

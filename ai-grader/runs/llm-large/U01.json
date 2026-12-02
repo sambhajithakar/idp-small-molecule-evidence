@@ -1,0 +1,13 @@
+{
+ "unit": "U01",
+ "tier": "A",
+ "best_compound": "AM-7209",
+ "decisive_quote": "Remarkably, analysis of the ITC-derived binding constants (Fig. 3D) reveals that the affinity of AM-7209 for I19G is decreased by 1000-fold compared to WT, comparable with the affinity measured for the lid-truncated construct.",
+ "residue_map": true,
+ "confirmation": "mutagenesis-binding",
+ "ph_control": "not reported",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "confidence": "medium",
+ "notes": "HSQC CSPs map AM-7209 binding to lid residues (WT vs I19G, loss of lid CSPs in I19G) and the I19G lid mutation is confirmed by ITC with a 1000-fold affinity loss (binding readout). No NMR pH control is stated but the confirmation is binding-based so no demotion. The first paper (d2sc00028h) is ITC plus simulation only."
+}

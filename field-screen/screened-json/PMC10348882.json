@@ -1,0 +1,20 @@
+{
+ "file": "PMC10348882.txt",
+ "idp_claim": true,
+ "idp_protein": "alpha-synuclein",
+ "small_molecule": "EGCG, baicalin, dopamine, demeclocycline, Ro90-7501, Bay K 8644",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "reported",
+ "map_pH": "7.0 (compound titrations); 5.0 for DOPA; pH titration 4.5-7.4",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "No Kd; HSQC with micro-pH electrode monitoring and pH-corrected samples; paper shows pH artefacts mimic CSP. No mutants. Compounds in DMSO-d6 stocks."
+}

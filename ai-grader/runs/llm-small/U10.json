@@ -1,0 +1,13 @@
+{
+  "unit": "U10",
+  "tier": "EXCLUDED",
+  "best_compound": "FOXO4-DRI",
+  "decisive_quote": "In 2018 we discovered a remarkable D-retro-inverso cell-penetrating peptide derived from the FOXO4^FH^ domain[5].",
+  "residue_map": true,
+  "confirmation": "structure",
+  "ph_control": "not applicable",
+  "covalent": false,
+  "reactivity_matched_control": "not applicable",
+  "confidence": "high",
+  "notes": "Excluded at Step 1 because FOXO4-DRI is a D-retro-inverso cell-penetrating peptide, not a drug-like small molecule. The paper's own description is \"the senolytic peptide FOXO4-DRI\" (abstract). The residue-level NMR and ITC data on p53 TAD2 are therefore not graded. The residue_map and confirmation fields are filled only for the record."
+}

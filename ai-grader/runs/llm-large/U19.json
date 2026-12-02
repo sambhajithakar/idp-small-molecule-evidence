@@ -1,0 +1,13 @@
+{
+ "unit": "U19",
+ "tier": "B",
+ "best_compound": "EN4",
+ "decisive_quote": "As such, we next used liquid-chromatography-tandem mass spectrometry (LC-MS/MS) to identify the single site of EN4 labeling on pure human MYC as C171 (Fig. 2b, Fig. S1c).",
+ "residue_map": true,
+ "confirmation": "mutagenesis-binding",
+ "ph_control": "not applicable",
+ "covalent": true,
+ "reactivity_matched_control": "not reported",
+ "confidence": "high",
+ "notes": "MS site map at C171 is confirmed by C171Y mutant losing EN4-alkyne-2 labelling, which would give A, but no reactivity-matched negative control is reported (EN4-3 chloroacetamide and EN4-6 are not shown to be reactivity-matched), so demoted to B by the covalent rule. Cellular C171Y reporter data are additional."
+}

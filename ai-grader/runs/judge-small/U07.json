@@ -1,0 +1,13 @@
+{
+ "unit": "U07",
+ "tier": "B",
+ "best_compound": "PKUMDL-RH-1047",
+ "decisive_quote": "We then measured the binding strength of 1047 to the p53 TAD1 peptide using SPR, and the equilibrium dissociation constant (K_D_) was 13.8 \u00b1 4.8 \u03bcM",
+ "residue_map": true,
+ "confirmation": "none",
+ "ph_control": "not applicable",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "confidence": "high",
+ "notes": "[judge: map not confirmed (confirmation=none)] model's own tier was B"
+}

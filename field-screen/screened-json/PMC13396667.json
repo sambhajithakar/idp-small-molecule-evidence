@@ -1,0 +1,20 @@
+{
+ "idp_claim": true,
+ "idp_protein": "Androgen receptor N-terminal domain (Tau-5)",
+ "small_molecule": "K53 (also EPI-002)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "7.4 (SPR running buffer)",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "SPR (KD 24 uM), ligand-observed 1H NMR and WaterLOGSY on AF1 fragment support binding; site is docking/MD only (computational). EPI-002 covalent Cys404 only modelled; K53 not shown covalent. No mutants.",
+ "file": "PMC13396667.txt"
+}

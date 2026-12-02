@@ -1,0 +1,20 @@
+{
+ "file": "PMC7432903.txt",
+ "idp_claim": true,
+ "idp_protein": "tau K18 (C291S/C322S)",
+ "small_molecule": "Cl-NQTrp (compound 6) and analogues; Methylene Blue etc.",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not reported",
+ "map_pH": "6.6",
+ "affinity_pH": "7.4 (SPR/MST)",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "CSPs mainly in PHF6 region (Y310, F346 side chains). C291S/C322S is the background construct for all work, outside the mapped region, with no mutant-vs-WT readout. Covalent adduct formation excluded by MS/NMR; L-Trp fragment inactive. DMSO present in NMR buffer; no explicit pH-matched stock reported."
+}

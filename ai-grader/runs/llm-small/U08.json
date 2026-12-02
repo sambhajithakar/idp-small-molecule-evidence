@@ -1,0 +1,13 @@
+{
+  "unit": "U08",
+  "tier": "B",
+  "best_compound": "ZZW-115",
+  "decisive_quote": "Among the compounds tested, ZZW-130 and ZZW-132 were the strongest binders, with a dissociation constant close to 1.7 µM (Figure 3), slightly smaller than that of ZZW-115.",
+  "residue_map": true,
+  "confirmation": "none",
+  "ph_control": "not applicable",
+  "covalent": false,
+  "reactivity_matched_control": "not applicable",
+  "confidence": "medium",
+  "notes": "ZZW-115 is supported by ITC binding only by reference: the supplied text gives ITC for ZZW-115 derivatives (10_3390_biom11101453, Table 1), and ZZW-115 itself is cited to ref 26. The residue-level claim (Thr68, from NMR) appears only as a citation in 10_3390_cells8111453 (\"Nuclear magnetic resonance data indicated that ZZW-115 binds to NUPR1 in the residue Thr68\") and is not confirmed by binding-readout mutagenesis, so Tier A is not met. Trifluoperazine rests on fluorescence thermal denaturation of purified NUPR1 and cell assays, which is thermal-shift or cell evidence (Tier C-type), and is below ZZW-115. Docking is simulation and does not confirm."
+}

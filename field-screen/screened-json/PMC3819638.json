@@ -1,0 +1,20 @@
+{
+ "file": "PMC3819638.txt",
+ "idp_claim": true,
+ "idp_protein": "N-terminal cytoplasmic domain of NCBE (Nt-NCBE, VR1/VR2)",
+ "small_molecule": "3,5-dinitrosalicylic acid (hit from Silver Bullets screen; combinatorial mixtures)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "7.2 (DSF protein stock)",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "DSF/thermofluor screen on purified protein; hits are inferred from melt profiles in mixtures, with a possible combinatorial effect acknowledged. Nt-NCBE-DeltaD1 (res 96-396) is a construct truncation used for crystallisation, not a mutant; crystal structure is ligand-free."
+}

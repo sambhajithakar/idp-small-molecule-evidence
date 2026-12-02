@@ -1,0 +1,13 @@
+{
+ "unit": "U11",
+ "tier": "B",
+ "best_compound": "YK-4-279",
+ "decisive_quote": "We calculated the K_D_ of 9.48 μM for the affinity of YK-4-279 with EWS-FLI1 using surface plasmon resonance (Fig. 3c).",
+ "residue_map": false,
+ "confirmation": "none",
+ "ph_control": "not applicable",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "confidence": "high",
+ "notes": "Direct SPR binding of YK-4-279 to EWS-FLI1 plus SPR/FP displacement of E9R peptide; no residue-level map. TK-216 is not mentioned in the text."
+}

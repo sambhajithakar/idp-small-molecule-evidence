@@ -1,0 +1,14 @@
+{
+ "unit": "U22",
+ "tier": "B",
+ "blocking_criterion": "map_unconfirmed",
+ "decisive_quote": "As reported in Figure S21 the C-terminal region of the protein interacts with iminosugars 1–3",
+ "confidence": "",
+ "trace": [
+  "ligand_class=small-molecule",
+  "direct_binding=True",
+  "residue_map=True",
+  "confirmation=none"
+ ],
+ "notes": "[CRAG] blocking criterion: map_unconfirmed"
+}

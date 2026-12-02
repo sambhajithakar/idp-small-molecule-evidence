@@ -1,0 +1,20 @@
+{
+ "file": "PMC2777681.txt",
+ "idp_claim": true,
+ "idp_protein": "EWS-FLI1",
+ "small_molecule": "NSC635437 / YK-4-279",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed (FP of E9R at pH 7.4; SPR buffer not printed)",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "SPR KD 9.48 uM for YK-4-279; no residue map. Only mutation is D827A in RHA-derived E9R peptide (not the target) used as a cellular control."
+}

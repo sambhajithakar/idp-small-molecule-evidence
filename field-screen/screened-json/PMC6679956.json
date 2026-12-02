@@ -1,0 +1,20 @@
+{
+ "file": "PMC6679956.txt",
+ "idp_claim": true,
+ "idp_protein": "4E-BP1 and eIF4G (IDR-derived peptides)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "7.5 (SPR running buffer)",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Ligands are stapled peptides (not small molecules); SPR to eIF4E (KD 17-54 nM). No residue map. Inactive LMAA peptide variant of the ligand is assayed in cell pull-down only; target eIF4E not mutated."
+}

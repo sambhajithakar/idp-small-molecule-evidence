@@ -1,0 +1,20 @@
+{
+ "file": "PMC8658733.txt",
+ "idp_claim": true,
+ "idp_protein": "p27Kip1 (p27-KID, D2)",
+ "small_molecule": "SJ749, SJ755, SJ757 (and ABC-1/2)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": true,
+ "mutagenesis_readout": "binding",
+ "ph_control": "not reported",
+ "map_pH": "6.5",
+ "affinity_pH": "6.5",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "Strikingly, mutation of these two residues to alanine (p27-KID-W60A-W76A) abrogated binding to SJ749 and SJ755 (Suppl. Figs. 9, 10) but not to SJ757 (Suppl. Fig. 11).",
+ "notes": "W60/W76 perturbed by compounds in HSQC; W-to-A mutant binding assessed by HSQC (data in SI). ITC and Cdk2 inhibition with mutants concern Cdk2 binding, not compound. DMSO-D6 stocks; no pH-matched control stated. Compounds oligomerize p27 (AUC)."
+}

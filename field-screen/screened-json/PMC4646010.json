@@ -1,0 +1,20 @@
+{
+ "file": "PMC4646010.txt",
+ "idp_claim": true,
+ "idp_protein": "alpha-synuclein",
+ "small_molecule": "BIOD303 (fragment) and analogs",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "reported",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "HSQC CSP maps binding to residues 111-140; PRE also run. Only mutant is A90C, a cysteine used for SHG dye / MTSL labelling, outside the mapped region and not used as a binding test. Protein and compound dissolved in same buffer (50 mM HEPES, 100 mM NaCl, 2% DMSO); pH not printed. SHG EC50 105 uM."
+}

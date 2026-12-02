@@ -1,0 +1,20 @@
+{
+ "file": "PMC13576623.txt",
+ "idp_claim": true,
+ "idp_protein": "c-Myc bHLHZip",
+ "small_molecule": "1,3-bis(bromomethyl)benzene (mDBMB) crosslinker",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "function",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": true,
+ "reactivity_matched_control": "not reported",
+ "decisive_quote": "The corresponding unstapled MycH2 cysteine mutant did not produce the same discrete E-box shift in the absence of mDBMB (Fig. S11D), indicating that the gain of Max-independent DNA-binding activity requires covalent cyclisation rather than cysteine substitution alone.",
+ "notes": "Crosslinker acts as a bis-alkylator on engineered Cys pairs during E. coli expression; intact-protein MS (+102 Da) is the only adduct evidence, and the sites are set by design, not identified by MS. No reactivity-matched compound control; other stapling positions are comparators only. Mutants are Cys substitutions and C438S, read out by EMSA and CD (function), not binding to the compound."
+}

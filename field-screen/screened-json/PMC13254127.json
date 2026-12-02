@@ -1,0 +1,20 @@
+{
+ "file": "PMC13254127.txt",
+ "idp_claim": true,
+ "idp_protein": "SARS-CoV-2 N protein IDR1/IDR2 (NTR 1-248; titrations mainly on folded NTD 44-180)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "reported",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Ligands are peptides (P0, P1, P2), not small molecules. Protein and peptide in same NMR buffer, but pH of NMR buffer not printed. Kd from CSP and 19F NMR. No mutants."
+}

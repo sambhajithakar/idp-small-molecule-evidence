@@ -1,0 +1,13 @@
+{
+  "unit": "U11",
+  "tier": "B",
+  "best_compound": "YK-4-279",
+  "decisive_quote": "We calculated the K_D_ of 9.48 μM for the affinity of YK-4-279 with EWS-FLI1 using surface plasmon resonance (Fig. 3c).",
+  "residue_map": false,
+  "confirmation": "none",
+  "ph_control": "not applicable",
+  "covalent": false,
+  "reactivity_matched_control": "not applicable",
+  "confidence": "high",
+  "notes": "Direct SPR binding of YK-4-279 to full-length EWS-FLI1 (disordered protein, described as such in the text) with a K_D of 9.48 μM; fluorescence polarization displacement of E9R also reported. No residue-level map of the compound on EWS-FLI1; the RHA mutants P824A/D827A are on RHA, not the ligand site on EWS-FLI1, so no Tier A. TK-216 is not mentioned in the supplied text (not in text); NSC635437 (parent) reduced binding in a cell-free assay but was not quantified biophysically."
+}

@@ -1,0 +1,20 @@
+{
+ "file": "PMC6096522.txt",
+ "idp_claim": false,
+ "idp_protein": "",
+ "small_molecule": "unnamed ligands to Brd4-BD1",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not reported",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Method review on aromatic residue labelling; ligand CSP examples are on folded Brd4-BD1 (ligands unspecified); IDP YAP only used for NOE labelling example, no ligand. Residue-level CSP present but target is not described as disordered."
+}

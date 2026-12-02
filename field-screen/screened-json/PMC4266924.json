@@ -1,0 +1,20 @@
+{
+ "file": "PMC4266924.txt",
+ "idp_claim": true,
+ "idp_protein": "18.5 kDa myelin basic protein",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "cellular",
+ "ph_control": "not applicable",
+ "map_pH": "7.4 (Hepes buffer)",
+ "affinity_pH": "7.4 (NMR); ITC pH not checked",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "As the MBP truncations became more pronounced, the percentage of the transfected cells that exhibited this phenotype decreased.",
+ "notes": "No small molecule: ligand is Fyn-SH3 protein. HSQC CSP map is protein-protein (residues V83-P93, T62-L68). N-terminal truncations in N19 cells are borderline for 'mutagenesis'. ITC apparent KD low uM."
+}

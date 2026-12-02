@@ -1,0 +1,20 @@
+{
+ "idp_claim": true,
+ "idp_protein": "GPIHBP1 acidic domain",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "crystal",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": true,
+ "mutagenesis_readout": "cellular",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "8.4 (native gel complex formation only)",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "LPL-M404R binding to GPIHBP1 was reduced by 79% and 85% in two independent experiments (compared with LPL-wt binding to GPIHBP1).",
+ "notes": "Protein-protein complex, no small molecule. The disordered acidic domain (res 21-61) has no electron density, so the crystal map covers the folded LU-LPL interface, not the IDR. Mutant binding measured by cell co-plating immunocytochemistry and ELISA of CHO medium, not purified protein. binding_evidence is borderline (native gel + crystal).",
+ "file": "PMC6358717.txt"
+}

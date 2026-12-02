@@ -1,0 +1,20 @@
+{
+ "file": "PMC8465649.txt",
+ "idp_claim": true,
+ "idp_protein": "Sema3A C-terminal polybasic region (SCT, 725-771)",
+ "small_molecule": "CSIC02 peptoid (also SICHI, CSIC03, CSIC04)",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "binding",
+ "ph_control": "not reported",
+ "map_pH": "5",
+ "affinity_pH": "7.5",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "Heparin affinity and SPR experiments indicate that the construct still possesses a high capacity to bind heparin, resulting in a slightly earlier elution of the mutated protein whereas the binding to CS-A is completely abrogated (Figures S11 and S12).",
+ "notes": "Peptoids are peptidomimetics (the paper calls them small molecules). CSIC02 binds heparin/GAG, not SCT: alone it shifts only F764 and V771. HSQC CSP maps the heparin-binding residues of SCT (QRRQR 732-736, KHLKENKK 748-755), and CSIC02 only partly reverses them, so residue_map is false for compound engagement. R730Q/R733H lies in the heparin-binding FS2 region. The readout is mutant-heparin/CS-A binding, not binding of the compound. HSQC at pH 5, SPR at pH 7.5, WaterLOGSY at pH 7.5; no buffer-matched compound stock reported."
+}

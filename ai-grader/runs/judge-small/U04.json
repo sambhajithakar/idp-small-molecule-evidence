@@ -1,0 +1,13 @@
+{
+ "unit": "U04",
+ "tier": "B",
+ "best_compound": "K53",
+ "decisive_quote": "Surface plasmon resonance (SPR) assays using the AR-NTD-AF1 fragment revealed its direct binding with a dissociation constant (K_D_) of 2.41 \u00d7 10\u207b\u2075 M (Fig. 6e).",
+ "residue_map": false,
+ "confirmation": "none",
+ "ph_control": "not applicable",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "confidence": "high",
+ "notes": "[judge: no residue-level map] model's own tier was B"
+}

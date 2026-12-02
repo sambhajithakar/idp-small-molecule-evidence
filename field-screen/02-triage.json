@@ -1,0 +1,1718 @@
+[
+ {
+  "file": "PMC10046839.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 57258,
+  "title": "Biophysical and Integrative Characterization of Protein Intrinsic Disorder as a Prime Target for Drug Discovery"
+ },
+ {
+  "file": "PMC10104497.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 56137,
+  "title": "High-resolution structural information of membrane-bound \u03b1-synuclein provides insight into the MoA of the anti-Parkinson drug UCB0599"
+ },
+ {
+  "file": "PMC10150588.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 63806,
+  "title": "Structure Determination of Challenging Protein\u2013Peptide Complexes Combining NMR Chemical Shift Data and Molecular Dynamics Simulations"
+ },
+ {
+  "file": "PMC10348882.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 27019,
+  "title": "pH Effects Can Dominate Chemical Shift Perturbations in ^1^H,^15^N-HSQC NMR Spectroscopy for Studies of Small Molecule/\u03b1-Synuclein Interactions"
+ },
+ {
+  "file": "PMC10457384.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 45087,
+  "title": "Visualizing single-molecule conformational transition and binding dynamics of intrinsically disordered proteins"
+ },
+ {
+  "file": "PMC10655391.txt",
+  "verdict": "drop:no_disorder_term",
+  "hits": {
+   "disorder": false,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 53438,
+  "title": "Inhibition of Hsp110-STAT3 interaction in endothelial cells alleviates vascular remodeling in hypoxic pulmonary arterial Hypertension model"
+ },
+ {
+  "file": "PMC10699601.txt",
+  "verdict": "drop:no_small_molecule_term",
+  "hits": {
+   "disorder": true,
+   "ligand": false,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 41144,
+  "title": "IDP-LM: Prediction of protein intrinsic disorder and disorder functions based on language models"
+ },
+ {
+  "file": "PMC10786272.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 55516,
+  "title": "Decreasing the intrinsically disordered protein \u03b1-synuclein levels by targeting its structured mRNA with a ribonuclease-targeting chimera"
+ },
+ {
+  "file": "PMC10862865.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 31425,
+  "title": "Tryptanthrin Analogs Substoichiometrically Inhibit Seeded and Unseeded Tau4RD Aggregation"
+ },
+ {
+  "file": "PMC10874073.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 51783,
+  "title": "Drug\u2013target affinity prediction with extended graph learning-convolutional networks"
+ },
+ {
+  "file": "PMC10939359.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 60193,
+  "title": "Checkpoint activation by Spd1: a competition-based system relying on tandem disordered PCNA binding motifs"
+ },
+ {
+  "file": "PMC11026519.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 53092,
+  "title": "Affinity chromatography reveals direct binding of the GATA4\u2013NKX2-5 interaction inhibitor (3i-1000) with GATA4"
+ },
+ {
+  "file": "PMC11042303.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 107475,
+  "title": "SON-dependent nuclear speckle rehabilitation alleviates proteinopathies"
+ },
+ {
+  "file": "PMC11213509.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 61382,
+  "title": "Peripherally targeted analgesia via AAV-mediated sensory neuron\u2013specific inhibition of multiple pronociceptive sodium channels"
+ },
+ {
+  "file": "PMC11234457.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 37926,
+  "title": "Antitumor Effect of Anti\u2010c\u2010Myc Aptamer\u2010Based PROTAC for Degradation of the c\u2010Myc Protein"
+ },
+ {
+  "file": "PMC11242915.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 19553,
+  "title": "Molecular Simulations Integrated with Experiments for Probing the Interaction Dynamics and Binding Mechanisms of Intrinsically Disordered Proteins"
+ },
+ {
+  "file": "PMC11335349.txt",
+  "verdict": "drop:no_small_molecule_term",
+  "hits": {
+   "disorder": true,
+   "ligand": false,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 118682,
+  "title": "Target-specific requirements for RNA interference can arise through restricted RNA amplification despite the lack of specialized pathways"
+ },
+ {
+  "file": "PMC11389844.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 90951,
+  "title": "Programmability and biomedical utility of intrinsically-disordered protein polymers"
+ },
+ {
+  "file": "PMC11395565.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 78129,
+  "title": "Utilizing Molecular Dynamics Simulations, Machine Learning, Cryo-EM, and NMR Spectroscopy to Predict and Validate Protein Dynamics"
+ },
+ {
+  "file": "PMC11511649.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 27489,
+  "title": "Application of Artificial Intelligence and Machine Learning Techniques to the Analysis of Dynamic Protein Sequences"
+ },
+ {
+  "file": "PMC11542454.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 55048,
+  "title": "Protein-small molecule binding site prediction based on a pre-trained protein language model with contrastive learning"
+ },
+ {
+  "file": "PMC11558822.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 22639,
+  "title": "Myc 9aaTAD activation domain binds to mediator of transcription with superior high affinity"
+ },
+ {
+  "file": "PMC11615248.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 51446,
+  "title": "Site-specific incorporation of ^19^F-nuclei at protein C-terminus to probe allosteric conformational transitions of metalloproteins"
+ },
+ {
+  "file": "PMC11635395.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 43238,
+  "title": "Ion mobility mass spectrometry unveils conformational effects of drug lead EPI\u2010001 on the intrinsically disordered N\u2010terminal domain of the androgen receptor"
+ },
+ {
+  "file": "PMC11806025.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 43131,
+  "title": "FusOn-pLM: a fusion oncoprotein-specific language model via adjusted rate masking"
+ },
+ {
+  "file": "PMC11844536.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 67397,
+  "title": "Covalent Destabilizing Degrader of AR and AR-V7 in Androgen-Independent Prostate Cancer Cells"
+ },
+ {
+  "file": "PMC11883864.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 31617,
+  "title": "The androgen receptor amino-terminal domain: structure, function and therapeutic potential"
+ },
+ {
+  "file": "PMC11888305.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 62377,
+  "title": "Sulfinyl Aziridines as Stereoselective Covalent Destabilizing Degraders of the Oncogenic Transcription Factor MYC"
+ },
+ {
+  "file": "PMC12010962.txt",
+  "verdict": "drop:no_small_molecule_term",
+  "hits": {
+   "disorder": true,
+   "ligand": false,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 19894,
+  "title": "Localizatome: a database for stress-dependent subcellular localization changes in proteins"
+ },
+ {
+  "file": "PMC12022973.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 23065,
+  "title": "Proteomimetic Strategy for the Modulation of Intrinsically Disordered Protein MYC"
+ },
+ {
+  "file": "PMC12080126.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 48675,
+  "title": "Small Molecules Targeting the Structural Dynamics of AR-V7 Partially Disordered Proteins Using Deep Ensemble Docking"
+ },
+ {
+  "file": "PMC12096364.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 35181,
+  "title": "Conformational modulation of intrinsically disordered transactivation domains for cancer therapy"
+ },
+ {
+  "file": "PMC12126802.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 47647,
+  "title": "Recent progress and future challenges in structure-based protein-protein interaction prediction"
+ },
+ {
+  "file": "PMC12264940.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 64996,
+  "title": "Ensemble Docking for Intrinsically Disordered Proteins"
+ },
+ {
+  "file": "PMC12313641.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 54769,
+  "title": "IDRdecoder: a machine learning approach for rational drug discovery toward intrinsically disordered regions"
+ },
+ {
+  "file": "PMC12449476.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 73413,
+  "title": "Transient ligand contacts of the intrinsically disordered N-terminus of neuropeptide Y_2_ receptor regulate arrestin-3 recruitment"
+ },
+ {
+  "file": "PMC12468391.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 34982,
+  "title": "PA2G4 Functions as a Cofactor for MYC Family Oncoproteins in MYC-Driven Malignancies"
+ },
+ {
+  "file": "PMC12582467.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 56514,
+  "title": "Sequestration and suppressed synthesis of oncogenic HMGA1 using engineered adenoviruses decreases human pancreatic and breast cancer cell characteristics"
+ },
+ {
+  "file": "PMC12809809.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 75686,
+  "title": "Restoration of the Y220C p53 Full-Length Mutant by PK11000: a Molecular Dynamics Study of an Intrinsically Disordered Protein"
+ },
+ {
+  "file": "PMC12816732.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 60434,
+  "title": "Targeting the undruggable transcription factor, KLF5, with a peptidomimetic small molecule, NC114, attenuates pressure overload-induced cardiac remodeling and f"
+ },
+ {
+  "file": "PMC12834908.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 47148,
+  "title": "Ser500 phosphorylation acts as a conformational switch to prime eEF-2K for activation"
+ },
+ {
+  "file": "PMC12879654.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 28930,
+  "title": "The isolated Stachel peptide of the adhesion G protein-coupled receptor GPR126 is intrinsically disordered"
+ },
+ {
+  "file": "PMC12893577.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 58593,
+  "title": "QuPepFold: A python package for hybrid quantum-classical protein folding simulations with CVaR-optimized VQE"
+ },
+ {
+  "file": "PMC13001099.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 56615,
+  "title": "The Power of Protein Dynamics in Binding and Allostery"
+ },
+ {
+  "file": "PMC13088183.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 23106,
+  "title": "Molecular Interplay of Small Molecules and Calcium Ions with \u03b1\u2011Synuclein Revealed by NMR and Molecular Dynamics Simulations"
+ },
+ {
+  "file": "PMC13254127.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 69223,
+  "title": "Peptide ligands to explore interactions with intrinsically disordered multidomain proteins: the case of SARS-CoV-2 nucleocapsid protein"
+ },
+ {
+  "file": "PMC13315918.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 87250,
+  "title": "EBF2 condensates enable adipose thermogenesis through ZFP423 sequestration and epigenetic remodeling"
+ },
+ {
+  "file": "PMC13396667.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 72342,
+  "title": "Targeting the intrinsically disordered AR-NTD through a machine learning-based enhanced sampling workflow"
+ },
+ {
+  "file": "PMC13403295.txt",
+  "verdict": "drop:no_small_molecule_term",
+  "hits": {
+   "disorder": true,
+   "ligand": false,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 42238,
+  "title": "Comparing Enhanced Sampling Methods in Exploring the Conformational Space of \u03b2\u2011Catenin_17\u201348_"
+ },
+ {
+  "file": "PMC13510533.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 65522,
+  "title": "A Regulatory Element in the Intrinsically Disordered C-Terminal Region of LMTK3 Modulates Its Kinase Domain Interactions and Breast Cancer Phenotypes"
+ },
+ {
+  "file": "PMC13541284.txt",
+  "verdict": "drop:no_small_molecule_term",
+  "hits": {
+   "disorder": true,
+   "ligand": false,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 62471,
+  "title": "Comprehensive evaluation of AlphaFold/OpenFold prediction of experimentally unresolved proteins through novel metrics"
+ },
+ {
+  "file": "PMC13551062.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 21478,
+  "title": "14-3-3/Tau molecular glues modulate in vitro tau condensation"
+ },
+ {
+  "file": "PMC13558723.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 65224,
+  "title": "EphB4 inhibition defines a druggable synthetic-lethal vulnerability in MYC-driven triple-negative breast cancer"
+ },
+ {
+  "file": "PMC13576623.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 20463,
+  "title": "Conformational reprogramming of c-Myc via intracellular cyclisation"
+ },
+ {
+  "file": "PMC13674065.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 49262,
+  "title": "Binding without Docking: Small-Molecule Binding Paths on Disordered Proteins"
+ },
+ {
+  "file": "PMC13708071.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 113847,
+  "title": "Peptide-Based Molecular Glues for Targeted Protein Degradation"
+ },
+ {
+  "file": "PMC13741821.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 61710,
+  "title": "Toward the Rational Design of Tailored Ligands for Intrinsically Disordered Proteins through NMR"
+ },
+ {
+  "file": "PMC13759331.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 55707,
+  "title": "Integrative biophysical illumination of the 3D GPCRome dynamics"
+ },
+ {
+  "file": "PMC13779346.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 57251,
+  "title": "Pharmacological enhancement of 20S proteasome-mediated degradation exposes a vulnerability in human papillomavirus (HPV)-driven cervical cancer"
+ },
+ {
+  "file": "PMC13789529.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 52654,
+  "title": "Targeting the Intrinsically Disordered N\u2010Terminal Domain of the Prion Protein: A New Frontier for Antiprion Therapeutics"
+ },
+ {
+  "file": "PMC2559873.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 82703,
+  "title": "The unfoldomics decade: an update on intrinsically disordered proteins"
+ },
+ {
+  "file": "PMC2756448.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 28823,
+  "title": "FUNCTIONALIZATION OF A NANOPORE: THE NUCLEAR PORE COMPLEX PARADIGM"
+ },
+ {
+  "file": "PMC2777681.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 33535,
+  "title": "Small molecule selected to disrupt oncogenic protein EWS-FLI1 interaction with RNA Helicase A inhibits Ewing's Sarcoma"
+ },
+ {
+  "file": "PMC2830820.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 46448,
+  "title": "Structure of the flexible amino terminal domain of prion protein bound to a sulfated glycan"
+ },
+ {
+  "file": "PMC3113564.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 54442,
+  "title": "Structural insights into the dynamics and function of the C-terminus of the E. coli RNA chaperone Hfq"
+ },
+ {
+  "file": "PMC3397933.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 50981,
+  "title": "The Impact of Small Molecule Binding on the Energy Landscape of the Intrinsically Disordered Protein C-Myc"
+ },
+ {
+  "file": "PMC3789766.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 44149,
+  "title": "Ligand Clouds around Protein Clouds: A Scenario of Ligand Binding with Intrinsically Disordered Proteins"
+ },
+ {
+  "file": "PMC3819638.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 34066,
+  "title": "The N-terminal cytoplasmic region of NCBE displays features of an intrinsic disordered structure and represents a novel target for specific drug screening"
+ },
+ {
+  "file": "PMC3960108.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 35676,
+  "title": "High-Throughput Screening Reveals Alsterpaullone, 2-Cyanoethyl as a Potent p27^Kip1^ Transcriptional Inhibitor"
+ },
+ {
+  "file": "PMC4101727.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 42477,
+  "title": "Magnetic Resonance Access to Transiently Formed Protein Complexes**"
+ },
+ {
+  "file": "PMC4266924.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 50399,
+  "title": "The proline-rich region of 18.5 kDa myelin basic protein binds to the SH3-domain of Fyn tyrosine kinase with the aid of an upstream segment to form a dynamic co"
+ },
+ {
+  "file": "PMC4303689.txt",
+  "verdict": "drop:no_small_molecule_term",
+  "hits": {
+   "disorder": true,
+   "ligand": false,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 35774,
+  "title": "The H50Q Mutation Induces a 10-fold Decrease in the Solubility of \u03b1-Synuclein*"
+ },
+ {
+  "file": "PMC4425024.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 34436,
+  "title": "Identification of Inhibitors of Biological Interactions Involving Intrinsically Disordered Proteins"
+ },
+ {
+  "file": "PMC4519904.txt",
+  "verdict": "drop:no_small_molecule_term",
+  "hits": {
+   "disorder": true,
+   "ligand": false,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 41919,
+  "title": "An Overview of Practical Applications of Protein Disorder Prediction and Drive for Faster, More Accurate Predictions"
+ },
+ {
+  "file": "PMC4530887.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 62315,
+  "title": "NMR and MD Studies Reveal That the Isolated Dengue NS3 Protease Is an Intrinsically Disordered Chymotrypsin Fold Which Absolutely Requests NS2B for Correct Fold"
+ },
+ {
+  "file": "PMC4646010.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 47828,
+  "title": "Small Molecules Detected by Second-Harmonic Generation Modulate the Conformation of Monomeric \u03b1-Synuclein and Reduce Its Aggregation in Cells*"
+ },
+ {
+  "file": "PMC4788685.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 8970,
+  "title": "^1^H, ^15^N, ^13^C resonance assignment of human GAP-43"
+ },
+ {
+  "file": "PMC5011423.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 35062,
+  "title": "Identification of small-molecule binding pockets in the soluble monomeric form of the A\u03b242 peptide"
+ },
+ {
+  "file": "PMC5016524.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 64185,
+  "title": "Identifying and Visualizing Macromolecular Flexibility in Structural Biology"
+ },
+ {
+  "file": "PMC5213423.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 57497,
+  "title": "Identification of a Drug Targeting an Intrinsically Disordered Protein Involved in Pancreatic Adenocarcinoma"
+ },
+ {
+  "file": "PMC5242334.txt",
+  "verdict": "drop:no_small_molecule_term",
+  "hits": {
+   "disorder": true,
+   "ligand": false,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 52947,
+  "title": "Variation of free\u2010energy landscape of the p53 C\u2010terminal domain induced by acetylation: Enhanced conformational sampling"
+ },
+ {
+  "file": "PMC5290273.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 36263,
+  "title": "Structural basis for ELL2 and AFF4 activation of HIV-1 proviral transcription"
+ },
+ {
+  "file": "PMC5342629.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 167706,
+  "title": "Dynamic protein interaction networks and new structural paradigms in signaling"
+ },
+ {
+  "file": "PMC5427130.txt",
+  "verdict": "drop:no_small_molecule_term",
+  "hits": {
+   "disorder": true,
+   "ligand": false,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 62409,
+  "title": "The Recombinant Sea Urchin Immune Effector Protein, rSpTransformer-E1, Binds to Phosphatidic Acid and Deforms Membranes"
+ },
+ {
+  "file": "PMC5647543.txt",
+  "verdict": "drop:no_small_molecule_term",
+  "hits": {
+   "disorder": true,
+   "ligand": false,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 50367,
+  "title": "The Two-State Prehensile Tail of the Antibacterial Toxin Colicin N"
+ },
+ {
+  "file": "PMC5653230.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 50178,
+  "title": "Synergistic regulation of coregulator/nuclear receptor interaction by ligand and DNA"
+ },
+ {
+  "file": "PMC5686072.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 44695,
+  "title": "Targeting SxIP-EB1 interaction: An integrated approach to the discovery of small molecule modulators of dynamic binding sites"
+ },
+ {
+  "file": "PMC5806135.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 23006,
+  "title": "Fluorescent Probe DCVJ Shows High Sensitivity for Characterization of Amyloid \u03b2-Peptide Early in the Lag Phase"
+ },
+ {
+  "file": "PMC6096522.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 31297,
+  "title": "Late metabolic precursors for selective aromatic residue labeling"
+ },
+ {
+  "file": "PMC6127622.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 28155,
+  "title": "Osmolyte Induced Tumorigenesis and Metastasis: Interactions With Intrinsically Disordered Proteins"
+ },
+ {
+  "file": "PMC6135854.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 49497,
+  "title": "The lineage-specific, intrinsically disordered N-terminal extension of monothiol glutaredoxin 1 from trypanosomes contains a regulatory region"
+ },
+ {
+  "file": "PMC6358717.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 44353,
+  "title": "Structure of the lipoprotein lipase\u2013GPIHBP1 complex that mediates plasma triglyceride hydrolysis"
+ },
+ {
+  "file": "PMC6386852.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": true
+  },
+  "chars": 45170,
+  "title": "Structural Perspective on Revealing and Altering Molecular Functions of Genetic Variants Linked with Diseases"
+ },
+ {
+  "file": "PMC6468375.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 34870,
+  "title": "p53 Phosphomimetics Preserve Transient Secondary Structure but Reduce Binding to Mdm2 and MdmX"
+ },
+ {
+  "file": "PMC6679956.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 46901,
+  "title": "Consideration of Binding Kinetics in the Design of Stapled Peptide Mimics of the Disordered Proteins Eukaryotic Translation Initiation Factor 4E-Binding Protein"
+ },
+ {
+  "file": "PMC6747279.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 50013,
+  "title": "Structure Determination by Single-Particle Cryo-Electron Microscopy: Only the Sky (and Intrinsic Disorder) is the Limit"
+ },
+ {
+  "file": "PMC6802120.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 39450,
+  "title": "Concatenation of 14-3-3 with partner phosphoproteins as a tool to study their interaction"
+ },
+ {
+  "file": "PMC6881253.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 66014,
+  "title": "The PCNA interaction motifs revisited: thinking outside the PIP-box"
+ },
+ {
+  "file": "PMC6934143.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 26099,
+  "title": "Modulation of p53 Transactivation Domain Conformations by Ligand Binding and Cancer-Associated Mutations"
+ },
+ {
+  "file": "PMC7038631.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 49715,
+  "title": "Targeting the ensemble of heterogeneous tau oligomers in cells: A novel small molecule screening platform for tauopathies"
+ },
+ {
+  "file": "PMC7190594.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 37705,
+  "title": "Targeting intrinsically disordered proteins involved in cancer"
+ },
+ {
+  "file": "PMC7226237.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 77983,
+  "title": "Structural and Biophysical Insights into the Function of the Intrinsically Disordered Myc Oncoprotein"
+ },
+ {
+  "file": "PMC7408373.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 22761,
+  "title": "Analysis of Protein Disorder Predictions in the Light of a Protein Structural Alphabet"
+ },
+ {
+  "file": "PMC7432763.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 42007,
+  "title": "Drug Discovery Targeting the Disorder-To-Order Transition Regions through the Conformational Diversity Mimicking and Statistical Analysis"
+ },
+ {
+  "file": "PMC7432903.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 37328,
+  "title": "Exploring IDP\u2013Ligand Interactions: Tau K18 as a Test Case"
+ },
+ {
+  "file": "PMC7485968.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 27019,
+  "title": "\u00ad\u00adA high-throughput screen identifies inhibitors of the interaction between the oncogenic transcription factor ERG and the cofactor EWS"
+ },
+ {
+  "file": "PMC7616887.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 26443,
+  "title": "Intrinsically disordered proteins and biomolecular condensates as drug targets"
+ },
+ {
+  "file": "PMC7643343.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 73257,
+  "title": "The intrinsically disordered region of GCE protein adopts a more fixed structure by interacting with the LBD of the nuclear receptor FTZ-F1"
+ },
+ {
+  "file": "PMC7730420.txt",
+  "verdict": "drop:no_small_molecule_term",
+  "hits": {
+   "disorder": true,
+   "ligand": false,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 70994,
+  "title": "Liquid\u2013Liquid Phase Separation by Intrinsically Disordered Protein Regions of Viruses: Roles in Viral Life Cycle and Control of Virus\u2013Host Interactions"
+ },
+ {
+  "file": "PMC7744460.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 79685,
+  "title": "New Insights Into Drug Discovery Targeting Tau Protein"
+ },
+ {
+  "file": "PMC7752083.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 52797,
+  "title": "Intrinsically disordered proteins and membranes: a marriage of convenience for cell signalling?"
+ },
+ {
+  "file": "PMC7855142.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 21669,
+  "title": "Turning up the Heat on MYC: progress in small molecule inhibitors"
+ },
+ {
+  "file": "PMC7881117.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 47992,
+  "title": "EGCG binds intrinsically disordered N-terminal domain of p53 and disrupts p53-MDM2 interaction"
+ },
+ {
+  "file": "PMC7949123.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 62917,
+  "title": "Kinase inhibitors allosterically disrupt a regulatory interaction to enhance PKC\u03b1 membrane translocation"
+ },
+ {
+  "file": "PMC8159228.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 35570,
+  "title": "A straightforward approach to antibodies recognising cancer specific glycopeptidic neoepitopes\u2020"
+ },
+ {
+  "file": "PMC8179679.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 27049,
+  "title": "Single-molecule analysis of interaction between p53TAD and MDM2 using aerolysin nanopores\u2020"
+ },
+ {
+  "file": "PMC8240852.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 31946,
+  "title": "The long journey to bring a Myc inhibitor to the clinic"
+ },
+ {
+  "file": "PMC8465649.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 61898,
+  "title": "Semaphorin 3A\u2014Glycosaminoglycans Interaction as Therapeutic Target for Axonal Regeneration"
+ },
+ {
+  "file": "PMC8494798.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 29025,
+  "title": "The structure of a plant-specific partitivirus capsid reveals a unique coat protein domain architecture with an intrinsically disordered protrusion"
+ },
+ {
+  "file": "PMC8509255.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 86781,
+  "title": "An Overview of Several Inhibitors for Alzheimer\u2019s Disease: Characterization and Failure"
+ },
+ {
+  "file": "PMC8658733.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 50275,
+  "title": "Small molecule sequestration of the intrinsically disordered protein, p27^Kip1^, within soluble oligomers"
+ },
+ {
+  "file": "PMC8671326.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 159446,
+  "title": "Xist nucleates local protein gradients to propagate silencing across the X chromosome"
+ },
+ {
+  "file": "PMC8855421.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 35683,
+  "title": "Molecular Basis of Small-Molecule Binding to \u03b1-Synuclein"
+ },
+ {
+  "file": "PMC8967867.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 40880,
+  "title": "The dynamic properties of a nuclear coactivator binding domain are evolutionarily conserved"
+ },
+ {
+  "file": "PMC9093188.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 25491,
+  "title": "Energetics of a protein disorder\u2013order transition in small molecule recognition\u2020"
+ },
+ {
+  "file": "PMC9134807.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 53588,
+  "title": "Topological dynamics of an intrinsically disordered N\u2010terminal domain of the human androgen receptor"
+ },
+ {
+  "file": "PMC9179656.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 79361,
+  "title": "Alpha-Synuclein Aggregation Pathway in Parkinson\u2019s Disease: Current Status and Novel Therapeutic Approaches"
+ },
+ {
+  "file": "PMC9204762.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 30928,
+  "title": "A Small Molecule Stabilizes the Disordered Native State of the Alzheimer\u2019s A\u03b2 Peptide"
+ },
+ {
+  "file": "PMC9214679.txt",
+  "verdict": "drop:review_by_title",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": true
+  },
+  "chars": 21633,
+  "title": "A review of the effects of ATP and hydroxychloroquine on the phase separation of the SARS-CoV-2 nucleocapsid protein"
+ },
+ {
+  "file": "PMC9547791.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 122718,
+  "title": "Stress-inducible phosphoprotein 1 (HOP/STI1/STIP1) regulates the accumulation and toxicity of \u03b1-synuclein in vivo"
+ },
+ {
+  "file": "PMC9674156.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 37399,
+  "title": "DMFpred: Predicting protein disorder molecular functions based on protein cubic language model"
+ },
+ {
+  "file": "PMC9775153.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 37429,
+  "title": "Portability of a Small-Molecule Binding Site between Disordered Proteins"
+ }
+]

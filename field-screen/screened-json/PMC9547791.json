@@ -1,0 +1,20 @@
+{
+ "file": "PMC9547791.txt",
+ "idp_claim": true,
+ "idp_protein": "alpha-synuclein",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Protein-protein NMR (alpha-syn with STI1 TPR domains, pH 7.2); no small molecule. Delta-TPR1 is an in vivo mouse genotype of the partner STI1."
+}

@@ -1,0 +1,13 @@
+{
+ "unit": "U14",
+ "tier": "B",
+ "best_compound": "5-fluoroindole",
+ "decisive_quote": "Here, using experimental nuclear magnetic resonance (NMR) spectroscopy ^19^F transverse spin-relaxation measurements, we discovered that a small molecule, 5-fluoroindole, interacts with the disordered domains of non-structural protein 5A from hepatitis C virus with a K_d_ of 260 \u00b1 110 \u03bcM.",
+ "residue_map": false,
+ "confirmation": "none",
+ "ph_control": "not applicable",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "confidence": "high",
+ "notes": "[judge: no residue-level map] model's own tier was B"
+}

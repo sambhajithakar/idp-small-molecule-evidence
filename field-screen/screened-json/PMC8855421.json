@@ -1,0 +1,20 @@
+{
+ "file": "PMC8855421.txt",
+ "idp_claim": true,
+ "idp_protein": "alpha-synuclein",
+ "small_molecule": "fasudil and analogues (ligands 47, 23, 5, 2)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not reported",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "MD plus NMR CSP titrations (relative affinity from CSP slope, no Kd). Truncated alpha-syn used in simulation only. pH not printed in the supplied text."
+}

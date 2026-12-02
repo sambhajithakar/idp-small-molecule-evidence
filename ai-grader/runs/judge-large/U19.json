@@ -1,0 +1,13 @@
+{
+ "unit": "U19",
+ "tier": "B",
+ "best_compound": "EN4",
+ "decisive_quote": "As such, we next used liquid-chromatography-tandem mass spectrometry (LC-MS/MS) to identify the single site of EN4 labeling on pure human MYC as C171 (Fig. 2b, Fig. S1c).",
+ "residue_map": true,
+ "confirmation": "mutagenesis-binding",
+ "ph_control": "not applicable",
+ "covalent": true,
+ "reactivity_matched_control": "not reported",
+ "confidence": "high",
+ "notes": "[judge: covalent with no reactivity-matched control] model's own tier was B"
+}

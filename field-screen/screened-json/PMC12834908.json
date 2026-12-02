@@ -1,0 +1,20 @@
+{
+ "file": "PMC12834908.txt",
+ "idp_claim": true,
+ "idp_protein": "eEF-2K regulatory loop (R-loop, ~321-520)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "binding",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "Here we show that the phosphomimetic S500D markedly enhances CaM binding in the T348-phosphorylated enzyme.",
+ "notes": "No small molecule; ligand is calmodulin (protein). HXMS gives region-level exposure, not a compound map. Mutants S500D, T348A, deletion 497-502 also give enzymatic activity."
+}

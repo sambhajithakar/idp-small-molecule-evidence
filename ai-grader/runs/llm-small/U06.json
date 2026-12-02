@@ -1,0 +1,13 @@
+{
+  "unit": "U06",
+  "tier": "B",
+  "best_compound": "KL2-236",
+  "decisive_quote": "We first demonstrated direct covalent labeling of pure human full-length MYC in the MYC/MAX protein complex in a dose-responsive manner, visualized through CuAAC-mediated conjugation of a rhodamine fluorophore and gel-based ABPP (Figure 3a–3b).",
+  "residue_map": true,
+  "confirmation": "mutagenesis-other-readout",
+  "ph_control": "not applicable",
+  "covalent": true,
+  "reactivity_matched_control": "reported",
+  "confidence": "medium",
+  "notes": "Mass spectrometry of pepsin digests places the only modification on C203, but the C203A single mutant still degrades MYC, and the D205A/C203A double mutant blocks degradation. That readout is degradation, not labelling, so the map is not confirmed and Tier A is not met. KL4-019 is a reactivity-matched control (GSH half-lives 50.6 vs 59.4 min, similar cysteine reactivity), so the covalent demotion does not apply, but the confirmation fails. KL4-219A is a cell-only analogue with degradation and chemoproteomic data and no direct binding data, so it is not better supported."
+}

@@ -1,0 +1,20 @@
+{
+ "file": "PMC12096364.txt",
+ "idp_claim": true,
+ "idp_protein": "p53, c-MYC, androgen receptor TADs",
+ "small_molecule": "various (e.g. EGCG, reviewed)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Review of others' work (mentions SPR, NMR, a covalent C171 c-MYC compound); paper itself reports no new measurements, so fields recorded as none."
+}

@@ -1,0 +1,20 @@
+{
+ "file": "PMC11558822.txt",
+ "idp_claim": true,
+ "idp_protein": "c-Myc N-terminal region (9aaTAD)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "6.0",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Ligands are peptides (9aaTAD peptides) binding KIX by BLI (pH 6.0 assay buffer); no small molecule. 15N-KIX titration is in Methods but no HSQC/CSP result printed. c-Myc truncations/reported deletions are reporter-assay (cellular) and not point/internal mutants of a mapped site; Sp1 Gln-to-Asp is a peptide variant."
+}

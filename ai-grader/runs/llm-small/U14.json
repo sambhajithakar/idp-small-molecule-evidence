@@ -1,0 +1,13 @@
+{
+  "unit": "U14",
+  "tier": "B",
+  "best_compound": "5-fluoroindole",
+  "decisive_quote": "Here, using experimental nuclear magnetic resonance (NMR) spectroscopy ^19^F transverse spin-relaxation measurements, we discovered that a small molecule, 5-fluoroindole, interacts with the disordered domains of non-structural protein 5A from hepatitis C virus with a K_d_ of 260 ± 110 μM.",
+  "residue_map": false,
+  "confirmation": "none",
+  "ph_control": "not applicable",
+  "covalent": false,
+  "reactivity_matched_control": "not applicable",
+  "confidence": "high",
+  "notes": "Ligand-detected 19F NMR transverse and longitudinal relaxation titration with NS5A-D2D3 (disordered, per the text) gives a one-site K_d of 260 ± 110 μM, which is Tier B by the rubric's list (ligand-detected NMR relaxation). The protein-detected CSPs at A308, W312, A313, T334, S414 and S448 are described as minimal and are not confirmed by mutagenesis or structure, so no Tier A. 5-fluoroindole is a small fragment, not excluded by Step 1."
+}

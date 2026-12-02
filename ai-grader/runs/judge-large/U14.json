@@ -1,0 +1,13 @@
+{
+ "unit": "U14",
+ "tier": "B",
+ "best_compound": "5-fluoroindole",
+ "decisive_quote": "The analysis gave a K_d_ of 260 \u00b1 110 \u03bcM (Figure 3a,b), a k_off_ of 800 \u00b1 500 s^\u20131^ (Figure 3a,c), a \u03c4_c,F_ of 27.0 \u00b1 1.3 ps, a \u03c4_c,B_ of 46 \u00b1 10 ps (Figure 3b,c), and a D_B_ of (1.5 \u00b1 0.6) \u00d7 10^\u20139^ m^2^ s^\u20131^.",
+ "residue_map": false,
+ "confirmation": "none",
+ "ph_control": "not applicable",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "confidence": "high",
+ "notes": "[judge: no residue-level map] model's own tier was B"
+}

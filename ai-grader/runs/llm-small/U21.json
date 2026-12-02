@@ -1,0 +1,13 @@
+{
+  "unit": "U21",
+  "tier": "B",
+  "best_compound": "fasudil",
+  "decisive_quote": "The most perturbed signals correspond to residues Y125, E126, M127, S129, Y133, Q134, and Y136, highlighting the involvement of a very similar region to that involved in sensing calcium ions (Figure C, D and S3B).",
+  "residue_map": true,
+  "confirmation": "none",
+  "ph_control": "not reported",
+  "covalent": false,
+  "reactivity_matched_control": "not applicable",
+  "confidence": "high",
+  "notes": "Residue-level NMR chemical-shift perturbation map of fasudil on the C-terminal construct (112-140), with and without Ca2+, gives Tier B. No mutagenesis or structure of the complex is in the paper; the MD simulations do not count as confirmation. The statement that fasudil binding was supported by mutagenesis refers to prior work, not this paper's data."
+}

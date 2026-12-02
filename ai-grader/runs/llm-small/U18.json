@@ -1,0 +1,13 @@
+{
+  "unit": "U18",
+  "tier": "B",
+  "best_compound": "BU3-12",
+  "decisive_quote": "The apparent dissociation constants (K_D_) for these interactions were determined to be 0.3 nM, 1.3 nM, and 0.8 nM, respectively, indicating tight-affinity binding.",
+  "residue_map": true,
+  "confirmation": "none",
+  "ph_control": "not applicable",
+  "covalent": true,
+  "reactivity_matched_control": "not reported",
+  "confidence": "high",
+  "notes": "Direct binding of BU3-12, BU170 and masofaniten (EPI-7386) to the recombinant AR101-485 fragment (AF-1 included, intrinsically disordered TAD) is shown by MST (K_D 0.3, 1.3 and 0.8 nM) and SPR for BU3-12, which is Tier B. LC-MS/MS localises the covalent adduct of BU3-12 and BU170 to C129, a residue-level MS site, but there is no C129 mutagenesis or structure to confirm it, so no Tier A. Covalent compounds reach A only with a reactivity-matched negative control, and none is reported (the DMSO control is not one), so the rubric's covalent rule also keeps this at B. The abstract's pM-nM range does not match the body text (SPR K_D1 5.71 μM and K_D2 3.35 nM), and this is noted but does not change the tier. Masofaniten binds reversibly by MST without a covalent adduct and sits below BU3-12 on the evidence."
+}

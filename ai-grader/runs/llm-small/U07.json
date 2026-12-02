@@ -1,0 +1,13 @@
+{
+  "unit": "U07",
+  "tier": "B",
+  "best_compound": "PKUMDL-RH-1047",
+  "decisive_quote": "We then measured the binding strength of 1047 to the p53 TAD1 peptide using SPR, and the equilibrium dissociation constant (K_D_) was 13.8 ± 4.8 μM",
+  "residue_map": true,
+  "confirmation": "none",
+  "ph_control": "not applicable",
+  "covalent": false,
+  "reactivity_matched_control": "not applicable",
+  "confidence": "high",
+  "notes": "Direct binding of 1047 to the p53 TAD1 peptide (residues 1-39) is shown by SPR (KD 13.8 µM), which is Tier B. The 1H-1H TOCSY CSPs give only a partial residue-level map (W23 named), with no HSQC and no confirming mutagenesis, so Tier A is not met. PKUMDL-RH-1050 is also SPR-binding and at most tier B. Docking, MD and cell-growth, nanoBRET and p21 data are simulation or cell evidence and do not confirm the map."
+}

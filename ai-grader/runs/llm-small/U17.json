@@ -1,0 +1,13 @@
+{
+  "unit": "U17",
+  "tier": "B",
+  "best_compound": "YX-I-1",
+  "decisive_quote": "Accordingly, the K_d_ and binding stoichiometry of YX-I-1 binding to hIAPP could be determined using the modified Stern-Volmer equation (see Methods), yielding values of 32 μM and ~1:1, respectively (Supplementary Table 2).",
+  "residue_map": true,
+  "confirmation": "none",
+  "ph_control": "not reported",
+  "covalent": false,
+  "reactivity_matched_control": "not applicable",
+  "confidence": "high",
+  "notes": "YX-I-1 binds monomeric hIAPP (described as an intrinsically disordered peptide ensemble) by Tyr37 fluorescence quenching (Kd 32 μM) and SPR with biotinylated hIAPP (Kd about 240 μM, main text), both Tier B methods. The 2D SOFAST-HMQC CSPs for YX-I-1 (regions 10-14, 17-20, 23-28, Tyr37) are described as small and are not confirmed by a binding-readout mutagenesis or a structure; the S20G comparison reads out aggregation, not binding, so it does not confirm the map, and the NMR ligand stock is in DMSO with no buffer-matched or pH-only control reported, so no Tier A. EGCG (Kd about 13 μM by quenching, 40 μM by SPR) and YX-A-1 (weak binding, Kd about 280 μM by quenching, no SPR response) fall below YX-I-1 on drug-likeness and/or evidence, and EGCG is a polyphenol the paper itself contrasts with the drug-like compounds."
+}

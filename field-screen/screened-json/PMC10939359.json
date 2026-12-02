@@ -1,0 +1,20 @@
+{
+ "idp_claim": true,
+ "idp_protein": "Spd1 (S. pombe)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": true,
+ "mutagenesis_readout": "binding",
+ "ph_control": "reported",
+ "map_pH": "7.4",
+ "affinity_pH": "7.4",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "The NMR signals from residues in the mutated binding sites did no longer change upon the addition of PCNA, confirming lack of binding at these conditions.",
+ "notes": "Ligand is a protein/peptide binder (PCNA-Spd1), no small molecule. Mutants (L33G/V36G, F55G/Y56G) also tested in yeast; binding loss read by NMR titration, not Kd.",
+ "file": "PMC10939359.txt"
+}

@@ -1,0 +1,20 @@
+{
+ "file": "PMC11026519.txt",
+ "idp_claim": true,
+ "idp_protein": "GATA4 (transcription factor, described as disordered)",
+ "small_molecule": "compound 1 (3i-1000)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "cellular-only",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "cellular",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "GATA protein mutated at R283A inhibited but did not completely abolish stabilization induced by compound 1 (Fig. 4d).",
+ "notes": "Affinity pulldown from cell lysate and CETSA in transfected cells; MST failed. Binding site only from docking (not an experimental map). R283A tested by CETSA in cells; MST attempt abandoned. Disorder claim is about transcription factors generally."
+}

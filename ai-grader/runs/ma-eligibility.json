@@ -1,0 +1,173 @@
+[
+ {
+  "unit": "U01",
+  "answer": {
+   "ligand_class": "small-molecule",
+   "direct_binding": true
+  },
+  "quote": "ITC was used to measure the dissociation constant (KD) of MDM2 ligands Nutlin-3a and AM-7209.",
+  "notes": "ITC on MDM2 6-125 incl. lid; also HSQC titration. Target is folded N-terminal domain with disordered lid."
+ },
+ {
+  "unit": "U02",
+  "answer": {
+   "ligand_class": "small-molecule",
+   "direct_binding": true
+  },
+  "quote": "Analysis of CSP and resonance intensities upon titration of SJ749 (Suppl.",
+  "notes": "2015 paper: STD/WaterLOGSY, HSQC titrations Kd."
+ },
+ {
+  "unit": "U04",
+  "answer": {
+   "ligand_class": "small-molecule",
+   "direct_binding": true
+  },
+  "quote": "Surface plasmon resonance (SPR) assays using the AR-NTD-AF1 fragment revealed its direct binding with a dissociation constant (K_D_) of 2.41 × 10⁻⁵ M (Fig.",
+  "notes": ""
+ },
+ {
+  "unit": "U06",
+  "answer": {
+   "ligand_class": "small-molecule",
+   "direct_binding": true
+  },
+  "quote": "These data showed direct and covalent binding of KL2-236 to MYC in vitro.\n\nWe next assessed direct MYC target engagement in living cells.",
+  "notes": "Covalent; MS of modified pepsin digests of pure MYC/MAX plus gel-based ABPP on pure protein (no ITC/SPR). Counted as direct binding via MS-identified adduct on purified protein."
+ },
+ {
+  "unit": "U07",
+  "answer": {
+   "ligand_class": "small-molecule",
+   "direct_binding": true
+  },
+  "quote": "We purchased the 244 selected molecules and tested their binding ability with the p53 TAD1 peptide using surface plasmon resonance (SPR).",
+  "notes": "SPR on immobilised TAD1 peptide; MST with MDM2 also in methods."
+ },
+ {
+  "unit": "U08",
+  "answer": {
+   "ligand_class": "small-molecule",
+   "direct_binding": true
+  },
+  "quote": "The interaction between ZZW-115-Derived compounds and NUPR1 was studied by using ITC, the gold-standard technique in binding-affinity determination, to test our theoretical prediction.",
+  "notes": "ITC; cells8111453 reviews fluorescence/NMR/CD/ITC."
+ },
+ {
+  "unit": "U10",
+  "answer": {
+   "ligand_class": "not-small-molecule",
+   "direct_binding": true
+  },
+  "quote": "The spectrum of recombinant ^15^N-labeled p53^1–94^ exhibited CSPs in presence of FOXO4-DRI, confirming binding.",
+  "notes": "FOXO4-DRI is a D-retro-inverso peptide; NMR titration and ITC."
+ },
+ {
+  "unit": "U11",
+  "answer": {
+   "ligand_class": "small-molecule",
+   "direct_binding": true
+  },
+  "quote": "c.",
+  "notes": "SPR and FP on recombinant EWS-FLI1."
+ },
+ {
+  "unit": "U14",
+  "answer": {
+   "ligand_class": "small-molecule",
+   "direct_binding": true
+  },
+  "quote": "Figure 2 ^19^F NMR reveals binding of a small molecule to a disordered protein.",
+  "notes": "19F NMR relaxation (R2, R1) of fragment with NS5A-D2D3; Kd fitted."
+ },
+ {
+  "unit": "U15",
+  "answer": {
+   "ligand_class": "small-molecule",
+   "direct_binding": true
+  },
+  "quote": "Next, the K_d_ between inhibitors and TREX1 were measured using intrinsic tryptophan fluorescence (ITF).",
+  "notes": "Kd measured for NSC37215 (and NSC292217); NSC37203/37204 binding not measurable by ITF (precipitation/interference). Unit-level true via NSC37215 only; fluorescence anisotropy also used. Target loop is part of a folded enzyme."
+ },
+ {
+  "unit": "U17",
+  "answer": {
+   "ligand_class": "small-molecule",
+   "direct_binding": true
+  },
+  "quote": "We further characterised the interactions between wt hIAPP and the small molecules using surface plasmon resonance (SPR).",
+  "notes": "SPR plus NMR and Tyr fluorescence titration with monomeric hIAPP."
+ },
+ {
+  "unit": "U18",
+  "answer": {
+   "ligand_class": "small-molecule",
+   "direct_binding": true
+  },
+  "quote": "Microscale thermophoresis (MST) analysis demonstrated direct binding of BU3-12, BU170 and masofaniten (EPI-7386) to AR101-485 (Fig.",
+  "notes": "MST and SPR on purified AR101-485; LC-MS covalent adducts after prolonged incubation."
+ },
+ {
+  "unit": "U19",
+  "answer": {
+   "ligand_class": "small-molecule",
+   "direct_binding": true
+  },
+  "quote": "Purified c-MYC (5 μg, Origene, 301611) in 50 μL PBS was incubated 30 min at room temperature either with DMSO vehicle or EN4 (50 μM).",
+  "notes": "Covalent; LC-MS/MS isoTOP-type site ID on purified c-MYC (C171); no intact-mass or ITC/SPR; thermal shift assay is cell-based. Paper itself says intact mass adduct screening is future work."
+ },
+ {
+  "unit": "U20",
+  "answer": {
+   "ligand_class": "small-molecule",
+   "direct_binding": true
+  },
+  "quote": "^15^N–^1^H HSQC titration experiments of this compound with αS bound to POPG were performed as described previously (37).",
+  "notes": "NMR HSQC/DEST titrations of compound with purified aS on liposomes; intact protein MS also in methods. Racemate per unit description."
+ },
+ {
+  "unit": "U21",
+  "answer": {
+   "ligand_class": "small-molecule",
+   "direct_binding": true
+  },
+  "quote": "The same trend was also obtained by evaluating fasudil’s dissociation constants in the absence (K_d_ = 3.5 mM) and presence (K_d_ = 10.9 mM) of calcium ions.",
+  "notes": "NMR CSP titration; mM affinity."
+ },
+ {
+  "unit": "U22",
+  "answer": {
+   "ligand_class": "small-molecule",
+   "direct_binding": true
+  },
+  "quote": "The data thus confirm that a direct interaction occurs between iminosugar derivatives and α-syn, in particular, for compound 3.",
+  "notes": "NMR HSQC titration of 13C-15N aS; weak."
+ },
+ {
+  "unit": "U31",
+  "answer": {
+   "ligand_class": "small-molecule",
+   "direct_binding": true
+  },
+  "quote": "To assess whether Zn(II)-BnPyP interacted directly with PrP^C^ and identify the binding site, we conducted NMR titrations, monitoring chemical shift perturbations (CSPs) and peak intensity ratio (I/I_0_) differences in ^1^H-^15^N heteronuclear single quantum coherence (HSQC) spectra on addition of increasing concentrations of Zn(II)-BnPyP to ^15^N huPrP23-231.",
+  "notes": "Metalloporphyrin, treated as small molecule/metal complex. NMR titrations, STD, ITC; also OR peptide titrations."
+ },
+ {
+  "unit": "U32",
+  "answer": {
+   "ligand_class": "small-molecule",
+   "direct_binding": true
+  },
+  "quote": "We investigated the stoichiometry of the enzyme-inhibitor complex using isothermal titration calorimetry (ITC) and demonstrated that binding of MSI-1436 to the “short form” of PTP1B_1-321_ was exothermic and fitted a one-site reaction with a K_d_ of 2 μM. In contrast, the isotherm generated by binding to PTP1B_1-405_ was distinct and best fitted a two-site model, with a K_d_ of 0.3 μM for one site and 3.0 μM for the second site (Fig.",
+  "notes": "ITC, radioligand binding, NMR TROSY with PTP1B1-393. Aminosterol treated as small molecule."
+ },
+ {
+  "unit": "U33",
+  "answer": {
+   "ligand_class": "small-molecule",
+   "direct_binding": true
+  },
+  "quote": "The chemical-shift perturbations caused by 1 molar equivalent of 1aa were larger than those induced by EPI-001, indicating that the interaction’s strength was enhanced (Fig.",
+  "notes": "NMR CSP of Tau-5* (purified peptide fragment of AR AD) with 1aa."
+ }
+]

@@ -1,0 +1,20 @@
+{
+ "idp_claim": true,
+ "idp_protein": "Neuropeptide Y2 receptor N-terminus",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "other",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": true,
+ "mutagenesis_readout": "cellular",
+ "ph_control": "not reported",
+ "map_pH": "not printed",
+ "affinity_pH": "7.4 (NanoBRET binding buffer, membranes)",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "we next measured ligand binding using a NanoBRET readout in HEK293 membranes",
+ "notes": "Ligand is the peptide NPY, not a small molecule. Map is photo-crosslinking MS (XL-MS) plus MD; NMR of labelled NPY with NT peptide at pH 7. Mutants (E15-E20, D35-E39 to N/Q/K, D42A-S43A-T44A, deletion 2-41) read in HEK293 cells/membranes (BRET, NanoBRET), not on purified protein.",
+ "file": "PMC12449476.txt"
+}

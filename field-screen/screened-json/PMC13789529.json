@@ -1,0 +1,20 @@
+{
+ "idp_claim": true,
+ "idp_protein": "Prion protein N-terminal domain",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Review article; no original experiments. Ligands discussed span metals, peptides and small molecules.",
+ "file": "PMC13789529.txt"
+}

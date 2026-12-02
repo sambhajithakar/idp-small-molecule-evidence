@@ -1,0 +1,16 @@
+{
+ "unit": "U17",
+ "tier": "A",
+ "blocking_criterion": null,
+ "decisive_quote": "The ^1^H-^15^N HMQC spectrum of S20G containing YX-I-1 shows no major CSPs, suggesting that the inhibitor binds weakly, at best, to monomeric S20G",
+ "confidence": "",
+ "trace": [
+  "ligand_class=small-molecule",
+  "direct_binding=True",
+  "residue_map=True",
+  "confirmation=mutagenesis-binding",
+  "ph_control=not reported",
+  "confirmed by mutagenesis with a binding readout"
+ ],
+ "notes": "[CRAG] blocking criterion: none"
+}

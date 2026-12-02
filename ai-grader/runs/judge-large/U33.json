@@ -1,0 +1,13 @@
+{
+ "unit": "U33",
+ "tier": "B",
+ "best_compound": "1aa",
+ "decisive_quote": "The chemical-shift perturbations caused by 1 molar equivalent of 1aa were larger than those induced by EPI-001, indicating that the interaction\u2019s strength was enhanced",
+ "residue_map": true,
+ "confirmation": "none",
+ "ph_control": "not reported",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "confidence": "medium",
+ "notes": "[judge: map not confirmed (confirmation=none)] model's own tier was B"
+}

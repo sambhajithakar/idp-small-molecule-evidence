@@ -1,0 +1,13 @@
+{
+  "unit": "U04",
+  "tier": "B",
+  "best_compound": "K53",
+  "decisive_quote": "Surface plasmon resonance (SPR) assays using the AR-NTD-AF1 fragment revealed its direct binding with a dissociation constant (K_D_) of 2.41 × 10⁻⁵ M (Fig. 6e).",
+  "residue_map": false,
+  "confirmation": "none",
+  "ph_control": "not applicable",
+  "covalent": false,
+  "reactivity_matched_control": "not applicable",
+  "confidence": "high",
+  "notes": "Direct binding to the AR-NTD-AF1 fragment is shown by SPR (KD 24 µM) and by ligand-observed 1H NMR line broadening and WaterLOGSY, which is Tier B. No residue-level map of K53 on the disordered region is in the text (the HSQC or CSP terms are absent), so Tier A is not met. The docking and OPES binding free energies are simulation only and do not confirm. Cell reporter, qPCR and CETSA data are Tier C-type support, and the text proposes adding a nucleophile to make K53 covalent, which implies it is non-covalent."
+}

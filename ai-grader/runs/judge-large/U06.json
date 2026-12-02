@@ -1,0 +1,13 @@
+{
+ "unit": "U06",
+ "tier": "B",
+ "best_compound": "KL2-236",
+ "decisive_quote": "The only modification found was on cysteine C203 (Figure S3b\u2013S3c).",
+ "residue_map": true,
+ "confirmation": "mutagenesis-other-readout",
+ "ph_control": "not applicable",
+ "covalent": true,
+ "reactivity_matched_control": "not reported",
+ "confidence": "medium",
+ "notes": "[judge: map not confirmed (confirmation=mutagenesis-other-readout)] model's own tier was B"
+}

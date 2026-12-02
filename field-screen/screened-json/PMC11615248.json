@@ -1,0 +1,20 @@
+{
+ "file": "PMC11615248.txt",
+ "idp_claim": true,
+ "idp_protein": "CoaR C-terminal metal-binding tail (cyanobacterial CoaR)",
+ "small_molecule": "KN93 (binds folded calmodulin, not the IDR)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "crystal",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "binding",
+ "ph_control": "not reported",
+ "map_pH": "not printed",
+ "affinity_pH": "7.4 (CaM 19F NMR buffer; Co(II) UV-Vis on CoaR not matched to a Kd)",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "We also found that the Cys-to-Ser mutation at positions 363 and 365 abolished the cobalt binding capacity of the C-tail.",
+ "notes": "Method paper (19F NMR). IDR is the CoaR C-tail, whose ligand is Co(II) (and heme), not a drug-like compound; the only small molecule, KN93, binds ordered CaM (crystal structure of 1:1 complex). The C363S/C365S mutants are in the IDR, but there is no compound map there. Co binding readout is UV-Vis (LMCT band), semi-quantitative; no Kd for the mutant."
+}

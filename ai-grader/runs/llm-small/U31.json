@@ -1,0 +1,13 @@
+{
+  "unit": "U31",
+  "tier": "B",
+  "best_compound": "Zn(II)-BnPyP",
+  "decisive_quote": "Dissection of the interaction through NMR titrations with different PrP^C^ fragments did in fact indicate that Zn(II)-BnPyP could independently bind to the N-terminal region (residues 23–91, Figures S6A–S6C)",
+  "residue_map": true,
+  "confirmation": "mutagenesis-other-readout",
+  "ph_control": "reported",
+  "covalent": false,
+  "reactivity_matched_control": "not applicable",
+  "confidence": "medium",
+  "notes": "NMR titrations map binding to the octapeptide-repeat tail (His and Trp residues) and direct binding is supported by ITC, DMR and STD, giving Tier B. The H/W-to-A PrP mutant was read out as cellular PrP lowering, which does not confirm the map, and the pH 4.5 versus pH 7 comparison is a pH control. Zn(II)-BnPyP is a tetracationic porphyrin; it was treated as a small-molecule ligand, and the text itself calls it not drug-like."
+}

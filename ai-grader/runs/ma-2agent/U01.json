@@ -1,0 +1,7 @@
+{
+ "unit": "U01",
+ "tier": "A",
+ "decisive_quote": "The affinity of AM-7209 for I19G is decreased by 1000-fold compared to WT, comparable with the affinity measured for the lid-truncated construct.",
+ "confidence": "",
+ "notes": "[two-agent judge: map confirmed: mutagenesis-binding (covalent and pH rules NOT applied \u2014 those agents were not run)]"
+}

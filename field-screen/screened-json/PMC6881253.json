@@ -1,0 +1,20 @@
+{
+ "file": "PMC6881253.txt",
+ "idp_claim": true,
+ "idp_protein": "PCNA-binding motifs (PIP-box peptides, e.g. p21, Spd1)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "7.4",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Ligands are peptides, no small molecule. SPR and ITC at pH 7.4. Mutations are Arg/Lys to Ser/Glu in p21 peptides, not in PCNA. NMR was on Spd1 (pH 7.4); no compound map."
+}

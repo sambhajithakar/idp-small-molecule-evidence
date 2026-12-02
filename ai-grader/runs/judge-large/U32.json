@@ -1,0 +1,13 @@
+{
+ "unit": "U32",
+ "tier": "B",
+ "best_compound": "MSI-1436 (trodusquemine)",
+ "decisive_quote": "NMR CSP mapping showed that Arg371, Arg373 and Val375 in \u03b19\u2032 and residues Leu299, His310, Ile311, Val334 and Ser393, were most affected by MSI-1436 binding to PTP1B_1-393_",
+ "residue_map": true,
+ "confirmation": "mutagenesis-other-readout",
+ "ph_control": "not reported",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "confidence": "high",
+ "notes": "[judge: map not confirmed (confirmation=mutagenesis-other-readout)] model's own tier was B"
+}

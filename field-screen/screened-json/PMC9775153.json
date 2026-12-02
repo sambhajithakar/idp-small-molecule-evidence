@@ -1,0 +1,20 @@
+{
+ "file": "PMC9775153.txt",
+ "idp_claim": true,
+ "idp_protein": "Myc 353-437 (binding site Myc 402-412) and engineered MaxRH",
+ "small_molecule": "34RH (rhodanine derivative of 10058-F4)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "binding",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "7.4 and 6",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "Here again, a relatively conservative change in the residue flanking the binding site eliminated binding to 34RH (Figure 6B).",
+ "notes": "Tyrosine-fluorescence-quenching Kd on purified protein. No NMR or structure map in this paper; the minimal 8-residue site (YILSVQAE) comes from earlier truncation work and is tested by grafting it into Max (six Max residues mutated). Point mutants (E410N, A401E, N78E) are at flanking residues, outside the 8-residue site. Rhodanine scaffold is a potential PAINS class; no reactivity or aggregation control reported."
+}

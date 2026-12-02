@@ -1,0 +1,20 @@
+{
+ "file": "PMC10862865.txt",
+ "idp_claim": true,
+ "idp_protein": "tau4RD",
+ "small_molecule": "tryptanthrin and analogs",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Only ThT aggregation assays (pH 7.4) on purified tau4RD; no binding measurement, paper says binding site still to be determined."
+}

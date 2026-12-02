@@ -1,0 +1,20 @@
+{
+ "file": "PMC5653230.txt",
+ "idp_claim": true,
+ "idp_protein": "SRC-2 receptor interaction domain (RID)",
+ "small_molecule": "rosiglitazone; 9-cis-retinoic acid",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "8.0",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "The small molecules bind the structured PPARg/RXRa LBDs, not the disordered SRC-2 RID. NMR CSP/CON maps on SRC-2 RID are for LBD-heterodimer binding, not for the compounds. Ligand effects on the receptor are seen by HDX-MS (peptide-level). FP, ITC and TR-FRET at pH 8.0. No mutagenesis."
+}

@@ -1,0 +1,13 @@
+{
+ "unit": "U21",
+ "tier": "B",
+ "best_compound": "fasudil",
+ "decisive_quote": "The most perturbed signals correspond to residues Y125, E126, M127, S129, Y133, Q134, and Y136, highlighting the involvement of a very similar region to that involved in sensing calcium ions (Figure C, D and S3B).",
+ "residue_map": true,
+ "confirmation": "none",
+ "ph_control": "not reported",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "confidence": "high",
+ "notes": "[judge: map not confirmed (confirmation=none)] model's own tier was B"
+}

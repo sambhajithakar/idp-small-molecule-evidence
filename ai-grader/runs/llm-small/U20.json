@@ -1,0 +1,13 @@
+{
+  "unit": "U20",
+  "tier": "B",
+  "best_compound": "UCB0599 (racemate)",
+  "decisive_quote": "Inspection of the concentration dependence (Fig. 6A) clearly reveals a pronounced cooperative transition from the membrane-bound to the free state",
+  "residue_map": false,
+  "confirmation": "none",
+  "ph_control": "not reported",
+  "covalent": false,
+  "reactivity_matched_control": "not applicable",
+  "confidence": "low",
+  "notes": "Direct binding is shown by NMR titration (HSQC signal and bound-fraction readout) and DEST, but no residue-level binding map or confirming mutagenesis is in the text, so Tier A is not met. Eligibility is uncertain: the paper calls alpha-synuclein an IDP but describes the membrane-bound state as predominantly alpha-helical; the enantiomers were reported equivalent (racemate used)."
+}

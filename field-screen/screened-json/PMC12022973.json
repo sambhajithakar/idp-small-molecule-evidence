@@ -1,0 +1,20 @@
+{
+ "file": "PMC12022973.txt",
+ "idp_claim": true,
+ "idp_protein": "MYC (residues 353-437; MYC 406-436 region)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "MS-covalent",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Ligand is a cross-linked helix-dimer peptidomimetic (CHD-Max-1), not a small molecule. FP Kd 350 nM on purified MYC 353-437. Photo-crosslink plus MS identifies leucine-zipper tryptic fragments (peptide-level, not single residues). Only a computational alanine scan on MAX; no MYC mutants. FP buffer pH not printed (CD at pH 6.7)."
+}

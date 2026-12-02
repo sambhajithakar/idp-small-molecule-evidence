@@ -1,0 +1,20 @@
+{
+ "file": "PMC6135854.txt",
+ "idp_claim": true,
+ "idp_protein": "N-terminal extension of T. brucei 1CGrx1",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "7.0",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "No small molecule; glutathione is the cofactor and no GSH binding was measured here. Delta64/Delta76 are N-terminal truncations (called 'mutant' in the paper), assessed by SEC-MALS and HSQC comparison, not ligand binding. Counted as mutagenesis_present only because the paper calls Delta76 a mutant."
+}

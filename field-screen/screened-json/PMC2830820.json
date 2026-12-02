@@ -1,0 +1,20 @@
+{
+ "file": "PMC2830820.txt",
+ "idp_claim": true,
+ "idp_protein": "hamster PrP 23-106",
+ "small_molecule": "pentosan polysulfate (PPS)",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": true,
+ "mutagenesis_readout": "none",
+ "ph_control": "not reported",
+ "map_pH": "5.0",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "PPS is a sulfated polysaccharide, not a drug-like small molecule. HSQC was compared at saturating PPS only (no titration, because of solubility), in buffer/20% DMSO. The mutant PrP 23-106 Delta3OR (three octarepeats deleted) was used for NOE assignment; its HSQC/NOE patterns matched wild type. This is a structural comparison, not a binding quantity, so readout is none. No Kd."
+}

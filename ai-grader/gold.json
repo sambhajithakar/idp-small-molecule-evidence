@@ -1,0 +1,214 @@
+[
+ {
+  "unit": "U01",
+  "table1_row": 1,
+  "gold_tier": "A",
+  "gold_raw": "A",
+  "dois": [
+   "10.1039/d2sc00028h",
+   "10.1038/s42004-025-01869-5"
+  ],
+  "flagged_in_table1": false,
+  "flag_reason": ""
+ },
+ {
+  "unit": "U02",
+  "table1_row": 2,
+  "gold_tier": "A",
+  "gold_raw": "A",
+  "dois": [
+   "10.1038/srep15686",
+   "10.1016/j.jmb.2021.167120"
+  ],
+  "flagged_in_table1": false,
+  "flag_reason": ""
+ },
+ {
+  "unit": "U04",
+  "table1_row": 4,
+  "gold_tier": "B",
+  "gold_raw": "B, strong",
+  "dois": [
+   "10.1038/s41467-026-73863-x"
+  ],
+  "flagged_in_table1": false,
+  "flag_reason": ""
+ },
+ {
+  "unit": "U06",
+  "table1_row": 6,
+  "gold_tier": "A",
+  "gold_raw": "A — see note below",
+  "dois": [
+   "10.1002/anie.202508518"
+  ],
+  "flagged_in_table1": true,
+  "flag_reason": "Tier cell reads \"A — see note below\"; the note states what the covalent assignment does and does not assert"
+ },
+ {
+  "unit": "U07",
+  "table1_row": 7,
+  "gold_tier": "B",
+  "gold_raw": "B",
+  "dois": [
+   "10.1039/d0sc04670a"
+  ],
+  "flagged_in_table1": false,
+  "flag_reason": ""
+ },
+ {
+  "unit": "U08",
+  "table1_row": 8,
+  "gold_tier": "B",
+  "gold_raw": "B",
+  "dois": [
+   "10.3390/biom11101453",
+   "10.3390/cells8111453"
+  ],
+  "flagged_in_table1": false,
+  "flag_reason": ""
+ },
+ {
+  "unit": "U10",
+  "table1_row": 10,
+  "gold_tier": "EXCLUDED",
+  "gold_raw": "excl.",
+  "dois": [
+   "10.1038/s41467-025-60844-9"
+  ],
+  "flagged_in_table1": false,
+  "flag_reason": ""
+ },
+ {
+  "unit": "U11",
+  "table1_row": 11,
+  "gold_tier": "C",
+  "gold_raw": "C",
+  "dois": [
+   "10.1038/nm.1983"
+  ],
+  "flagged_in_table1": false,
+  "flag_reason": ""
+ },
+ {
+  "unit": "U14",
+  "table1_row": 14,
+  "gold_tier": "B",
+  "gold_raw": "B",
+  "dois": [
+   "10.1021/jacs.3c11614"
+  ],
+  "flagged_in_table1": false,
+  "flag_reason": ""
+ },
+ {
+  "unit": "U15",
+  "table1_row": 15,
+  "gold_tier": "A",
+  "gold_raw": "A",
+  "dois": [
+   "10.1093/nar/gkaf1511"
+  ],
+  "flagged_in_table1": false,
+  "flag_reason": ""
+ },
+ {
+  "unit": "U17",
+  "table1_row": 17,
+  "gold_tier": "A",
+  "gold_raw": "A (one reader; awaiting the second author’s confirmation)",
+  "dois": [
+   "10.1038/s41467-022-28660-7"
+  ],
+  "flagged_in_table1": true,
+  "flag_reason": "Tier cell states the assignment awaits the second author’s confirmation"
+ },
+ {
+  "unit": "U18",
+  "table1_row": 18,
+  "gold_tier": "B",
+  "gold_raw": "B, strong",
+  "dois": [
+   "10.1038/s41392-026-02642-3"
+  ],
+  "flagged_in_table1": false,
+  "flag_reason": ""
+ },
+ {
+  "unit": "U19",
+  "table1_row": 19,
+  "gold_tier": "A",
+  "gold_raw": "A on the evidence, but admitted only with a declared widening of §2.1",
+  "dois": [
+   "10.1016/j.chembiol.2020.09.001"
+  ],
+  "flagged_in_table1": true,
+  "flag_reason": "Tier cell states it is admitted only with a declared widening of §2.1 (disorder at C171 is predicted, not measured)"
+ },
+ {
+  "unit": "U20",
+  "table1_row": 20,
+  "gold_tier": "B",
+  "gold_raw": "B",
+  "dois": [
+   "10.1073/pnas.2201910120"
+  ],
+  "flagged_in_table1": false,
+  "flag_reason": ""
+ },
+ {
+  "unit": "U21",
+  "table1_row": 21,
+  "gold_tier": "B",
+  "gold_raw": "B",
+  "dois": [
+   "10.1021/acschemneuro.6c00106"
+  ],
+  "flagged_in_table1": false,
+  "flag_reason": ""
+ },
+ {
+  "unit": "U22",
+  "table1_row": 22,
+  "gold_tier": "B",
+  "gold_raw": "B",
+  "dois": [
+   "10.1021/acschemneuro.4c00618"
+  ],
+  "flagged_in_table1": false,
+  "flag_reason": ""
+ },
+ {
+  "unit": "U31",
+  "table1_row": 31,
+  "gold_tier": "B",
+  "gold_raw": "B",
+  "dois": [
+   "10.1016/j.isci.2023.107480"
+  ],
+  "flagged_in_table1": false,
+  "flag_reason": ""
+ },
+ {
+  "unit": "U32",
+  "table1_row": 32,
+  "gold_tier": "B",
+  "gold_raw": "B",
+  "dois": [
+   "10.1038/nchembio.1528"
+  ],
+  "flagged_in_table1": false,
+  "flag_reason": ""
+ },
+ {
+  "unit": "U33",
+  "table1_row": 33,
+  "gold_tier": "B",
+  "gold_raw": "B",
+  "dois": [
+   "10.1038/s41594-023-01159-5"
+  ],
+  "flagged_in_table1": false,
+  "flag_reason": ""
+ }
+]

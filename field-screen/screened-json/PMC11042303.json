@@ -1,0 +1,20 @@
+{
+ "file": "PMC11042303.txt",
+ "idp_claim": true,
+ "idp_protein": "SON IDR2",
+ "small_molecule": "pyrvinium pamoate",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "cellular-only",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Only CETSA in MEFs shows engagement; condensate surface-tension assays on recombinant SON IDR2 are functional, not a binding measurement, and authors argue against site-specific interaction. Tau P301S/Rho P23H are disease models, not target mutants."
+}

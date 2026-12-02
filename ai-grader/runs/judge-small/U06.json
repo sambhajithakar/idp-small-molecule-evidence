@@ -1,0 +1,13 @@
+{
+ "unit": "U06",
+ "tier": "B",
+ "best_compound": "KL2-236",
+ "decisive_quote": "We first demonstrated direct covalent labeling of pure human full-length MYC in the MYC/MAX protein complex in a dose-responsive manner, visualized through CuAAC-mediated conjugation of a rhodamine fluorophore and gel-based ABPP (Figure 3a\u20133b).",
+ "residue_map": true,
+ "confirmation": "mutagenesis-other-readout",
+ "ph_control": "not applicable",
+ "covalent": true,
+ "reactivity_matched_control": "reported",
+ "confidence": "medium",
+ "notes": "[judge: map not confirmed (confirmation=mutagenesis-other-readout)] model's own tier was B"
+}

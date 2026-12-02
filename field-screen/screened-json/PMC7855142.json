@@ -1,0 +1,20 @@
+{
+ "file": "PMC7855142.txt",
+ "idp_claim": true,
+ "idp_protein": "MYC",
+ "small_molecule": "MYCi361, MYCi975, 10058-F4, 10074-G5 (discussed)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Perspective/review summarising others' work (CETSA, biophysical assays, prior NMR CSP); no original data in text, so recorded as none."
+}

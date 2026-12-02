@@ -1,0 +1,157 @@
+[
+ {
+  "unit": "U01",
+  "target": "MDM2 N-terminal lid",
+  "ligands": "AM-7209 (piperidinone clinical candidate)",
+  "papers": [
+   "10_1039_d2sc00028h.txt",
+   "10_1038_s42004_025_01869_5.txt"
+  ]
+ },
+ {
+  "unit": "U02",
+  "target": "p27Kip1",
+  "ligands": "SJ710, SJ403 (2015); SJ749, SJ755, SJ757 (2021 synthetic analogues)",
+  "papers": [
+   "10_1038_srep15686.txt",
+   "10_1016_j_jmb_2021_167120.txt"
+  ]
+ },
+ {
+  "unit": "U04",
+  "target": "AR-NTD-AF1 (same target, new compound)",
+  "ligands": "K53 (rationally designed from metastable conformation 6 of Tau-5)",
+  "papers": [
+   "10_1038_s41467_026_73863_x.txt"
+  ]
+ },
+ {
+  "unit": "U06",
+  "target": "c-Myc (MYC), IDR around C203/D205",
+  "ligands": "KL2-236 (sulfinyl aziridine, covalent); optimised KL4-219A; inactive diastereomer KL4-019",
+  "papers": [
+   "10_1002_anie_202508518.txt"
+  ]
+ },
+ {
+  "unit": "U07",
+  "target": "p53 TAD1, residues 1–39",
+  "ligands": "PKUMDL-RH-1047, PKUMDL-RH-1050",
+  "papers": [
+   "10_1039_d0sc04670a.txt"
+  ]
+ },
+ {
+  "unit": "U08",
+  "target": "NUPR1",
+  "ligands": "ZZW-115, trifluoperazine",
+  "papers": [
+   "10_3390_biom11101453.txt",
+   "10_3390_cells8111453.txt"
+  ]
+ },
+ {
+  "unit": "U10",
+  "target": "p53 TAD + FOXO4-DRI",
+  "ligands": "FOXO4-DRI",
+  "papers": [
+   "10_1038_s41467_025_60844_9.txt"
+  ]
+ },
+ {
+  "unit": "U11",
+  "target": "EWS-FLI1",
+  "ligands": "YK-4-279, TK-216",
+  "papers": [
+   "10_1038_nm_1983.txt"
+  ]
+ },
+ {
+  "unit": "U14",
+  "target": "NS5A-D2D3 (hepatitis C virus NS5A, disordered domains 2–3)",
+  "ligands": "5-fluoroindole (fragment)",
+  "papers": [
+   "10_1021_jacs_3c11614.txt"
+  ]
+ },
+ {
+  "unit": "U15",
+  "target": "TREX1 α7–α8 loop (mouse TREX1; DEDDh exonuclease)",
+  "ligands": "NSC37203, NSC37204, NSC37215 (pontacyl violet 6R derivatives)",
+  "papers": [
+   "10_1093_nar_gkaf1511.txt"
+  ]
+ },
+ {
+  "unit": "U17",
+  "target": "hIAPP (amylin) monomer",
+  "ligands": "YX-I-1 (inhibitor); YX-A-1 (accelerator); EGCG",
+  "papers": [
+   "10_1038_s41467_022_28660_7.txt"
+  ]
+ },
+ {
+  "unit": "U18",
+  "target": "AR transactivation domain (AR101-485, AF-1 within it)",
+  "ligands": "BU3-12, BU170, masofaniten (EPI-7386)",
+  "papers": [
+   "10_1038_s41392_026_02642_3.txt"
+  ]
+ },
+ {
+  "unit": "U19",
+  "target": "MYC Cys171",
+  "ligands": "EN4, EN4-2, EN4-alkyne-4",
+  "papers": [
+   "10_1016_j_chembiol_2020_09_001.txt"
+  ]
+ },
+ {
+  "unit": "U20",
+  "target": "α-synuclein, membrane-bound state",
+  "ligands": "UCB0599 (racemate; the clinical candidate is the purified enantiomer)",
+  "papers": [
+   "10_1073_pnas_2201910120.txt"
+  ]
+ },
+ {
+  "unit": "U21",
+  "target": "α-synuclein C-terminal construct",
+  "ligands": "fasudil, with and without Ca²⁺",
+  "papers": [
+   "10_1021_acschemneuro_6c00106.txt"
+  ]
+ },
+ {
+  "unit": "U22",
+  "target": "α-synuclein, full-length monomer",
+  "ligands": "iminosugar 3 (dual glucocerebrosidase chaperone)",
+  "papers": [
+   "10_1021_acschemneuro_4c00618.txt"
+  ]
+ },
+ {
+  "unit": "U31",
+  "target": "Human prion protein PrP^C^, N-terminal octapeptide-repeat (OR) region",
+  "ligands": "Zn(II)-BnPyP (zinc tetra(N-benzyl-4-pyridyl)porphyrin)",
+  "papers": [
+   "10_1016_j_isci_2023_107480.txt"
+  ]
+ },
+ {
+  "unit": "U32",
+  "target": "PTP1B (PTPN1) C-terminal disordered segment",
+  "ligands": "MSI-1436 (trodusquemine), an aminosterol",
+  "papers": [
+   "10_1038_nchembio_1528.txt"
+  ]
+ },
+ {
+  "unit": "U33",
+  "target": "AR activation domain, Tau-5\\ (a new compound on a target already in the set)",
+  "ligands": "compound 1aa, an EPI-001 derivative designed to change the aromatic character of the scaffold",
+  "papers": [
+   "10_1038_s41594_023_01159_5.txt"
+  ]
+ }
+]

@@ -1,0 +1,13 @@
+{
+  "unit": "U02",
+  "tier": "A",
+  "best_compound": "SJ403",
+  "decisive_quote": "We tested this hypothesis through mutagenesis of W_60_ or W_76_, or both, within p27-KID to either F or alanine (A) and used 2D NMR to map binding to SJ403.",
+  "residue_map": true,
+  "confirmation": "mutagenesis-binding",
+  "ph_control": "not reported",
+  "covalent": false,
+  "reactivity_matched_control": "not applicable",
+  "confidence": "medium",
+  "notes": "Tier A for SJ403 (10.1038_srep15686) rests on the HSQC CSP map of p27-KID with NMR readout on W60/W76 and F87-Y89 mutants, which lose the CSPs at those residues. NMR titrations are at pH 6.5 with DMSO-D6 compound stocks and no pH-only titration is reported, but the confirmation is binding-readout, so no demotion. SJ710 (Group 1) is also mapped with F87A/Y88A/Y89A CSP loss, so it is at most tier A too. SJ749, SJ755 and SJ757 (10.1016_j_jmb_2021_167120) have NMR CSP Kd values only (tier B); their W60A/W76A mutants were read out by Cdk2 ITC and kinase assays, not compound binding, so they are not confirmed."
+}

@@ -1,0 +1,20 @@
+{
+ "file": "PMC13315918.txt",
+ "idp_claim": true,
+ "idp_protein": "EBF2 C-terminal domain (PONDR-predicted IDR)",
+ "small_molecule": "berberine chloride",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "cellular",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "These E16 P>A mutants did not affect EBF2 expression in preadipocyte, but exhibited a marked reduction in thermogenic gene expression during differentiation",
+ "notes": "Berberine binding rests on one SPR panel described as 'mild but specific' (no Methods or Kd in text) plus a docking pose around ARG-244; docking is not a residue map. Proline-to-alanine mutants are in the CTD but were not tested for berberine binding; readouts are cellular. Binding of berberine to the IDR itself is not established."
+}

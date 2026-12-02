@@ -1,0 +1,13 @@
+{
+ "unit": "U20",
+ "tier": "B",
+ "best_compound": "UCB0599 (racemate)",
+ "decisive_quote": "Inspection of the concentration dependence (Fig. 6A) clearly reveals a pronounced cooperative transition from the membrane-bound to the free state",
+ "residue_map": false,
+ "confirmation": "none",
+ "ph_control": "not applicable",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "confidence": "low",
+ "notes": "[judge: no residue-level map] model's own tier was B"
+}

@@ -1,0 +1,20 @@
+{
+ "file": "PMC10457384.txt",
+ "idp_claim": true,
+ "idp_protein": "c-Myc bHLH-LZ C-terminal fragment (LC46, residues 370-414)",
+ "small_molecule": "10074-A4; PKUMDL-YC-1205",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "7.4",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Single-molecule SiNW-FET current recordings on immobilised Myc peptide plus SPR for Max; inhibitor affinities are from single-molecule data. No residue map and no mutants of the target."
+}

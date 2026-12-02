@@ -1,0 +1,20 @@
+{
+ "file": "PMC6468375.txt",
+ "idp_claim": true,
+ "idp_protein": "p53 transactivation domain",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "binding",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "6.8 (Mdm2/MdmX ITC); 7.0 (KIX)",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "S15D/T18E showed a decrease in binding to Mdm2 and MdmX with binding being 4.5 times and 5 times weaker than p53TAD, respectively (Table 1).",
+ "notes": "No small molecule; protein-protein ITC with phosphomimetic mutants. HSQC/secondary shifts characterise the free mutants only, not a binding map."
+}

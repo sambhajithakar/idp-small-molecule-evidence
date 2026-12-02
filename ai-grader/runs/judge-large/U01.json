@@ -1,0 +1,13 @@
+{
+ "unit": "U01",
+ "tier": "A",
+ "best_compound": "AM-7209",
+ "decisive_quote": "Remarkably, analysis of the ITC-derived binding constants (Fig. 3D) reveals that the affinity of AM-7209 for I19G is decreased by 1000-fold compared to WT, comparable with the affinity measured for the lid-truncated construct.",
+ "residue_map": true,
+ "confirmation": "mutagenesis-binding",
+ "ph_control": "not reported",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "confidence": "medium",
+ "notes": "[judge: map confirmed by mutagenesis with a binding readout] model's own tier was A"
+}

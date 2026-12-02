@@ -1,0 +1,20 @@
+{
+ "file": "PMC5686072.txt",
+ "idp_claim": true,
+ "idp_protein": "EB1 C-terminal (EBH) domain; SxIP motifs in disordered regions",
+ "small_molecule": "IP-mimetic compounds 1a-1d (1a, 1d main)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not reported",
+ "map_pH": "6.5",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "HSQC titration, KD ~6-10 mM, NMR structure of EB1c/1a complex (PDB 6EVQ). Binding site is in a folded coiled-coil with a disordered tail, so IDP status is borderline. DMSO matched, but no pH/buffer-matched stock stated. No mutants."
+}
