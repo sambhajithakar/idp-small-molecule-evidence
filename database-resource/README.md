@@ -25,7 +25,7 @@ resource is filled from recall.
 | `out/constants.csv` | one row per constant, on the schema of the protocol's §5 |
 | `out/constants-sub-1uM.csv` | the subset at or below 1 µM — the only rows that could bear on the manuscript's §3.9 claim |
 | `out/coverage.csv` | per call: what the database reported holding, and how many rows the pull actually returned |
-| `out/chembl-arm-state.csv` | one row per declared protein, in one of four states: rows returned, `no_activities`, `NOT READABLE` (the server never answered) or `NOT PULLED` (never asked). The last two are different facts and are never merged |
+| `out/chembl-arm-state.csv` | one row per declared protein, in one of five states: rows returned, `no_target_record`, `no_activities`, `NOT READABLE` (the server never answered) or `NOT PULLED` (never asked). They are different facts and are never merged. In the final build every protein is in one of the first three |
 | `out/rcsb-structural-coverage.csv` | PDB entries per accession, and how many carry a non-polymer component |
 | `out/counts.json` | every count in `02-results.md`, machine-readable |
 | `02-results.md` | the counts and the honest read |
@@ -63,14 +63,16 @@ hand-run ChEMBL sweep found in October 2026:
 5. `not_a_binding_constant` — an IC50, EC50 or Potency where no Kd or Ki is reported.
 6. `ligand_not_small_molecule` — peptide, oligonucleotide, antibody, polysaccharide, designed
    binder, PROTAC, molecular glue.
-7. `no_target_record` / `no_activities` — the database holds nothing for that protein.
+7. `no_target_record` / `no_activities` — the database holds nothing for that protein. These
+   two are kept apart: a search that returns count 0 on every query form is not the same fact
+   as a target record that exists and carries no activity (deviation 14).
 8. `target_record_is_not_the_queried_protein` — **added during the build, not pre-registered**
    (deviation 9). ChEMBL matches a gene symbol against component synonyms, so the query for
    huntingtin also returned the serotonin transporter, whose 1,004 rows had entered the table
    under `HTT`. A row is excluded here when its target record carries none of the accessions
    UniProtKB returns for the queried symbol. It runs before every other class, because a record
-   for a different protein cannot be anything else, and it caught 345 of the 1,604
-   sub-micromolar rows. An orthologue of the queried protein lands in this class too; the results file says how
+   for a different protein cannot be anything else, and it caught 346 of the 4,928
+   sub-micromolar rows — in both query forms the protocol offers (deviations 9 and 13). An orthologue of the queried protein lands in this class too; the results file says how
    many (one).
 
 ## Limits, stated here rather than left for a referee to find
@@ -114,11 +116,13 @@ hand-run ChEMBL sweep found in October 2026:
   Anyone assembling a training set for disordered-region binding by gene symbol inherits that
   silently. The check here is mechanical and archived, but it depends on the accession UniProtKB
   gives for the symbol, and a record carrying no accession at all cannot be checked this way.
-- **The ChEMBL arm was interrupted by a ChEMBL service outage, and the arm is what it is
-  because of that.** Every ChEMBL API endpoint returns HTTP 500 — checked directly from a
-  browser that reaches other EBI services on the same host normally (`/proteins/api/` answers
-  200). So the connector's failures are the service being down, not a tool fault, and while the
-  outage lasts there is no second route to ChEMBL from here. `out/coverage.csv` lists exactly which
+- **The ChEMBL arm spanned a multi-hour ChEMBL outage and is now complete.** Every ChEMBL API
+  endpoint was returning HTTP 500 — checked directly from a browser that reached other EBI
+  services on the same host normally (`/proteins/api/` answered 200), so the connector's
+  failures were the service being down, not a tool fault. It returned at 23:02 UTC and the
+  remaining 25 proteins went through with no failed call. All 51 declared proteins have been
+  queried; roughly 300 failed calls from the outage are kept in the raw layer so the retry
+  history is auditable. `out/coverage.csv` lists exactly which
   target records were retrieved, and re-running `build.py` after a later pull extends the
   resource without changing anything already in it.
 

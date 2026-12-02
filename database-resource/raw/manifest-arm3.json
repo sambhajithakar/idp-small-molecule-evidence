@@ -1,0 +1,2263 @@
+{
+ "arm": "arm3",
+ "database": "ChEMBL",
+ "access_date": "2026-12-02",
+ "query_string": "mcp__ChEMBL__* via the project connector",
+ "protocol": "per protein: target_search(gene_symbol=<SYMBOL>, organism='Homo sapiens'); if count 0, target_search(target_name=<protein name>); then for every returned SINGLE PROTEIN / PROTEIN COMPLEX / PROTEIN-PROTEIN INTERACTION record: get_bioactivity(target_chembl_id=<id>, limit=1000) unfiltered, then activity_type='Kd', then 'Ki'",
+ "row_trim_rule": "responses with >200 activity rows keep count/total/summary verbatim and reduce each row to the 20 named schema fields; assay_category is absent from ChEMBL activity rows so trimmed rows carry 19 keys (missing keys omitted, never fabricated)",
+ "proteins_total": 25,
+ "no_target_record": [
+  "E7",
+  "N",
+  "NS5A",
+  "NTAIL",
+  "NUPR1",
+  "TREX1",
+  "SOX2"
+ ],
+ "failed_calls_total": 0,
+ "proteins": [
+  {
+   "protein": "AR",
+   "targets": [
+    {
+     "target_chembl_id": "CHEMBL1871",
+     "target_type": "SINGLE PROTEIN",
+     "pref_name": "Androgen receptor",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 1000,
+      "total": 14838
+     },
+     "Kd": {
+      "returned": 38,
+      "total": 38
+     },
+     "Ki": {
+      "returned": 1000,
+      "total": 1339
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4296118",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Androgen receptor/Baculoviral IAP repeat-containing protein 2",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 32,
+      "total": 32
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4523653",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Androgen receptor/PELP1",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 1,
+      "total": 1
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4523684",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Protein cereblon/Androgen receptor",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 1000,
+      "total": 1382
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4523730",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "von Hippel-Lindau disease tumor suppressor/Androgen receptor",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 477,
+      "total": 477
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL5169084",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Protein cereblon/Androgen receptor/Cullin-4A",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 4,
+      "total": 4
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL6193822",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "IAP/Androgen receptor",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 21,
+      "total": 21
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    }
+   ],
+   "skipped_targets": [],
+   "attempts": {
+    "target_search(gene_symbol)": 1
+   },
+   "failed_calls": [],
+   "query_form_used": "gene_symbol",
+   "target_search_count": 7,
+   "target_search_total": 7,
+   "result": "ok",
+   "rows_trimmed_to_schema_fields": true,
+   "archive_file": "chembl-AR.json"
+  },
+  {
+   "protein": "BRD4",
+   "targets": [
+    {
+     "target_chembl_id": "CHEMBL1163125",
+     "target_type": "SINGLE PROTEIN",
+     "pref_name": "Bromodomain-containing protein 4",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 1000,
+      "total": 58225
+     },
+     "Kd": {
+      "returned": 932,
+      "total": 932
+     },
+     "Ki": {
+      "returned": 1000,
+      "total": 3432
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4106143",
+     "target_type": "PROTEIN COMPLEX",
+     "pref_name": "BRD4/HDAC1",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 6,
+      "total": 6
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4296133",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Protein cereblon/Bromodomain-containing protein 4/Cullin-4A",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 37,
+      "total": 37
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4296138",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Protein cereblon/Bromodomain-containing protein 4",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 911,
+      "total": 911
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4296140",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "von Hippel-Lindau disease tumor suppressor/Bromodomain-containing protein 4",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 453,
+      "total": 453
+     },
+     "Kd": {
+      "returned": 8,
+      "total": 8
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4296145",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Protein cereblon/Bromodomain-containing protein 4/DNA damage-binding protein 1",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 166,
+      "total": 166
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4296148",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "von Hippel-Lindau disease tumor suppressor/Bromodomain-containing protein 4/Elongin-B/Elongin-C",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 54,
+      "total": 54
+     },
+     "Kd": {
+      "returned": 6,
+      "total": 6
+     },
+     "Ki": {
+      "returned": 6,
+      "total": 6
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4523719",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "BRD4/E3 ubiquitin-protein ligase Mdm2",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 19,
+      "total": 19
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4523722",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "E3 ubiquitin-protein ligase XIAP/Bromodomain-containing protein 4",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 4,
+      "total": 4
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL5291964",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Protein fem-1 homolog B/Bromodomain-containing protein 4",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 5,
+      "total": 5
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL5465397",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "DDB1- and CUL4-associated factor 16/Bromodomain-containing protein 4",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 84,
+      "total": 84
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL5465399",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "DCAF11-BRD4",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 41,
+      "total": 41
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL6066147",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Bromodomain-containing protein 4/Cellular tumor antigen p53",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 5,
+      "total": 5
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL6066148",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Bromodomain-containing protein 4/Protein ENL",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 3,
+      "total": 3
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL6066149",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Bromodomain-containing protein 4/DDB1- and CUL4-associated factor 15",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 6,
+      "total": 6
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL6193809",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Heat shock protein HSP 90-alpha/Bromodomain-containing protein 4",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 3,
+      "total": 3
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL6193818",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Protein cereblon/Bromodomain-containing protein 4/Bromodomain-containing protein 3/Bromodomain-containing protein 2",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 4,
+      "total": 4
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL6193832",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Kelch-like ECH-associated protein 1/Bromodomain-containing protein 4",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 2,
+      "total": 2
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    }
+   ],
+   "skipped_targets": [
+    {
+     "target_chembl_id": "CHEMBL4296614",
+     "target_type": "PROTEIN FAMILY",
+     "pref_name": "Bromodomain and extra-terminal motif (BET)"
+    },
+    {
+     "target_chembl_id": "CHEMBL5291944",
+     "target_type": "SELECTIVITY GROUP",
+     "pref_name": "BRD4/BRD9"
+    }
+   ],
+   "attempts": {
+    "target_search(gene_symbol)": 1
+   },
+   "failed_calls": [],
+   "query_form_used": "gene_symbol",
+   "target_search_count": 20,
+   "target_search_total": 23,
+   "result": "ok",
+   "rows_trimmed_to_schema_fields": true,
+   "archive_file": "chembl-BRD4.json"
+  },
+  {
+   "protein": "CDKN1B",
+   "targets": [
+    {
+     "target_chembl_id": "CHEMBL3758070",
+     "target_type": "SINGLE PROTEIN",
+     "pref_name": "Cyclin-dependent kinase inhibitor 1B",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 10,
+      "total": 10
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL3885557",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Cyclin-dependent kinase inhibitor 1B/S-phase kinase-associated protein 2",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 1,
+      "total": 1
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    }
+   ],
+   "skipped_targets": [],
+   "attempts": {
+    "target_search(gene_symbol)": 1
+   },
+   "failed_calls": [],
+   "query_form_used": "gene_symbol",
+   "target_search_count": 2,
+   "target_search_total": 2,
+   "result": "ok",
+   "rows_trimmed_to_schema_fields": false,
+   "archive_file": "chembl-CDKN1B.json"
+  },
+  {
+   "protein": "E7",
+   "targets": [],
+   "skipped_targets": [],
+   "attempts": {
+    "target_search(gene_symbol)": 1,
+    "target_search(target_name)": 1
+   },
+   "failed_calls": [],
+   "fallback_target_name": "HPV16 E7",
+   "query_form_used": "gene_symbol",
+   "target_search_count": 0,
+   "target_search_total": 0,
+   "result": "no_target_record",
+   "archive_file": "chembl-E7.json"
+  },
+  {
+   "protein": "EWS-FLI1",
+   "targets": [
+    {
+     "target_chembl_id": "CHEMBL2010625",
+     "target_type": "SINGLE PROTEIN",
+     "pref_name": "EWS-Fli1 protein",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 1,
+      "total": 1
+     },
+     "Kd": {
+      "returned": 1,
+      "total": 1
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    }
+   ],
+   "skipped_targets": [],
+   "attempts": {
+    "target_search(gene_symbol)": 1
+   },
+   "failed_calls": [],
+   "query_form_used": "gene_symbol",
+   "target_search_count": 1,
+   "target_search_total": 1,
+   "result": "ok",
+   "rows_trimmed_to_schema_fields": false,
+   "archive_file": "chembl-EWS-FLI1.json"
+  },
+  {
+   "protein": "EWSR1",
+   "targets": [
+    {
+     "target_chembl_id": "CHEMBL3351202",
+     "target_type": "SINGLE PROTEIN",
+     "pref_name": "RNA-binding protein EWS",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 16,
+      "total": 16
+     },
+     "Kd": {
+      "returned": 2,
+      "total": 2
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    }
+   ],
+   "skipped_targets": [
+    {
+     "target_chembl_id": "CHEMBL3885568",
+     "target_type": "CHIMERIC PROTEIN",
+     "pref_name": "Friend leukemia integration 1 transcription factor (Proto-oncogene Fli-1)/RNA-binding protein EWS"
+    }
+   ],
+   "attempts": {
+    "target_search(gene_symbol)": 1
+   },
+   "failed_calls": [],
+   "query_form_used": "gene_symbol",
+   "target_search_count": 2,
+   "target_search_total": 2,
+   "result": "ok",
+   "rows_trimmed_to_schema_fields": false,
+   "archive_file": "chembl-EWSR1.json"
+  },
+  {
+   "protein": "FLI1",
+   "targets": [
+    {
+     "target_chembl_id": "CHEMBL5465299",
+     "target_type": "SINGLE PROTEIN",
+     "pref_name": "Friend leukemia integration 1 transcription factor",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 2,
+      "total": 2
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    }
+   ],
+   "skipped_targets": [
+    {
+     "target_chembl_id": "CHEMBL3885568",
+     "target_type": "CHIMERIC PROTEIN",
+     "pref_name": "Friend leukemia integration 1 transcription factor (Proto-oncogene Fli-1)/RNA-binding protein EWS"
+    }
+   ],
+   "attempts": {
+    "target_search(gene_symbol)": 1
+   },
+   "failed_calls": [],
+   "query_form_used": "gene_symbol",
+   "target_search_count": 2,
+   "target_search_total": 2,
+   "result": "ok",
+   "rows_trimmed_to_schema_fields": false,
+   "archive_file": "chembl-FLI1.json"
+  },
+  {
+   "protein": "MAX",
+   "targets": [
+    {
+     "target_chembl_id": "CHEMBL1250363",
+     "target_type": "SINGLE PROTEIN",
+     "pref_name": "Protein max",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 100,
+      "total": 100
+     },
+     "Kd": {
+      "returned": 2,
+      "total": 2
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL3301395",
+     "target_type": "PROTEIN COMPLEX",
+     "pref_name": "c-Myc/Max",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 263,
+      "total": 263
+     },
+     "Kd": {
+      "returned": 5,
+      "total": 5
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4106127",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "c-Myc/c-Max",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 67,
+      "total": 67
+     },
+     "Kd": {
+      "returned": 1,
+      "total": 1
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    }
+   ],
+   "skipped_targets": [],
+   "attempts": {
+    "target_search(gene_symbol)": 1
+   },
+   "failed_calls": [],
+   "query_form_used": "gene_symbol",
+   "target_search_count": 3,
+   "target_search_total": 3,
+   "result": "ok",
+   "rows_trimmed_to_schema_fields": true,
+   "archive_file": "chembl-MAX.json"
+  },
+  {
+   "protein": "MDM2",
+   "targets": [
+    {
+     "target_chembl_id": "CHEMBL5023",
+     "target_type": "SINGLE PROTEIN",
+     "pref_name": "E3 ubiquitin-protein ligase Mdm2",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 1000,
+      "total": 13472
+     },
+     "Kd": {
+      "returned": 238,
+      "total": 238
+     },
+     "Ki": {
+      "returned": 849,
+      "total": 849
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL1907611",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Tumour suppressor p53/oncoprotein Mdm2",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 1000,
+      "total": 2644
+     },
+     "Kd": {
+      "returned": 7,
+      "total": 7
+     },
+     "Ki": {
+      "returned": 207,
+      "total": 207
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL3038493",
+     "target_type": "PROTEIN COMPLEX",
+     "pref_name": "Casein kinase I/MDM2",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 24,
+      "total": 24
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL3883306",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "E3 ubiquitin-protein ligase Mdm2/Cellular tumor antigen p53/Protein Mdm4",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 27,
+      "total": 27
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4106123",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "E3 ubiquitin-protein ligase Mdm2/Protein Mdm4",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 24,
+      "total": 24
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4523702",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Protein cereblon/E3 ubiquitin-protein ligase Mdm2",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 252,
+      "total": 252
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4523718",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "E3 ubiquitin-protein ligase Mdm2/CDK6",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 6,
+      "total": 6
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4523719",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "BRD4/E3 ubiquitin-protein ligase Mdm2",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 19,
+      "total": 19
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4523720",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "GSPT1/E3 ubiquitin-protein ligase Mdm2",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 1,
+      "total": 1
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4879538",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Protein cereblon/E3 ubiquitin-protein ligase Mdm2/Cellular tumor antigen p53",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 52,
+      "total": 52
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4888446",
+     "target_type": "PROTEIN COMPLEX",
+     "pref_name": "DNA damage-binding protein 1/Protein cereblon/E3 ubiquitin-protein ligase Mdm2",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 4,
+      "total": 4
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL5291692",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "von Hippel-Lindau disease tumor suppressor/E3 ubiquitin-protein ligase Mdm2",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 33,
+      "total": 33
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL5465251",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "E3 ubiquitin-protein ligase Mdm2/Histone deacetylase 3",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 20,
+      "total": 20
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL5465382",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "E3 ubiquitin-protein ligase Mdm2/Histone deacetylase 1",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 21,
+      "total": 21
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL5465383",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "E3 ubiquitin-protein ligase Mdm2/Histone deacetylase 2",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 20,
+      "total": 20
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL6193792",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "E3 ubiquitin-protein ligase Mdm2/Epidermal growth factor receptor",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 11,
+      "total": 11
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    }
+   ],
+   "skipped_targets": [],
+   "attempts": {
+    "target_search(gene_symbol)": 1
+   },
+   "failed_calls": [],
+   "query_form_used": "gene_symbol",
+   "target_search_count": 16,
+   "target_search_total": 16,
+   "result": "ok",
+   "rows_trimmed_to_schema_fields": true,
+   "archive_file": "chembl-MDM2.json"
+  },
+  {
+   "protein": "MYC",
+   "targets": [
+    {
+     "target_chembl_id": "CHEMBL1250348",
+     "target_type": "SINGLE PROTEIN",
+     "pref_name": "Myc proto-oncogene protein",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 1000,
+      "total": 1249
+     },
+     "Kd": {
+      "returned": 38,
+      "total": 38
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL3301395",
+     "target_type": "PROTEIN COMPLEX",
+     "pref_name": "c-Myc/Max",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 263,
+      "total": 263
+     },
+     "Kd": {
+      "returned": 5,
+      "total": 5
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4106127",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "c-Myc/c-Max",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 67,
+      "total": 67
+     },
+     "Kd": {
+      "returned": 1,
+      "total": 1
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4296141",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "von Hippel-Lindau disease tumor suppressor/Myc proto-oncogene protein",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 2,
+      "total": 2
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4888452",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "MAP2K3/Myc proto-oncogene protein",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 25,
+      "total": 25
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL5465202",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Protein cereblon/Myc proto-oncogene protein",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 2,
+      "total": 2
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL5465553",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "WDR5-MYC",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 67,
+      "total": 67
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 21,
+      "total": 21
+     }
+    }
+   ],
+   "skipped_targets": [],
+   "attempts": {
+    "target_search(gene_symbol)": 1
+   },
+   "failed_calls": [],
+   "query_form_used": "gene_symbol",
+   "target_search_count": 7,
+   "target_search_total": 7,
+   "result": "ok",
+   "rows_trimmed_to_schema_fields": true,
+   "archive_file": "chembl-MYC.json"
+  },
+  {
+   "protein": "N",
+   "targets": [],
+   "skipped_targets": [],
+   "attempts": {
+    "target_search(gene_symbol)": 1,
+    "target_search(target_name)": 1
+   },
+   "failed_calls": [],
+   "fallback_target_name": "SARS-CoV-2 nucleoprotein",
+   "query_form_used": "gene_symbol",
+   "target_search_count": 0,
+   "target_search_total": 0,
+   "result": "no_target_record",
+   "archive_file": "chembl-N.json"
+  },
+  {
+   "protein": "NS5A",
+   "targets": [],
+   "skipped_targets": [],
+   "attempts": {
+    "target_search(gene_symbol)": 1,
+    "target_search(target_name)": 1
+   },
+   "failed_calls": [],
+   "fallback_target_name": "HCV NS5A",
+   "query_form_used": "gene_symbol",
+   "target_search_count": 0,
+   "target_search_total": 0,
+   "result": "no_target_record",
+   "archive_file": "chembl-NS5A.json"
+  },
+  {
+   "protein": "NTAIL",
+   "targets": [],
+   "skipped_targets": [],
+   "attempts": {
+    "target_search(gene_symbol)": 1,
+    "target_search(target_name)": 1
+   },
+   "failed_calls": [],
+   "fallback_target_name": "measles virus nucleoprotein",
+   "query_form_used": "gene_symbol",
+   "target_search_count": 0,
+   "target_search_total": 0,
+   "result": "no_target_record",
+   "archive_file": "chembl-NTAIL.json"
+  },
+  {
+   "protein": "NUPR1",
+   "targets": [],
+   "skipped_targets": [],
+   "attempts": {
+    "target_search(gene_symbol)": 1,
+    "target_search(target_name)": 1
+   },
+   "failed_calls": [],
+   "fallback_target_name": "Nuclear protein 1",
+   "query_form_used": "gene_symbol",
+   "target_search_count": 0,
+   "target_search_total": 0,
+   "result": "no_target_record",
+   "archive_file": "chembl-NUPR1.json"
+  },
+  {
+   "protein": "PRNP",
+   "targets": [
+    {
+     "target_chembl_id": "CHEMBL4869",
+     "target_type": "SINGLE PROTEIN",
+     "pref_name": "Major prion protein",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 421,
+      "total": 421
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    }
+   ],
+   "skipped_targets": [],
+   "attempts": {
+    "target_search(gene_symbol)": 1
+   },
+   "failed_calls": [],
+   "query_form_used": "gene_symbol",
+   "target_search_count": 1,
+   "target_search_total": 1,
+   "result": "ok",
+   "rows_trimmed_to_schema_fields": true,
+   "archive_file": "chembl-PRNP.json"
+  },
+  {
+   "protein": "PTPN1",
+   "targets": [
+    {
+     "target_chembl_id": "CHEMBL335",
+     "target_type": "SINGLE PROTEIN",
+     "pref_name": "Tyrosine-protein phosphatase non-receptor type 1",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 1000,
+      "total": 9376
+     },
+     "Kd": {
+      "returned": 74,
+      "total": 74
+     },
+     "Ki": {
+      "returned": 1000,
+      "total": 1017
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL5465230",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "von Hippel-Lindau disease tumor suppressor/Tyrosine-protein phosphatase non-receptor type 1",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 4,
+      "total": 4
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL6066021",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Protein cereblon/Tyrosine-protein phosphatase non-receptor type 1",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 192,
+      "total": 192
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    }
+   ],
+   "skipped_targets": [],
+   "attempts": {
+    "target_search(gene_symbol)": 1
+   },
+   "failed_calls": [],
+   "query_form_used": "gene_symbol",
+   "target_search_count": 3,
+   "target_search_total": 3,
+   "result": "ok",
+   "rows_trimmed_to_schema_fields": true,
+   "archive_file": "chembl-PTPN1.json"
+  },
+  {
+   "protein": "TAT",
+   "targets": [
+    {
+     "target_chembl_id": "CHEMBL3043",
+     "target_type": "SINGLE PROTEIN",
+     "pref_name": "Tyrosine aminotransferase",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 14,
+      "total": 14
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    }
+   ],
+   "skipped_targets": [],
+   "attempts": {
+    "target_search(gene_symbol)": 1
+   },
+   "failed_calls": [],
+   "query_form_used": "gene_symbol",
+   "target_search_count": 1,
+   "target_search_total": 1,
+   "result": "ok",
+   "rows_trimmed_to_schema_fields": false,
+   "archive_file": "chembl-TAT.json"
+  },
+  {
+   "protein": "TP53",
+   "targets": [
+    {
+     "target_chembl_id": "CHEMBL4096",
+     "target_type": "SINGLE PROTEIN",
+     "pref_name": "Cellular tumor antigen p53",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 1000,
+      "total": 48601
+     },
+     "Kd": {
+      "returned": 36,
+      "total": 36
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL1907611",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Tumour suppressor p53/oncoprotein Mdm2",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 1000,
+      "total": 2644
+     },
+     "Kd": {
+      "returned": 7,
+      "total": 7
+     },
+     "Ki": {
+      "returned": 207,
+      "total": 207
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL2221344",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Tumour suppressor protein p53/Mdm4",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 169,
+      "total": 169
+     },
+     "Kd": {
+      "returned": 1,
+      "total": 1
+     },
+     "Ki": {
+      "returned": 48,
+      "total": 48
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL3301383",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "CREB-binding protein/p53",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 3,
+      "total": 3
+     },
+     "Kd": {
+      "returned": 2,
+      "total": 2
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL3883306",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "E3 ubiquitin-protein ligase Mdm2/Cellular tumor antigen p53/Protein Mdm4",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 27,
+      "total": 27
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL3885543",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Cellular tumor antigen p53/Death-associated protein kinase 1",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 10,
+      "total": 10
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL3885544",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Cellular tumor antigen p53/Peptidyl-prolyl cis-trans isomerase D",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 10,
+      "total": 10
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL3885545",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Cellular tumor antigen p53/Replication protein A 70 kDa DNA-binding subunit",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 1,
+      "total": 1
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4879538",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Protein cereblon/E3 ubiquitin-protein ligase Mdm2/Cellular tumor antigen p53",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 52,
+      "total": 52
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL6066147",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Bromodomain-containing protein 4/Cellular tumor antigen p53",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 5,
+      "total": 5
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL6066834",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "CREB-binding protein/Histone acetyltransferase p300/Cellular tumor antigen p53",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 50,
+      "total": 50
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    }
+   ],
+   "skipped_targets": [],
+   "attempts": {
+    "target_search(gene_symbol)": 1
+   },
+   "failed_calls": [],
+   "query_form_used": "gene_symbol",
+   "target_search_count": 11,
+   "target_search_total": 11,
+   "result": "ok",
+   "rows_trimmed_to_schema_fields": true,
+   "archive_file": "chembl-TP53.json"
+  },
+  {
+   "protein": "TREX1",
+   "targets": [],
+   "skipped_targets": [],
+   "attempts": {
+    "target_search(gene_symbol)": 1,
+    "target_search(target_name)": 1
+   },
+   "failed_calls": [],
+   "fallback_target_name": "Three prime repair exonuclease 1",
+   "query_form_used": "gene_symbol",
+   "target_search_count": 0,
+   "target_search_total": 0,
+   "result": "no_target_record",
+   "archive_file": "chembl-TREX1.json"
+  },
+  {
+   "protein": "ATXN1",
+   "targets": [
+    {
+     "target_chembl_id": "CHEMBL5725023",
+     "target_type": "SINGLE PROTEIN",
+     "pref_name": "Ataxin-10",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 10,
+      "total": 10
+     },
+     "Kd": {
+      "returned": 2,
+      "total": 2
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    }
+   ],
+   "skipped_targets": [],
+   "attempts": {
+    "target_search(gene_symbol)": 1,
+    "target_search(target_name)": 1
+   },
+   "failed_calls": [],
+   "fallback_target_name": "Ataxin-1",
+   "query_form_used": "target_name",
+   "target_search_count": 1,
+   "target_search_total": 1,
+   "result": "ok",
+   "rows_trimmed_to_schema_fields": false,
+   "archive_file": "chembl-ATXN1.json",
+   "note": "gene_symbol search returned count 0; the prescribed target_name fallback \"Ataxin-1\" matched CHEMBL5725023 \"Ataxin-10\" (ATXN10) by substring, not ATXN1. Queried and archived as returned, per the mechanical protocol; these rows are NOT ATXN1 data."
+  },
+  {
+   "protein": "HIF1A",
+   "targets": [
+    {
+     "target_chembl_id": "CHEMBL4261",
+     "target_type": "SINGLE PROTEIN",
+     "pref_name": "Hypoxia-inducible factor 1-alpha",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 1000,
+      "total": 6415
+     },
+     "Kd": {
+      "returned": 6,
+      "total": 6
+     },
+     "Ki": {
+      "returned": 12,
+      "total": 12
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL3885588",
+     "target_type": "PROTEIN COMPLEX",
+     "pref_name": "Histone acetyltransferase p300/Hypoxia-inducible factor 1-alpha",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 29,
+      "total": 29
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 1,
+      "total": 1
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4296108",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "HIF1A/p300/CREB-binding protein",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 14,
+      "total": 14
+     },
+     "Kd": {
+      "returned": 1,
+      "total": 1
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4296117",
+     "target_type": "PROTEIN COMPLEX",
+     "pref_name": "von Hippel-Lindau disease tumor suppressor/Elongin-C/Elongin-B/HIF1A",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 14,
+      "total": 14
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    }
+   ],
+   "skipped_targets": [
+    {
+     "target_chembl_id": "CHEMBL2221345",
+     "target_type": "PROTEIN FAMILY",
+     "pref_name": "Hypoxia inducible factors; HIF-1-alpha, HIF-2-alpha"
+    }
+   ],
+   "attempts": {
+    "target_search(gene_symbol)": 1
+   },
+   "failed_calls": [],
+   "query_form_used": "gene_symbol",
+   "target_search_count": 5,
+   "target_search_total": 5,
+   "result": "ok",
+   "rows_trimmed_to_schema_fields": true,
+   "archive_file": "chembl-HIF1A.json"
+  },
+  {
+   "protein": "NPM1",
+   "targets": [
+    {
+     "target_chembl_id": "CHEMBL5178",
+     "target_type": "SINGLE PROTEIN",
+     "pref_name": "Nucleophosmin",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 40,
+      "total": 40
+     },
+     "Kd": {
+      "returned": 2,
+      "total": 2
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4296165",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "Protein cereblon/ALK tyrosine kinase receptor/Nucleophosmin",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 84,
+      "total": 84
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    },
+    {
+     "target_chembl_id": "CHEMBL4748220",
+     "target_type": "PROTEIN-PROTEIN INTERACTION",
+     "pref_name": "von Hippel-Lindau disease tumor suppressor/ALK tyrosine kinase receptor/Nucleophosmin",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 21,
+      "total": 21
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    }
+   ],
+   "skipped_targets": [
+    {
+     "target_chembl_id": "CHEMBL2111387",
+     "target_type": "CHIMERIC PROTEIN",
+     "pref_name": "NPM/ALK (Nucleophosmin/ALK tyrosine kinase receptor)"
+    }
+   ],
+   "attempts": {
+    "target_search(gene_symbol)": 1
+   },
+   "failed_calls": [],
+   "query_form_used": "gene_symbol",
+   "target_search_count": 4,
+   "target_search_total": 4,
+   "result": "ok",
+   "rows_trimmed_to_schema_fields": false,
+   "archive_file": "chembl-NPM1.json"
+  },
+  {
+   "protein": "POU5F1",
+   "targets": [
+    {
+     "target_chembl_id": "CHEMBL3580526",
+     "target_type": "SINGLE PROTEIN",
+     "pref_name": "POU domain, class 5, transcription factor 1",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 111,
+      "total": 111
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    }
+   ],
+   "skipped_targets": [],
+   "attempts": {
+    "target_search(gene_symbol)": 1
+   },
+   "failed_calls": [],
+   "query_form_used": "gene_symbol",
+   "target_search_count": 1,
+   "target_search_total": 1,
+   "result": "ok",
+   "rows_trimmed_to_schema_fields": false,
+   "archive_file": "chembl-POU5F1.json"
+  },
+  {
+   "protein": "SOX2",
+   "targets": [],
+   "skipped_targets": [],
+   "attempts": {
+    "target_search(gene_symbol)": 1,
+    "target_search(target_name)": 1
+   },
+   "failed_calls": [],
+   "fallback_target_name": "Transcription factor SOX-2",
+   "query_form_used": "gene_symbol",
+   "target_search_count": 0,
+   "target_search_total": 0,
+   "result": "no_target_record",
+   "archive_file": "chembl-SOX2.json"
+  },
+  {
+   "protein": "SPP1",
+   "targets": [
+    {
+     "target_chembl_id": "CHEMBL1741309",
+     "target_type": "SINGLE PROTEIN",
+     "pref_name": "Osteopontin",
+     "attempts": {
+      "unfiltered": 1,
+      "Kd": 1,
+      "Ki": 1
+     },
+     "unfiltered": {
+      "returned": 0,
+      "total": 0
+     },
+     "Kd": {
+      "returned": 0,
+      "total": 0
+     },
+     "Ki": {
+      "returned": 0,
+      "total": 0
+     }
+    }
+   ],
+   "skipped_targets": [],
+   "attempts": {
+    "target_search(gene_symbol)": 1
+   },
+   "failed_calls": [],
+   "query_form_used": "gene_symbol",
+   "target_search_count": 1,
+   "target_search_total": 1,
+   "result": "ok",
+   "rows_trimmed_to_schema_fields": false,
+   "archive_file": "chembl-SPP1.json"
+  }
+ ]
+}

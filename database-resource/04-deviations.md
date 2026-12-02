@@ -147,6 +147,7 @@ and *is not there* are different findings, and I had quietly merged "the service
 | ~18:10 | ChEMBL connector, `target_search(MDM2)` | HTTP 500 from upstream |
 | ~18:15 | browser, `/chembl/api/data/status.json` | **500**; same host `/proteins/api/` **200** |
 | 19:59 | ChEMBL connector, `target_search(MDM2)` | HTTP 500 from upstream |
+| 23:02 | ChEMBL connector, `target_search(MDM2)` | **answered** — CHEMBL5023, count 1. Outage over; the remaining pull resumed at this point. |
 
 Recorded so that the length of the outage is in the resource rather than only in a chat. The
 28 unqueried proteins are waiting on this and on nothing else.
@@ -182,3 +183,36 @@ no construct. Disrupting a complex is not a measurement of binding to an isolate
 region, but the record does not say which species carries the site, so those stay in
 `no_structural_state_recorded` rather than being routed on an inference. 54 Nrf2 rows remain
 there for that reason.
+
+## 13. The same defect in the other query form: Ataxin-10 under Ataxin-1 — 2 December 2026
+
+The protocol's §4a prescribes a fallback: where `target_search(gene_symbol=…)` returns nothing,
+query `target_search(target_name=…)`. For ataxin-1 the gene symbol returned count 0, and the
+name fallback "Ataxin-1" **substring-matched Ataxin-10** — `CHEMBL5725023`, accession Q9UBB4 —
+whose 10 activity rows were archived under `ATXN1` exactly as the mechanical protocol requires.
+
+**The identity check of deviation 9 caught it with no new rule.** Q9UBB4 is not the accession
+UniProtKB gives for ATXN1, so all 10 rows are excluded as
+`target_record_is_not_the_queried_protein`, with the evidence column naming Ataxin-10.
+
+This is worth logging for a reason beyond the 10 rows: it means the wrong-protein failure has
+now been observed in **both** query forms the protocol offers — the gene symbol (serotonin
+transporter under HTT) and the name fallback (Ataxin-10 under Ataxin-1). A resource built on
+either form alone, without an accession check, would carry another protein's data under its own
+labels.
+
+## 14. `no_target_record` split from `no_activities` — 2 December 2026
+
+`out/chembl-arm-state.csv` first reported "the database answered and holds none" for two
+different situations: a search that returns count 0 on every query form, and a target record
+that exists and carries no activity. Those are different facts, and the resource's whole
+discipline is keeping such things apart. The state table now distinguishes them, and the final
+build has nine proteins in the first state and one — SPP1 — in the second.
+
+## 15. The arm finished; no state is left unqueried — 2 December 2026
+
+The 25 proteins outstanding when ChEMBL went down were pulled after it returned, in 258 calls
+with no failure. All 51 declared proteins have now been queried, so nothing remains in the
+`NOT PULLED` or `NOT READABLE` state and the claim in §1 of the results is made over the whole
+declared target set rather than part of it. The counts in `out/counts.json` are final for this
+target set; adding a protein to the set would mean a new deviation entry and a new pull.

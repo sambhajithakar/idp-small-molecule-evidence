@@ -465,7 +465,13 @@ def main():
             continue
         sym = pull.get("queried") or fn
         calls = pull.get("calls") or []
+        found_target = any(
+            (c.get("response") or {}).get("count", 0)
+            for c in calls
+            if isinstance(c.get("response"), dict)
+            and "target_search" in (c.get("tool") or ""))
         pulled[sym] = {
+            "found_a_target_record": found_target,
             "calls_answered": sum(1 for c in calls if not c.get("call_failed")
                                   and isinstance(c.get("response"), dict)),
             "calls_failed": sum(1 for c in calls if c.get("call_failed")),
@@ -481,10 +487,13 @@ def main():
             st = "rows returned"
         elif p_["calls_answered"] == 0:
             st = "NOT READABLE - every call failed at the server"
+        elif not p_["found_a_target_record"]:
+            st = "no_target_record - the search returned count 0 on every query form"
         else:
-            st = "no_activities - the database answered and holds none"
+            st = "no_activities - a target record exists and holds no activity"
         state_counts[st.split(" -")[0]] += 1
         state_rows.append({"protein_queried": sym, "state": st,
+                           "found_a_target_record": (p_ or {}).get("found_a_target_record", ""),
                            "calls_answered": (p_ or {}).get("calls_answered", 0),
                            "calls_failed": (p_ or {}).get("calls_failed", 0),
                            "activities_returned": (p_ or {}).get("activities_returned", 0)})

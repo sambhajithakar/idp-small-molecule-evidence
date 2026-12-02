@@ -1,37 +1,37 @@
 {
  "counts": {
-  "raw_files": 45,
+  "raw_files": 61,
   "manifest_files": 3,
   "target_identity_check_applied": true,
   "unparsable_files": 0,
-  "constant_rows_total": 12903,
-  "rows_Kd_or_Ki": 2355,
-  "rows_Kd_or_Ki_at_or_below_1uM": 1604,
+  "constant_rows_total": 30990,
+  "rows_Kd_or_Ki": 7901,
+  "rows_Kd_or_Ki_at_or_below_1uM": 4928,
   "by_database": {
    "BindingDB": 40,
-   "ChEMBL": 12863
+   "ChEMBL": 30950
   },
   "by_exclusion_reason": {
-   "no_structural_state_recorded": 597,
-   "aggregate_or_fibril_readout": 2643,
-   "cell_based_functional": 3904,
-   "not_a_binding_constant": 3681,
-   "ligand_not_small_molecule": 39,
-   "folded_domain_or_complex": 1034,
-   "target_record_is_not_the_queried_protein": 1005
+   "no_structural_state_recorded": 3577,
+   "aggregate_or_fibril_readout": 2657,
+   "cell_based_functional": 11637,
+   "not_a_binding_constant": 7697,
+   "folded_domain_or_complex": 3703,
+   "ligand_not_small_molecule": 704,
+   "target_record_is_not_the_queried_protein": 1015
   },
   "by_exclusion_reason_sub_uM": {
-   "no_structural_state_recorded": 263,
+   "no_structural_state_recorded": 1709,
    "aggregate_or_fibril_readout": 384,
-   "cell_based_functional": 13,
-   "target_record_is_not_the_queried_protein": 345,
-   "ligand_not_small_molecule": 14,
-   "folded_domain_or_complex": 585
+   "cell_based_functional": 703,
+   "folded_domain_or_complex": 1574,
+   "target_record_is_not_the_queried_protein": 346,
+   "ligand_not_small_molecule": 212
   },
-  "rows_with_any_reference_field": 12903,
+  "rows_with_any_reference_field": 30990,
   "rows_with_doi_or_pmid": 40,
-  "rows_with_only_internal_document_id": 12863,
-  "distinct_targets": 50,
+  "rows_with_only_internal_document_id": 30950,
+  "distinct_targets": 124,
   "bindingdb": {
    "accessions": 49,
    "affinity_records": 61219,
@@ -48,13 +48,12 @@
   },
   "chembl_arm_state": {
    "declared_proteins": 51,
-   "rows returned": 24,
-   "NOT PULLED": 19,
-   "NOT READABLE": 6,
-   "no_activities": 2
+   "rows returned": 41,
+   "no_target_record": 9,
+   "no_activities": 1
   },
-  "calls_truncated": 9,
-  "activities_reported_by_database": 296384
+  "calls_truncated": 22,
+  "activities_reported_by_database": 460249
  },
  "unparsable": [],
  "threshold_nM": 1000.0,
