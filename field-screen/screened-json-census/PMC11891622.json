@@ -1,0 +1,20 @@
+{
+ "file": "PMC11891622.txt",
+ "idp_claim": true,
+ "idp_protein": "SARS-CoV-2 nucleocapsid (N) protein IDRs, especially IDR2 (181-248) in the NTR (1-248) construct",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not reported",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Solution 1H-15N HSQC/BEST-TROSY titrations map a designed peptide-PNA (P-PNA) chimaera onto the basic finger of the NTD and the SR-rich and poly-L regions of IDR2, with per-residue Kd fits in the hundreds of micromolar. The ligand is a 17-unit peptide/PNA oligomer, not a drug-like small molecule, so ligand_is_small_molecule is false. No buffer or pH is printed in the main text (NMR details are in the Supporting Information)."
+}

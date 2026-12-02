@@ -1,0 +1,20 @@
+{
+ "file": "PMC12677841.txt",
+ "idp_claim": true,
+ "idp_protein": "MYC (bHLH-LZ/HLH region); Miz-1 MID2",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "MYC is explicitly described as disordered when not in complex, and binding to purified MYC369-454 is measured by BLI, but the ligands are Miz-1-derived stapled peptides (peptidomimetics), not small molecules. The only residue-level picture of the interface is an AlphaFold-Multimer prediction; the alanine scan mutates the peptide ligand, not the MYC target, so there are no site-directed mutants of the target protein."
+}

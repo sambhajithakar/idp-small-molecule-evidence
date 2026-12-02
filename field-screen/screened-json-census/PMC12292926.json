@@ -1,0 +1,20 @@
+{
+ "file": "PMC12292926.txt",
+ "idp_claim": true,
+ "idp_protein": "PELP1 (C-terminal IDR), rixosome scaffold",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "cellular",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "Loss of the VEI motif prevents the association of PELP1 and SENP3, while loss of the FVH motif did not prevent binding",
+ "notes": "PELP1's C-terminal region is explicitly described as an IDR, but every ligand here is a protein/peptide (SENP3, MDN1, histone octamer, SUMO); no small molecule is studied. Mutants (PELP1 F1112K, VEI/FVH deletions, SENP3 C532S/C532A) are read out by co-IP from human cells and by protease activity, not by binding of a compound."
+}

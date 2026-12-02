@@ -1,0 +1,20 @@
+{
+ "file": "PMC12947862.txt",
+ "idp_claim": true,
+ "idp_protein": "Androgen receptor activation domain (AR AD, intrinsically disordered N-terminal domain residues 1-558), interaction site in Tau-5* (residues 330-448, helices h2/h3)",
+ "small_molecule": "EPI-001",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": true,
+ "mutagenesis_readout": "binding",
+ "ph_control": "not reported",
+ "map_pH": "7.4",
+ "affinity_pH": "7.4",
+ "covalent": true,
+ "reactivity_matched_control": "not reported",
+ "decisive_quote": "a clear correlation between the aromatic and helical characters of the variants and the size of the CSPs caused by their interaction with EPI-001",
+ "notes": "All three criteria hold: the AR AD is explicitly an IDR, EPI-001 is a small molecule, and 2D 1H-15N CSPs (plus ligand 1H shifts, PRE and intact-MS covalent adduct at C404) map its site to helices h2/h3 of Tau-5*. Site-directed mutants at exactly those mapped residues (h2SA: Y393S/W397A/Y406S/H413A; h3A: W433A/H434A/F437A; A398P, L436P, G407A, AAA = G394A/S395A/G407A, noAro, C404Y) are read out on purified protein by NMR CSP titration with EPI-001 (counts as binding per the schema) and by covalent-adduct MS rates; no KD is reported for the mutants (MST was run only on 2Tau-5*, affinity stated to be millimolar). NMR and MST both in the final buffer at pH 7.4; EPI-001 added from a DMSO-d6 stock with DMSO-matched apo samples, but no buffer-matched ligand stock or pH-only titration is reported, and no reactivity-matched control compound is reported (reactivity differences were instead controlled by measuring Cys pKa values)."
+}

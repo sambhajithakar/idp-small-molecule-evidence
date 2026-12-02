@@ -1,0 +1,20 @@
+{
+ "file": "PMC8530845.txt",
+ "idp_claim": true,
+ "idp_protein": "",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Review of NMR methods for IDPs/IDRs (Dyson & Wright style). No small molecule, no ligand binding data of its own; discusses IDP complexes with peptides, chaperones and proteins only."
+}

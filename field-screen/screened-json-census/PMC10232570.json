@@ -1,0 +1,20 @@
+{
+ "file": "PMC10232570.txt",
+ "idp_claim": true,
+ "idp_protein": "hnRNP A18 (CIRBP), intrinsically disordered domain aa 90-172",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "NMR backbone/side-chain assignment note for hnRNP A18 (pH 5.2); the IDD is explicitly described as random coil. Previously reported small-molecule inhibitors are mentioned only as background motivation - no compound was added and no binding, map or mutant is reported here."
+}

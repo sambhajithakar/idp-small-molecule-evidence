@@ -1,0 +1,20 @@
+{
+ "file": "PMC12485789.txt",
+ "idp_claim": true,
+ "idp_protein": "human islet amyloid polypeptide (hIAPP/amylin), WT and S20G",
+ "small_molecule": "YX-I-1 and YX-A-1",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "computational-only",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "aggregation",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "which delays the aggregation of wild-type (WT) hIAPP but has no effect on the aggregation kinetics of the S20G variant",
+ "notes": "All new data here are REST2 all-atom MD simulations of monomeric hIAPP with YX-I-1/YX-A-1; simulated bound fractions and KD values are the only affinities the paper itself measures. NMR CSPs, nESI-MS and SPR for these ligands are reproduced from prior work (ref 20), so no residue-level map is generated in this paper. The S20G point variant is a natural variant studied in silico; the only mutant readouts printed are the previously reported aggregation kinetics and CSP magnitudes, never a mutant binding quantity measured here."
+}

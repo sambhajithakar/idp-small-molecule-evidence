@@ -1,0 +1,20 @@
+{
+ "file": "PMC3290704.txt",
+ "idp_claim": true,
+ "idp_protein": "p53 N-terminal transactivation domain subdomains AD1 (13-37) and AD2 (38-61)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "6.8",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "NMR methodology paper (SVD plus global fitting of HSQC titrations) on the two-site interaction of the disordered p53 AD1/AD2 subdomains with the CBP TAZ2 domain in 20 mM Tris-HCl pH 6.8. The ligands are peptides, not small molecules, so residue_map is scored false even though an NMR CSP map of the TAZ2 surface is reported. No mutagenesis."
+}

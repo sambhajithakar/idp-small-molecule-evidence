@@ -1,0 +1,20 @@
+{
+ "file": "PMC7948954.txt",
+ "idp_claim": true,
+ "idp_protein": "intrinsically disordered ligands of alpha-alpha-hub domains (Sin3 PAH, RCD1-RST, CBP-NCBD)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Review comparing alpha-alpha-hub domains and the intrinsically disordered short linear motifs that bind them. All ligands discussed are peptides/IDRs, not small molecules, and the affinities and structures cited are from the prior literature rather than new data."
+}

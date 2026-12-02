@@ -1,0 +1,20 @@
+{
+ "file": "PMC3437001.txt",
+ "idp_claim": true,
+ "idp_protein": "Kinesin tail domains (Kif5B, Kif10, KifC3) and kinesin non-motor regions generally",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Bioinformatics survey plus CD/HSQC showing kinesin tail domains are intrinsically disordered, validated by a microtubule pull-down. No drug-like small molecule is studied (paclitaxel appears only as a microtubule stabiliser), so there is no compound binding, no residue-level map and no site-directed mutagenesis; only N-/C-terminal truncation constructs."
+}

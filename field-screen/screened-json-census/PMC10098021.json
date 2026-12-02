@@ -1,0 +1,20 @@
+{
+ "file": "PMC10098021.txt",
+ "idp_claim": true,
+ "idp_protein": "PYM (Partner of Y14 and Mago), PYM 1-160",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not reported",
+ "map_pH": "6.0",
+ "affinity_pH": "6.0",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "The ligand is RNA (32mer SOLE RNA and other ss/dsRNAs), not a small molecule, so the paper fails the small-molecule criterion. Binding_evidence and residue_map are recorded for that RNA ligand (15N-HSQC CSP titration mapping residues 17-94). The only mutant made was in the RNA (MSL mutant), not in the protein."
+}

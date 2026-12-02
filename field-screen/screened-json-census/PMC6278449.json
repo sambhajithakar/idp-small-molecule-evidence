@@ -1,0 +1,20 @@
+{
+ "file": "PMC6278449.txt",
+ "idp_claim": true,
+ "idp_protein": "Lyn kinase N-terminal intrinsically disordered region (SH4 and Unique domains), isoforms LynA/LynB",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "binding",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "7.5",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "Figure 5a,b shows the CSP induced by the addition of the VSL12 peptide to LynA and LynB USH3.",
+ "notes": "NMR CSP and PRE study of the intramolecular fuzzy complex between Lyn's disordered Unique domain and its SH3 domain. The only exogenous ligand is the polyproline peptide VSL12, which the field definitions exclude from small molecules, and MTSL is a spin label, so no compound site is mapped. The C3S substitution (and its S3C reversion for spin labelling) are engineering changes, not probes of a compound site; the VSL12 CSP titration happens to be recorded on the C3S construct, which is why the readout is scored 'binding'."
+}

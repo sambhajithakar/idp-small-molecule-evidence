@@ -1,0 +1,20 @@
+{
+ "file": "PMC6082395.txt",
+ "idp_claim": true,
+ "idp_protein": "c-Myb transactivation domain (c-Myb TAD), an IDP",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "binding",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "6.8",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "ITC was performed on all the mutants.",
+ "notes": "Extensive point mutagenesis of the disordered c-Myb TAD (P289A, P316A, G311A, L300/S304/N307 to A/V/G/P, charge mutants) with CD and NMR helicity and ITC binding to the folded KIX domain. The binding partner is a protein, not a small molecule, so there is no compound site; the HSQC chemical-shift mapping is of KIX residues contacting c-Myb."
+}

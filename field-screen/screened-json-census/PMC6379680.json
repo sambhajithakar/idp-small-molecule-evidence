@@ -1,0 +1,20 @@
+{
+ "file": "PMC6379680.txt",
+ "idp_claim": true,
+ "idp_protein": "Leishmania eIF4E4 N-terminal extension",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "binding",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "In contrast, N143A had no effect on binding (Table 1), a result that is consistent with the structure-based prediction that N143 does not engage in strong interactions with PABP1.",
+ "notes": "Protein-protein/peptide study of the Leishmania eIF4E4-PABP1-eIF4G3 cap complex; the eIF4E4 N-terminal extension is called intrinsically disordered by HSQC. No small molecule is involved. Mutational analysis (E146A, N143A, 5xA) was done on synthetic FITC-labelled 14mer PAM2 peptides with KD values by microscale thermophoresis against PABP1(J), hence readout binding, but there is no compound site so mutagenesis_at_mapped_site is false."
+}

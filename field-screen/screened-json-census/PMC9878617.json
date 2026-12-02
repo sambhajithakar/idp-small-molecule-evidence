@@ -1,0 +1,20 @@
+{
+ "file": "PMC9878617.txt",
+ "idp_claim": true,
+ "idp_protein": "proNGF pro-peptide (intrinsically unstructured domain)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "7.2",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "ATP binding to recombinant human proNGF characterised by DSF, ITC (KD 39.7 uM, pH 7.2), STD-NMR, trNOESY, SAXS, HDX-MS and SPR. The ligand is ATP, a nucleotide/energy cofactor, which the field definition excludes from 'small molecule'. Mapping is peptide-level HDX protection (residues 32-87, 133-153, 194-205), not a residue-level map by CSP/PRE/MS-covalent/structure, and the authors state they cannot tell whether protection is direct ATP contact. No mutants."
+}

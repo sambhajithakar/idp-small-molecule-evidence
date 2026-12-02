@@ -1,0 +1,20 @@
+{
+ "file": "PMC6471803.txt",
+ "idp_claim": true,
+ "idp_protein": "alpha-synuclein, amyloid-beta, tau, prion protein, p53, c-Myc (review)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "This is a review article on IDPs as drug targets in neurodegeneration and cancer; it tabulates known IDP-directed compounds but reports no primary binding, mapping or mutagenesis data of its own, so there is no single compound or protein to score."
+}

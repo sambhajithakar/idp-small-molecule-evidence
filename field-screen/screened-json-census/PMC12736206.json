@@ -1,0 +1,20 @@
+{
+ "file": "PMC12736206.txt",
+ "idp_claim": true,
+ "idp_protein": "human tau (microtubule-associated protein tau, P10636); alpha-synuclein in comparison sections",
+ "small_molecule": "DrugBank hits (e.g. cinacalcet, bezafibrate, roflumilast) and COCONUT natural products (e.g. bryostatin-14, CNP0151916.0)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "computational-only",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Entirely in silico virtual screen of DrugBank and COCONUT against tau using the Informational Spectrum Method for Small Molecules, plus ADMET prediction and clustering. Tau and alpha-synuclein are explicitly treated as IDPs and sequence domains/hotspots are proposed, but the paper itself states the method predicts spectral compatibility rather than physical binding; no experimental binding data and no mutagenesis."
+}

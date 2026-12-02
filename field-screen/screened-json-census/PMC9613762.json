@@ -1,0 +1,20 @@
+{
+ "file": "PMC9613762.txt",
+ "idp_claim": true,
+ "idp_protein": "androgen receptor N-terminal transactivation domain, Tau-5 (Tau-5_R2_R3, residues L391-G446)",
+ "small_molecule": "EPI-002 (ralaniten), EPI-7170, Iodo-EPI-002, BADGE:2H2O",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "computational-only",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": true,
+ "reactivity_matched_control": "not reported",
+ "decisive_quote": "",
+ "notes": "All-atom REST2 MD simulations of EPI compounds binding the disordered AR Tau-5 region; simulated KD values (1.9-5.2 mM) and per-residue contact probabilities only. The NMR chemical shift perturbations and STD data it compares to are taken from earlier papers, so there is no experimental binding measurement or experimental residue map here. Marked covalent because the text states the chlorohydrin group 'has been shown to be weakly reactive with Tau-5', though the simulations are non-covalent; BADGE:2H2O is a reactivity-removed (not reactivity-matched) analogue. No mutants."
+}

@@ -1,0 +1,20 @@
+{
+ "file": "PMC13562789.txt",
+ "idp_claim": true,
+ "idp_protein": "UniProtKB-IDP dataset of intrinsically disordered proteins (no single named target)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "computational-only",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Purely computational deep-learning paper (MolDBG) for drug-target affinity, binding-site prediction and conditional molecule generation; it does describe IDPs as lacking stable 3D structure and benchmarks residue-level binding-site prediction on a UniProtKB-IDP set, but there is no named compound engaging a specific disordered region and no experimental binding, mapping or mutagenesis."
+}

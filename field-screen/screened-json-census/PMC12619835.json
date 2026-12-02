@@ -1,0 +1,20 @@
+{
+ "file": "PMC12619835.txt",
+ "idp_claim": false,
+ "idp_protein": "",
+ "small_molecule": "CB-6644",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "cellular-only",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "cellular",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "While the RUVBL2 mutation had no impact on KLF5 binding, the RUVBL1 mutation severely diminished its interaction with KLF5",
+ "notes": "KLF5 is described as highly disordered and its IDR2 (aa 92-182) mediates RUVBL1/2 binding, but the small molecule CB-6644 engages an allosteric pocket at the folded RUVBL1/RUVBL2 ATPase interface (cited from prior work), not a disordered region, so idp_claim is false for the compound's own target. No binding measurement on purified protein and no residue-level map of the CB-6644 site are reported here; mutants (RUVBL1 E303Q, RUVBL2 E300Q, resistance mutants RUVBL1 A62T and RUVBL2 delta-F109, KLF5 IDR2 deletion) are read out by co-IP, ChIP-seq, SLAM-seq and proliferation in cells."
+}

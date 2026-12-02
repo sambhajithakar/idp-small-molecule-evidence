@@ -1,0 +1,20 @@
+{
+ "file": "PMC11655355.txt",
+ "idp_claim": true,
+ "idp_protein": "ProTalpha/histone H1, PUMA BH3 (with MCL1), and the RCD1-RST complex partners",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "binding",
+ "ph_control": "reported",
+ "map_pH": "7.4 (ProTalpha:H1); 7.0 (MCL1:PUMA and RST complexes)",
+ "affinity_pH": "7.4 and 7.0",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "As PUMA tends to form homodimers in solution, we used the strictly monomeric M144I variant, which is a fully functional binding partner of MCL1[26].",
+ "notes": "Chirality study comparing l- and d-peptide binding to disordered partners by ITC, NMR CSP and smFRET. The ligands are peptides, not drug-like small molecules, so ligand_is_small_molecule is false. Variants used (PUMA M144I, ProTalpha E56C/D110C labelling sites) are construct engineering and the text does not place them inside the CSP-mapped set."
+}

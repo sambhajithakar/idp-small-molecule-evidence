@@ -1,0 +1,20 @@
+{
+ "file": "PMC12614354.txt",
+ "idp_claim": true,
+ "idp_protein": "ctRAGE (cytoplasmic tail of RAGE, residues 362-404)",
+ "small_molecule": "RAGE406R (and RAGE406S, RAGE229)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "cellular",
+ "ph_control": "not reported",
+ "map_pH": "6.5",
+ "affinity_pH": "7.0",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "The double mutant (bar three) demonstrated a significant decrease in migration relative to the WT-DIAPH1",
+ "notes": "ctRAGE is explicitly called an intrinsically disordered peptide; RAGE406R binds purified ctRAGE (tryptophan fluorescence quenching, Kd 0.3 nM, 10 mM phosphate pH 7.0) and is mapped onto ctRAGE residues by 1H-15N CSPs plus a solution NMR structure of the complex (PDB 9D36) in 20 mM potassium phosphate pH 6.5. The site-directed mutants made (DIAPH1 E1159A/E1160A, DIAPH1 delta-DAD) are in the partner protein DIAPH1, not at the ctRAGE residues the compound maps to, and are read out by smooth-muscle-cell migration in cells. No buffer-matched ligand stock or pH-only titration is reported."
+}

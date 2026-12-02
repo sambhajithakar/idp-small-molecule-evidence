@@ -1,0 +1,20 @@
+{
+ "file": "PMC10716049.txt",
+ "idp_claim": true,
+ "idp_protein": "androgen receptor activation domain (AR AD), Tau-5 subdomain; AR-V7",
+ "small_molecule": "EPI-001 / EPI-002 and the optimized analogs 1aa, 1ab, 1ba, 1bb, 1ac, 1ad, 1ae, 1af, 2aa, 3aa, 4aa",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": true,
+ "mutagenesis_readout": "aggregation",
+ "ph_control": "not reported",
+ "map_pH": "6.6",
+ "affinity_pH": "6.6 (NMR chemical-shift titration); 7.4 (condensate partition-coefficient measurement)",
+ "covalent": true,
+ "reactivity_matched_control": "not reported",
+ "decisive_quote": "We also studied its partitioning in the condensates formed by the 8YtoS mutant and obtained an approximately 40% lower partition coefficient (P^8YtoS^_EPI-001_ ≈ 32), indicating that the aromatic character of the AR AD liquid phase is a determinant of partitioning.",
+ "notes": "All three of small molecule, residue-level CSP map on the disordered Tau-5 region (15N shifts of Tau-5* per residue with EPI-001 or 1aa, plus REST2 contacts over residues 391-446) and mutants inside that mapped region (A398P, T435P in the Tau-5 proline mutant) hold, but no mutant was assayed for compound binding: the mutant readouts are cloud-point/phase-separation (Tc) and the EPI-001 partition coefficient in 8YtoS condensates, i.e. aggregation/phase-behaviour, plus cellular condensate, luciferase and translocation assays. Covalent scored true only because the Discussion states the compounds covalently modify AR AD cysteines; no reactivity-matched control compound is reported."
+}

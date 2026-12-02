@@ -1,0 +1,20 @@
+{
+ "file": "PMC11601358.txt",
+ "idp_claim": true,
+ "idp_protein": "androgen receptor transactivation domain / Tau-5 (R2-R3 region)",
+ "small_molecule": "EPI-002 and EPI-7170",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "computational-only",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": true,
+ "reactivity_matched_control": "not reported",
+ "decisive_quote": "",
+ "notes": "All-atom enhanced-sampling MD of AR Tau-5 R2-R3 covalently adducted at Cys404 with EPI-002/EPI-7170; the ligand is attached by construction rather than mapped experimentally, and no site-directed mutants or experimental binding measurements are reported."
+}

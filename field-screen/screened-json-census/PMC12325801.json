@@ -1,0 +1,20 @@
+{
+ "file": "PMC12325801.txt",
+ "idp_claim": true,
+ "idp_protein": "SON (nuclear speckle scaffold, IDR2)",
+ "small_molecule": "pyrvinium pamoate (PP)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "cellular-only",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "PP is a small molecule said to target the SON IDR, but the only direct engagement evidence is CETSA in MEFs; in vitro work on purified mCherry-SON IDR2 measures condensate surface tension/coalescence and optical-tweezer rupture, not a binding quantity. The paper explicitly argues against site-specific interaction, so there is no residue map. SON IDR1/IDR2 are separate expression fragments; no site-directed SON mutants are made (P23H RHO and P301S/V337M Tau are disease mutants of other proteins)."
+}

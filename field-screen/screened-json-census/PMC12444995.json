@@ -1,0 +1,20 @@
+{
+ "file": "PMC12444995.txt",
+ "idp_claim": true,
+ "idp_protein": "14-3-3 clients (ERa pT594, C-RAF pS259, FOXO1, SOS1, USP8) - disordered 14-3-3-binding domains",
+ "small_molecule": "compound 181, compound 41, compound 23 (covalent 14-3-3/client molecular glues); fusicoccin A",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "crystal",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": true,
+ "mutagenesis_readout": "labelling",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": true,
+ "reactivity_matched_control": "not reported",
+ "decisive_quote": "The first examples of tethering for 14-3-3/client interactions discovered cooperative fragments tethered either to the native or engineered cysteine residues near the FC-A binding site",
+ "notes": "Account/perspective summarising the authors' own 14-3-3 molecular-glue programme; the client 14-3-3-binding domains are explicitly called intrinsically disordered and ternary crystal structures map the glues onto both 14-3-3 and client residues (V595 of ERa, T260/V263/M265 of C-RAF). The only site-directed mutant of the target is an engineered cysteine (C42) at the compound site, used as a tethering handle and read out as covalent adduct formation on purified protein by intact-protein MS, so the readout is labelling rather than a mutant affinity. No mutants of the mapped client residues are reported. Borderline: this is a review-format Account of previously published work, and no pH or reactivity-matched control is printed."
+}

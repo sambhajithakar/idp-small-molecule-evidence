@@ -1,0 +1,20 @@
+{
+ "file": "PMC5533867.txt",
+ "idp_claim": true,
+ "idp_protein": "various (review; c-Myc, alpha-synuclein, amyloid-beta, p27, PTP1B C-terminus, EWS-FLI1, NUPR1)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Methods review of techniques for detecting small-molecule binding to disordered proteins. It discusses many compounds and published residue-level maps (e.g. 10058-F4/10074-G5 on c-Myc, spermine on alpha-synuclein by ECD-MS) but reports no experiments or mutants of its own, so all compound-specific fields are left false."
+}

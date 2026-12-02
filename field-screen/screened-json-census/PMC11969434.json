@@ -1,0 +1,20 @@
+{
+ "file": "PMC11969434.txt",
+ "idp_claim": true,
+ "idp_protein": "alpha-synuclein (monomeric, C-terminal region); glucocerebrosidase (GCase) as the second target",
+ "small_molecule": "iminosugar trihydroxypiperidines 1, 2 and 3 (compound 3 = 4-bromophenyl acetal)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "enzymatic-activity",
+ "ph_control": "not reported",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "The ex vivo assay demonstrated that 1 enhances the GCase activity to 80% and 72% respectively in fibroblasts with the N370S and L444P mutations (Table 1, Figures S8–S11).",
+ "notes": "2D HN HSQC and 13C-detected CON titrations localise iminosugars 1-3 to the C-terminal region of disordered alpha-synuclein, with the unsubstituted scaffold S1 as a negative control; no Kd is reported. Borderline on mutagenesis: the only mutants are the GCase point mutations N370S and L444P, which are patient-derived cell lines rather than site-directed mutants made here, they are in the second (folded, enzymatic) target, and the readout is lysate GCase activity, not binding."
+}

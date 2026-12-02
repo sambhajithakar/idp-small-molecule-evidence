@@ -1,0 +1,20 @@
+{
+ "file": "PMC3905885.txt",
+ "idp_claim": true,
+ "idp_protein": "Sgs1 N-terminal intrinsically disordered region (residues 1-125)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "cellular",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "Cells expressing the mutant helicases were plated on media containing 100 mM of the DNA-damaging agent HU (Figure 4).",
+ "notes": "NMR (HSQC, NHNOE, CA secondary shifts, pH 6.8) shows the disordered Sgs1 N-terminus has two transient alpha-helices; rationally designed proline mutants (D25P, V29P, F30P, I33P, L9P, H13P, K17P) are scored by hydroxyurea hypersensitivity and gross-chromosomal-rearrangement rate in yeast plus GST pull-down of Top3/Rmi1 from yeast extract. No drug-like small-molecule ligand of Sgs1 (hydroxyurea is a DNA-damaging agent applied to cells), so no compound site and no map."
+}

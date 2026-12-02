@@ -1,0 +1,20 @@
+{
+ "file": "PMC8179352.txt",
+ "idp_claim": true,
+ "idp_protein": "p53 transactivation domain 1 (TAD1)",
+ "small_molecule": "PKUMDL-RH-1047 and PKUMDL-RH-1050",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "reported",
+ "map_pH": "6.3",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Virtual screen then SPR on immobilized biotinylated p53 TAD1 peptide gives KD 13.8 uM (1047) and 8.9 uM (1050); 2D 1H-1H TOCSY CSPs localise binding to W23, a residue-level map by NMR CSP. No site-directed mutant exists: the specificity control is a sequence-shuffled TAD1 peptide, not a point mutant or deletion, so mutagenesis_present is false. ph_control scored reported because the methods state the ligand-containing NMR samples were in the identical 5 mM Na phosphate pH 6.3 / 200 mM NaCl / 5% DMSO-d6 buffer, though no explicit pH check is described."
+}

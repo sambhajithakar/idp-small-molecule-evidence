@@ -1,0 +1,20 @@
+{
+ "file": "PMC10367563.txt",
+ "idp_claim": true,
+ "idp_protein": "",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Review of undruggable cancer targets (KRAS, p53, MYC, STAT3, AR-V7, EWS-FLI1, PTPs) and of PROTAC/molecular-glue/PPI strategies; it calls MYC and EWS-FLI1 intrinsically disordered but reports no primary experiment, no compound of its own, no residue map and no mutant."
+}

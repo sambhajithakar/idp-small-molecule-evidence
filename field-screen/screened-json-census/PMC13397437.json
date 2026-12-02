@@ -1,0 +1,20 @@
+{
+ "file": "PMC13397437.txt",
+ "idp_claim": false,
+ "idp_protein": "",
+ "small_molecule": "CS-1-103 (ER TRACER); CS-1-175 (AR TRACER); KCC-07 / KC-007 MBD2 recruiter",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "TRACER heterobifunctional molecules recruit MBD2/NuRD to ER and AR loci. The paper mentions that AR-V7 'has been challenging to target directly due to its high intrinsic disorder', but the molecules engage folded domains (ER, the AR ligand-binding domain via RU59063, and the assembled NuRD complex), not a disordered region, so idp_claim is scored false for the region actually targeted. Binding shown by affinity-selection MS on purified MBD2/HDAC1/MT1A complex and NMR (no binding to isolated MBD2 MBD); no residue-level map, no site-directed mutants (only shRNA knockdown)."
+}

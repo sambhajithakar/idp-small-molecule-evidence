@@ -1,0 +1,20 @@
+{
+ "file": "PMC12463676.txt",
+ "idp_claim": true,
+ "idp_protein": "FUS, TDP-43, SFPQ, SRSF1 (IDR-containing stress granule proteins)",
+ "small_molecule": "lipoamide (and lipoic acid, dihydrolipoamide, analogs)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "cellular-only",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "aggregation",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "Both lipoamide and lipoic acid reduced FUS-G156E–GFP condensate hardening and fiber formation",
+ "notes": "Lipoamide is a small molecule acting on IDR-rich stress granule proteins, but the paper explicitly reports that ITC detected no FUS-lipoamide interaction and 1H-15N NMR showed only extremely weak shifts; the positive engagement evidence is cellular thermal proteome profiling, so cellular-only. No residue-level map. Mutants used are ALS disease mutants (FUS G156E, P525L) plus a 12-lysine-substituted FUS made for cross-linking MS; readouts are condensate hardening/fibre formation, cross-link intensity and cellular localisation, never a mutant binding affinity."
+}

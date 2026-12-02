@@ -1,0 +1,20 @@
+{
+ "file": "PMC4062594.txt",
+ "idp_claim": true,
+ "idp_protein": "PTP1B C-terminal segment (residues ~300-393/405), described as intrinsically disordered",
+ "small_molecule": "MSI-1436 (Trodusquemine), an aminosterol natural product",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": true,
+ "mutagenesis_readout": "enzymatic-activity",
+ "ph_control": "not reported",
+ "map_pH": "6.8",
+ "affinity_pH": "7.0",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "The inhibition constants were k_i_ 0.8 μM for PTP1B_1-405_ and 10 μM, 15 μM and 18 μM for V370P, S372P and R373P, respectively.",
+ "notes": "2D [1H,15N] TROSY CSP mapping on purified PTP1B_1-393_ (NMR buffer 50 mM HEPES pH 6.8) localises MSI-1436 to Arg371, Arg373, Val375 in helix alpha9' plus Leu299, His310, Ile311, Val334, Ser393; binding is also quantified by ITC (pH 7.0), [3H]-MSI-1436 direct binding and FRET (Kd 0.8 uM). Point mutants V370P, S372P and R373P lie in/at the mapped alpha9' residues (R373P exactly at a mapped residue), but every mutant readout is an inhibition constant from the DiFMUP phosphatase assay (plus cell migration for the L192A/S372P double mutant), so the readout is enzymatic-activity, not a binding quantity for the mutant. No buffer-matched ligand stock or pH-only titration is described."
+}

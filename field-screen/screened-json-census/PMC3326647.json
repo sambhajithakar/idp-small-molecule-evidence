@@ -1,0 +1,20 @@
+{
+ "file": "PMC3326647.txt",
+ "idp_claim": true,
+ "idp_protein": "EWS-FLI1",
+ "small_molecule": "YK-4-279 ((S)- and (R)-enantiomers)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Enantiomer-resolution study of YK-4-279 against EWS-FLI1, which the paper calls an intrinsically disordered protein. No direct compound-binding measurement is made here: the purified-protein assay is an ELISA of EWS-FLI1/RHA complex disruption, and the KD is only cited to earlier work (ref 14); the rest is co-IP, reporter, qRT-PCR, viability, caspase and PK. The paper states the full-length EWS-FLI1 structure 'still eludes us due to its intrinsic disorder', so no residue-level map and no mutants. Borderline: binding_evidence could be argued as biochemical-on-purified-protein, but nothing in the listed biophysical quantities is measured for the compound."
+}

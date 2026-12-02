@@ -1,0 +1,20 @@
+{
+ "file": "PMC11785235.txt",
+ "idp_claim": true,
+ "idp_protein": "alpha-synuclein (C-terminal fragment, residues 121-140)",
+ "small_molecule": "Fasudil, Ligand 47, Ligand 23",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "computational-only",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Methods paper benchmarking two ensemble-docking protocols (AutoDock Vina and DiffDock) on an MD ensemble of the alpha-synuclein C-terminal fragment against three ligands. All NMR affinities and binding modes it compares against are taken from earlier publications; no new experiment and no mutants here."
+}

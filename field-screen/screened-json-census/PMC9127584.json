@@ -1,0 +1,20 @@
+{
+ "file": "PMC9127584.txt",
+ "idp_claim": true,
+ "idp_protein": "AtDREB2A and ANAC013 transcription factors (disordered activation domains)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "7.0",
+ "affinity_pH": "7.4",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Structural/thermodynamic study of three alpha-alpha-hub domains binding disordered transcription-factor peptides (DREB2A 243-272, ANAC013 254-274) by NMR, ITC, SAXS and CD. The ligands are peptides, not small molecules; no compound and no mutants in this work."
+}

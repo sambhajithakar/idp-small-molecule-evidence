@@ -1,0 +1,20 @@
+{
+ "file": "PMC9745137.txt",
+ "idp_claim": true,
+ "idp_protein": "YAP/TAZ",
+ "small_molecule": "JM7",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "cellular-only",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "cellular",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "JM7 caused a dose-dependent decrease in Fluc expression induced by YAP 5SA",
+ "notes": "YAP/TAZ are called intrinsically disordered, but the compound JM7 was virtually screened against, and acts on, the folded TEAD palmitate pocket; direct engagement shown only by CETSA in cells. Site-directed mutants used are the phospho-site mutants YAP5SA and TAZ S89A, read out by luciferase reporter in cells, and the binding pose is a docking prediction (Ser345, Tyr426), not a measured residue map."
+}

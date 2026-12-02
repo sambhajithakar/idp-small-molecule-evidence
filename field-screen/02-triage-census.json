@@ -1,0 +1,2537 @@
+[
+ {
+  "file": "PMC10034788.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 78422,
+  "title": "1 Introduction"
+ },
+ {
+  "file": "PMC10044511.txt",
+  "verdict": "drop:no_small_molecule_term",
+  "hits": {
+   "disorder": true,
+   "ligand": false,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 40868,
+  "title": "INTRODUCTION"
+ },
+ {
+  "file": "PMC10074477.txt",
+  "verdict": "drop:no_disorder_term",
+  "hits": {
+   "disorder": false,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 50616,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC10098021.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 37464,
+  "title": "1 Introduction"
+ },
+ {
+  "file": "PMC10143822.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 39513,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC10214524.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 32377,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC10232570.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 11490,
+  "title": "Biological Context"
+ },
+ {
+  "file": "PMC10260020.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 83925,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC10338336.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 67305,
+  "title": "Main"
+ },
+ {
+  "file": "PMC10367563.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 68194,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC10465944.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 47036,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC10524369.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 41665,
+  "title": "Introduction to biomolecular condensation and phase separation"
+ },
+ {
+  "file": "PMC10529599.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 35911,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC10666024.txt",
+  "verdict": "drop:no_small_molecule_term",
+  "hits": {
+   "disorder": true,
+   "ligand": false,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 48253,
+  "title": "Intrinsically disordered regions (IDRs) are highly abundant in eukaryotic transcription factors (1, 2) where they perform a critical role in chromatin binding, "
+ },
+ {
+  "file": "PMC10716049.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 110814,
+  "title": "Main"
+ },
+ {
+  "file": "PMC10843765.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 128073,
+  "title": "INTRODUCTION"
+ },
+ {
+  "file": "PMC10873377.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 42636,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC11005368.txt",
+  "verdict": "drop:no_small_molecule_term",
+  "hits": {
+   "disorder": true,
+   "ligand": false,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 31833,
+  "title": "INTRODUCTION"
+ },
+ {
+  "file": "PMC11108026.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 58027,
+  "title": "I. Introduction"
+ },
+ {
+  "file": "PMC11169622.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 33156,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC11185609.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 30078,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC11364166.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 21159,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC11444995.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 69941,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC11601358.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 71097,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC11655355.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 49223,
+  "title": "Main"
+ },
+ {
+  "file": "PMC11669093.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 49590,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC11683595.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 28387,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC11785235.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 55787,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC11891622.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 17892,
+  "title": "SARS\u2010CoV\u20102 has attracted biomedical research, and its proteins have been largely scrutinized to find ways to interfere with its replication machinery. Among the"
+ },
+ {
+  "file": "PMC11957785.txt",
+  "verdict": "drop:no_disorder_term",
+  "hits": {
+   "disorder": false,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 36207,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC11969434.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 16692,
+  "title": "Neurodegenerative disorders (NDs) represent one of the biggest challenges to public health nowadays due to the progressive aging of populations, in particular i"
+ },
+ {
+  "file": "PMC11989790.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 49654,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC11991696.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 37322,
+  "title": "T cell dysfunction and current strategies to overcome it"
+ },
+ {
+  "file": "PMC12113662.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 52805,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC12199303.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 79247,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC12220979.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 49318,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC12262816.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 35282,
+  "title": "Introduction:"
+ },
+ {
+  "file": "PMC12276989.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 46810,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC12292926.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 99053,
+  "title": "INTRODUCTION"
+ },
+ {
+  "file": "PMC12324506.txt",
+  "verdict": "drop:no_disorder_term",
+  "hits": {
+   "disorder": false,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 52599,
+  "title": "INTRODUCTION"
+ },
+ {
+  "file": "PMC12325801.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 105875,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC12401543.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 48775,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC12444995.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 39096,
+  "title": "Key References"
+ },
+ {
+  "file": "PMC12463676.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 99915,
+  "title": "Main"
+ },
+ {
+  "file": "PMC12464979.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 50120,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC12480659.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 89955,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC12485789.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 62744,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC12590954.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 91837,
+  "title": "Highlights"
+ },
+ {
+  "file": "PMC12611475.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 45221,
+  "title": "INTRODUCTION"
+ },
+ {
+  "file": "PMC12614354.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 81763,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC12619835.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 95017,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC12669191.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 27872,
+  "title": "1 Introduction"
+ },
+ {
+  "file": "PMC12677841.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 23293,
+  "title": "1 Introduction"
+ },
+ {
+  "file": "PMC12700530.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 77420,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC12703734.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 45195,
+  "title": "1 Introduction"
+ },
+ {
+  "file": "PMC12736206.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 29774,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC12802895.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 54967,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC12867982.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 29541,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC12871587.txt",
+  "verdict": "drop:no_small_molecule_term",
+  "hits": {
+   "disorder": true,
+   "ligand": false,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 64218,
+  "title": "1.1 Introduction"
+ },
+ {
+  "file": "PMC12875023.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 41298,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC12903857.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 59078,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC12928042.txt",
+  "verdict": "drop:no_small_molecule_term",
+  "hits": {
+   "disorder": true,
+   "ligand": false,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 59094,
+  "title": "1 INTRODUCTION"
+ },
+ {
+  "file": "PMC12936163.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 72529,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC12947862.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 86137,
+  "title": "INTRODUCTION"
+ },
+ {
+  "file": "PMC12948214.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 76033,
+  "title": "1 Introduction"
+ },
+ {
+  "file": "PMC12982892.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 72282,
+  "title": "Introduction:"
+ },
+ {
+  "file": "PMC13012868.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 38623,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC13029781.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 90498,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC13121470.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 78393,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC13157644.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 43267,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC13162204.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 58923,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC13270163.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 39653,
+  "title": "Neuroblastoma"
+ },
+ {
+  "file": "PMC13282225.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 167647,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC13290376.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 36892,
+  "title": "Significance"
+ },
+ {
+  "file": "PMC13330781.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 22935,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC13397437.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 35213,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC13430956.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 88836,
+  "title": "INTRODUCTION"
+ },
+ {
+  "file": "PMC13474152.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 41647,
+  "title": "Protein\u2013protein interactions"
+ },
+ {
+  "file": "PMC13503744.txt",
+  "verdict": "drop:no_small_molecule_term",
+  "hits": {
+   "disorder": true,
+   "ligand": false,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 26530,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC13529360.txt",
+  "verdict": "drop:no_small_molecule_term",
+  "hits": {
+   "disorder": true,
+   "ligand": false,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 36315,
+  "title": "1 Introduction"
+ },
+ {
+  "file": "PMC13562789.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 63099,
+  "title": "1 Introduction"
+ },
+ {
+  "file": "PMC13570852.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 152339,
+  "title": "Key Points"
+ },
+ {
+  "file": "PMC13708652.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 152016,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC13736603.txt",
+  "verdict": "drop:no_disorder_term",
+  "hits": {
+   "disorder": false,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 33826,
+  "title": "1 Introduction"
+ },
+ {
+  "file": "PMC13753514.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 47661,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC13801359.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 53700,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC2823710.txt",
+  "verdict": "drop:no_disorder_term",
+  "hits": {
+   "disorder": false,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 25212,
+  "title": "Background"
+ },
+ {
+  "file": "PMC2918680.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 19989,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC3116186.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 27760,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC3124363.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 49175,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC3227566.txt",
+  "verdict": "drop:no_disorder_term",
+  "hits": {
+   "disorder": false,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 50422,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC3290704.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 55104,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC3326647.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 33350,
+  "title": "INTRODUCTION"
+ },
+ {
+  "file": "PMC3437001.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 34350,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC3441455.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 35388,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC3525530.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 38266,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC3546398.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 37707,
+  "title": "INTRODUCTION"
+ },
+ {
+  "file": "PMC3647075.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 33602,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC3905885.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 45217,
+  "title": "INTRODUCTION"
+ },
+ {
+  "file": "PMC3925190.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 51043,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC3985426.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 48745,
+  "title": "1 Introduction"
+ },
+ {
+  "file": "PMC4062594.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 58996,
+  "title": "INTRODUCTION"
+ },
+ {
+  "file": "PMC4064358.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 28676,
+  "title": "Parkinson's Disease (PD) is one of the most common neurodegenerative diseases that affect the 1\u20132% of the population after 65 years. Motor disorders that charac"
+ },
+ {
+  "file": "PMC4086653.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 45601,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC4309841.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 26537,
+  "title": "1 Introduction"
+ },
+ {
+  "file": "PMC4426065.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 34001,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC4638115.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 16606,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC4683166.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 55942,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC4773988.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 38410,
+  "title": "Discovered in the 1990s, intrinsically disordered proteins (IDPs) abolished the dogma that a folded three-dimensional structure is necessary for the biological "
+ },
+ {
+  "file": "PMC4878775.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 33072,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC4891198.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 37516,
+  "title": "INTRODUCTION"
+ },
+ {
+  "file": "PMC4976804.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 55640,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC5008648.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 22164,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC5016563.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 78993,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC5210525.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 28780,
+  "title": "INTRODUCTION"
+ },
+ {
+  "file": "PMC5321513.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 48941,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC5400505.txt",
+  "verdict": "drop:no_disorder_term",
+  "hits": {
+   "disorder": false,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 50332,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC5424786.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 42894,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC5467178.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 20657,
+  "title": "Intrinsically disordered proteins (IDPs) or intrinsically disordered regions of proteins (IDRs) lack a well-defined three-dimensional fold and exist as ensemble"
+ },
+ {
+  "file": "PMC5533867.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 58301,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC5742078.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 24502,
+  "title": "Clinical significance - The awesome power of NMR"
+ },
+ {
+  "file": "PMC5877529.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 41370,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC5962290.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 41296,
+  "title": "INTRODUCTION"
+ },
+ {
+  "file": "PMC5986830.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 28510,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC6007232.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 44350,
+  "title": "Introductory biochemistry courses teach that a given protein sequence typically folds into one lowest-energy three-dimensional structure. This paradigm is attri"
+ },
+ {
+  "file": "PMC6082395.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 41127,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC6118894.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 27462,
+  "title": "INTRODUCTION"
+ },
+ {
+  "file": "PMC6181577.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 61151,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC6278449.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 27097,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC6329781.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 44447,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC6337544.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 145300,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC6345686.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 32494,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC6368365.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 61644,
+  "title": "INTRODUCTION"
+ },
+ {
+  "file": "PMC6379680.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 48514,
+  "title": "INTRODUCTION"
+ },
+ {
+  "file": "PMC6471803.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 66913,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC6523529.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 57716,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC6728177.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 93324,
+  "title": "INTRODUCTION"
+ },
+ {
+  "file": "PMC6861283.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 48164,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC6867884.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 39634,
+  "title": "INTRODUCTION"
+ },
+ {
+  "file": "PMC6925403.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 13487,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC6928225.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 36804,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC6928721.txt",
+  "verdict": "drop:no_disorder_term",
+  "hits": {
+   "disorder": false,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 21518,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC6983430.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 50643,
+  "title": "Human diseases are often caused by malfunctioning proteins with diverse functions, and yet only a small set of them can be drugged or targeted with a small mole"
+ },
+ {
+  "file": "PMC7021323.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 35180,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC7111336.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 59887,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC7116509.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 46278,
+  "title": "1 Introduction"
+ },
+ {
+  "file": "PMC7277182.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 31985,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC7308724.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 55355,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC7416781.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 57498,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC7619205.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 52742,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC7649839.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 28839,
+  "title": "Cellular regulation relies upon a large battery of transcription factors (TFs)[1] and their DNA interactions. Despite widespread medicinal, pharmacological, and"
+ },
+ {
+  "file": "PMC7671692.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 72979,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC7673680.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 72105,
+  "title": "INTRODUCTION"
+ },
+ {
+  "file": "PMC7711055.txt",
+  "verdict": "drop:no_disorder_term",
+  "hits": {
+   "disorder": false,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 16309,
+  "title": "Biological context"
+ },
+ {
+  "file": "PMC7854864.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 98379,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC7856395.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 58507,
+  "title": "1 Introduction"
+ },
+ {
+  "file": "PMC7891853.txt",
+  "verdict": "drop:no_disorder_term",
+  "hits": {
+   "disorder": false,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 32540,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC7948954.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 57969,
+  "title": "Fast and efficient regulation of complex cellular signaling pathways is mediated by highly connected protein nodes called hubs (1, 2, 3, 4, 5). These hub protei"
+ },
+ {
+  "file": "PMC7956452.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 28113,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC7966663.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 52183,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC8067799.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 28605,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC8172051.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 44106,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC8179352.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 42633,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC8216277.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 41537,
+  "title": "INTRODUCTION"
+ },
+ {
+  "file": "PMC8457220.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 57320,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC8458463.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 72169,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC8530845.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 28535,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC8533202.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 49809,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC8574963.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 35338,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC8604960.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 31398,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC8664846.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 27795,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC8693730.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 35364,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC8728163.txt",
+  "verdict": "drop:no_small_molecule_term",
+  "hits": {
+   "disorder": true,
+   "ligand": false,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 29065,
+  "title": "INTRODUCTION"
+ },
+ {
+  "file": "PMC8776815.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 33693,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC8820243.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": true
+  },
+  "chars": 58416,
+  "title": "More than 15 years ago, James E. Darnell authored a Review in this journal titled \u2018Transcription factors as targets for cancer therapy\u2019 with a summary that pres"
+ },
+ {
+  "file": "PMC8870054.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 31263,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC8885677.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 50793,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC8968852.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 41029,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC9065629.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 65850,
+  "title": "In normal cells, protein\u2013protein interactions (PPIs) play a crucial role in normal cellular functioning via regulating various biological processes; one of many"
+ },
+ {
+  "file": "PMC9127584.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 62905,
+  "title": "Signaling pathways, implicated in diverse biological processes such as stress responses and development, culminate in regulation of gene expression. For this, i"
+ },
+ {
+  "file": "PMC9152297.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 39522,
+  "title": "Background"
+ },
+ {
+  "file": "PMC9267131.txt",
+  "verdict": "drop:no_small_molecule_term",
+  "hits": {
+   "disorder": true,
+   "ligand": false,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 35370,
+  "title": "INTRODUCTION"
+ },
+ {
+  "file": "PMC9293343.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 45792,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC9356043.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 50837,
+  "title": "1 Introduction"
+ },
+ {
+  "file": "PMC9381419.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 29260,
+  "title": "IDPs are integral in signaling and transcription pathways and are often found as protein scaffolds.[1] These functions require versatile binding to multiple par"
+ },
+ {
+  "file": "PMC9382113.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 44032,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC9442638.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 29632,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC9562599.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 83025,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC9613762.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 83013,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC9745137.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 44182,
+  "title": "Introduction"
+ },
+ {
+  "file": "PMC9815099.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 27719,
+  "title": "1. Introduction"
+ },
+ {
+  "file": "PMC9825541.txt",
+  "verdict": "drop:no_interaction_measurement_term",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": false,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 28573,
+  "title": "INTRODUCTION"
+ },
+ {
+  "file": "PMC9878617.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 39103,
+  "title": "1 INTRODUCTION"
+ },
+ {
+  "file": "PMC9910435.txt",
+  "verdict": "pass:mutagenesis_candidate",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": true,
+   "review_title": false
+  },
+  "chars": 58719,
+  "title": "The human proteome consists of ~20,000 unmodified proteins, of which only 10 to 15% are pharmacologically targetable (1, 2). Some of the limitations that preclu"
+ },
+ {
+  "file": "PMC9956190.txt",
+  "verdict": "pass:no_mutagenesis_language",
+  "hits": {
+   "disorder": true,
+   "ligand": true,
+   "interaction": true,
+   "mutagenesis": false,
+   "review_title": false
+  },
+  "chars": 89261,
+  "title": "1. Introduction"
+ }
+]

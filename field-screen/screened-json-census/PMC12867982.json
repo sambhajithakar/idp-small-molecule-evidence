@@ -1,0 +1,20 @@
+{
+ "file": "PMC12867982.txt",
+ "idp_claim": true,
+ "idp_protein": "MDM2 N-terminal 'lid' intrinsically disordered region (residues ~6-25)",
+ "small_molecule": "AM-7209 (Nutlin-3a as non-ordering control)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": true,
+ "mutagenesis_readout": "binding",
+ "ph_control": "not reported",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "reveals that the affinity of AM-7209 for I19G is decreased by 1000-fold compared to WT",
+ "notes": "All three criteria hold: the MDM2 lid is explicitly an IDR, AM-7209 is a small molecule, 1H-15N HSQC titration maps large CSPs plus HetNOE and secondary-shift changes onto lid residues 12-25 (consistent with the 4WT2 structure), and site-directed lid mutants at those same mapped residues (I19G, T16G, V14G, Q18G, E23G, T16G:I19G, E23R:R97E) are read out by ITC KD on purified protein, with I19G losing 1000-fold affinity. No buffer pH, buffer-matched ligand stock or pH-only titration is printed anywhere in the text."
+}

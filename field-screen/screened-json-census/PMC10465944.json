@@ -1,0 +1,20 @@
+{
+ "file": "PMC10465944.txt",
+ "idp_claim": false,
+ "idp_protein": "",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "other",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "function",
+ "ph_control": "not reported",
+ "map_pH": "5.9",
+ "affinity_pH": "7.0",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "As an additional check of correct ligand assignments, we used 1D NMR to demonstrate that the variant Z*(C34A, H39A), missing the cysteine and histidine not involved in ligation, retains the ability to fold with Zn^2+^",
+ "notes": "idp_claim scored false: the paper's conclusion is the opposite - the Z* domain of ZNF750 is a genuine, stably folded CCHC zinc finger (Tm > 80 C, S2 > 0.7), and it argues against the AlphaFold-based inference of intrinsic disorder. The ligand is the Zn2+ ion, not a small molecule. Residue-level map = the solution NMR structure identifying ligands C27, C30, H43, C49; the only mutant, Z*(C34A,H39A), is deliberately at residues NOT in the metal site, and its readout is 1D-NMR folding (no binding quantity), so it is scored function."
+}

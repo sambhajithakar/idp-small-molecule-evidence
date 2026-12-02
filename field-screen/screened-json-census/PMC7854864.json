@@ -1,0 +1,20 @@
+{
+ "file": "PMC7854864.txt",
+ "idp_claim": true,
+ "idp_protein": "c-MYC (N-terminal transactivation region containing C171)",
+ "small_molecule": "EN4",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "MS-covalent",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": true,
+ "mutagenesis_readout": "labelling",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": true,
+ "reactivity_matched_control": "not reported",
+ "decisive_quote": "Further confirming interaction of these compounds with C171, EN4-alkyne-2 labeling was not observed with pure human MYC cysteine 171-to-tyrosine mutant (C171Y) mutant protein compared to wild-type MYC (Fig. 2f).",
+ "notes": "Covalent cysteine-reactive ligand EN4; LC-MS/MS on pure human MYC identifies the single labelling site as C171, stated to lie in a predicted intrinsically disordered region. The C171Y mutant is exactly at the mapped residue and loses probe labelling on purified protein (labelling, not a measured Kd); C171Y also attenuates EN4 inhibition of MYC/MAX DNA binding in vitro and of the luciferase reporter in cells. No explicitly reactivity-matched control compound is described, though 18 analogs and proteome-wide isoTOP-ABPP selectivity are reported."
+}

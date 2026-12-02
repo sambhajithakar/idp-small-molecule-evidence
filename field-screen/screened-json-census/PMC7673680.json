@@ -1,0 +1,20 @@
+{
+ "file": "PMC7673680.txt",
+ "idp_claim": true,
+ "idp_protein": "amyloid-beta 42 (Aβ42) monomer",
+ "small_molecule": "10074-G5",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "7.50",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "BLI (Kd 6 uM) and a dot-blot equilibrium fit (Kd 7 uM) give biophysical binding of 10074-G5 to monomeric Aβ42. Borderline on residue_map: 2D HN-BEST-CON NMR gives residue-resolved solvent-exchange changes, but the paper states minimal chemical shift perturbations and that the compound 'does not bind to a single binding site', with per-residue interaction energies coming only from metadynamic metainference simulation, so no residue-level map of the compound's site is scored. MALDI-MS showed no mass increase, i.e. non-covalent. No mutants at all."
+}

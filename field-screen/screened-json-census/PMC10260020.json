@@ -1,0 +1,20 @@
+{
+ "file": "PMC10260020.txt",
+ "idp_claim": true,
+ "idp_protein": "prolactin receptor intracellular domain (PRLR-ICD), LID1 / intracellular juxtamembrane region",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": true,
+ "mutagenesis_readout": "binding",
+ "ph_control": "not reported",
+ "map_pH": "7.3",
+ "affinity_pH": "7.3",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "Decreased peak intensities were observed for all variants in the region of G236–D295, where the changes were largest for the φ4G mutant and K4G, and similar to WT, while smaller effects were seen for the GAG and the K4E variants, suggesting weaker affinities.",
+ "notes": "The ligand is the membrane phosphoinositide C8-PI(4,5)P2, a lipid rather than a drug-like small molecule, so the paper fails the small-molecule criterion. Otherwise the chain holds: NMR CSP/intensity mapping of the PI(4,5)P2 site to K235-C242 and K235-S290, and GAG/K4G/K4E/phi4G variants of purified ICD_K235-G313 titrated with C8-PI(4,5)P2 by HSQC (a binding readout on purified protein); cellular STAT5 phosphorylation was also measured but is not counted as binding."
+}

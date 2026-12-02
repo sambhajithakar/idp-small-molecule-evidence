@@ -1,0 +1,20 @@
+{
+ "file": "PMC6337544.txt",
+ "idp_claim": true,
+ "idp_protein": "Myc (c-Myc) / Myc-Max",
+ "small_molecule": "reviewed Myc-Max inhibitors (10058-F4, 10074-G5, 10074-A4, KJ-Pyr-9, Mycro3, sAJM589, MYCMI-6, JKY-2-169, VPC-70063 analogs) and G-quadruplex stabilizers",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "computational-only",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": false,
+ "decisive_quote": "",
+ "notes": "Secondary/review article on targeting Myc, an intrinsically disordered transcription factor, with small molecules. All residue-level binding sites (e.g. Myc 402-412 for 10058-F4, Myc 363-381 for 10074-G5) and all point mutations (Leu404Pro, Gln407Lys, Arg367Gly, etc.) with their fluorescence-polarization binding readouts are recounted from cited primary literature, not measured here; residue_map and mutagenesis_present therefore scored false for this paper's own data. The authors' own contributions are computational (docking/virtual screening of VPC-70063 analogs, partly 'unpublished data') plus QED drug-likeness calculations, hence binding_evidence 'computational-only'. No experimental binding assay performed in this paper."
+}

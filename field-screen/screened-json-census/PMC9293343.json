@@ -1,0 +1,20 @@
+{
+ "file": "PMC9293343.txt",
+ "idp_claim": true,
+ "idp_protein": "NRF2 (Neh1 domain construct Neh1-dLZIP, residues 445-523)",
+ "small_molecule": "compound 2, 2-((3-bromo-[1,1'-biphenyl]-4-yl)oxy)acetic acid (and analogues 1, 3, 5, 6, 9)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not reported",
+ "map_pH": "6.5",
+ "affinity_pH": "6.5",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "NMR fragment screen on NRF2 Neh1; HSQC titration gives KD 1.7 mM and maps compound 2 to N482, R499, D500 and R503, used as HADDOCK restraints. Borderline for the screen's intent: the paper states NRF2 is 'predicted to be largely an intrinsically disordered protein' but the compound binds the folded four-helix Neh1 domain (the explicit exception to that disorder), with the basic region beyond G505 unstructured. Ligand stocks were in DMSO-d6 with no buffer-matched control described; small shifts of an unassigned C-terminal residue were attributed to pH/ionic-strength changes. No mutants."
+}

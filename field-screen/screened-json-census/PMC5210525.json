@@ -1,0 +1,20 @@
+{
+ "file": "PMC5210525.txt",
+ "idp_claim": true,
+ "idp_protein": "various (FuzDB database of fuzzy complexes)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Database paper describing FuzDB, a curated resource of fuzzy protein-protein complexes involving disordered regions. No small molecule, no binding experiments and no mutagenesis of its own; site-directed mutagenesis is only mentioned as a type of curated evidence."
+}

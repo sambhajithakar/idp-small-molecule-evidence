@@ -1,0 +1,20 @@
+{
+ "file": "PMC4976804.txt",
+ "idp_claim": true,
+ "idp_protein": "Tau (MAPT), full-length hTau2N4Rwt",
+ "small_molecule": "ID220149, ID220218, ID220255 (plus 70 resynthesised library hits)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "aggregation",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "7.4",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "A number of the synthesized hits were able to inhibit fibril formation of Tau^4RD^ΔK280 (example illustrated by electron microscopy in Fig. S2), Tau^3RD^ and hTau^2N4R^wt.",
+ "notes": "High-throughput chemical-microarray SPR imaging finds small-molecule binders of monomeric disordered Tau, but the paper states explicitly that the binding locations are unknown ('may be binding to distinct locations and regions of Tau'), so there is no residue-level map. The only mutant construct is the single-residue deletion Tau4RD-deltaK280, read out by Thioflavin-S aggregation in vitro and in N2a cells, not by binding."
+}

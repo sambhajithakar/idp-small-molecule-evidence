@@ -1,0 +1,20 @@
+{
+ "file": "PMC7966663.txt",
+ "idp_claim": true,
+ "idp_protein": "NCS-1 C-terminal disordered tail",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "binding",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "Under steady-state conditions, we find that PIK1_121-172_ bound immobilized FL NCS-1 and Δ180 with slightly different affinities at 25 °C with K_d_-values of 130 ± 21 nM (FL) and 364 ± 40 nM (Δ180), respectively (Fig. 7a,b).",
+ "notes": "NCS-1 with a disordered C-terminal tail; 11 truncations plus substitutions and tail swaps characterised by HSQC CSP and SPR. The binding partner is a 52-residue PIK1 peptide, not a small molecule, so there is no compound site; mutagenesis_readout is scored binding because mutant KD values were measured on purified protein by SPR, but mutagenesis_at_mapped_site is false since no compound was mapped."
+}

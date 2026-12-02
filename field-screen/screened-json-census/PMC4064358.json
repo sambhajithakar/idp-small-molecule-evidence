@@ -1,0 +1,20 @@
+{
+ "file": "PMC4064358.txt",
+ "idp_claim": true,
+ "idp_protein": "alpha-Synuclein (AS)",
+ "small_molecule": "Dopamine (DA)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "5.5",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "AFM nanografting of purified recombinant AS on ultraflat gold gives apparent dopamine Kd values from topographic height and roughness Langmuir fits (1.7 +/- 1.0 uM and 1.4 +/- 1.6 uM, DA buffer pH 5.5) and from an mAb displacement assay (3.9 +/- 1.6 uM); scored biophysical as a measurement on purified protein although AFM topography is not one of the methods listed in the field definition. The 125-YEMPS-129 DA site is taken from prior literature and from the authors' theoretical modelling, not mapped here, so residue_map is false. The only protein engineering is an added N-terminal di-cysteine grafting tag, which is not a site-directed point mutant, alanine substitution or internal deletion, so mutagenesis_present is false."
+}

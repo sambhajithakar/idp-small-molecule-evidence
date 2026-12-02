@@ -1,0 +1,20 @@
+{
+ "file": "PMC8216277.txt",
+ "idp_claim": true,
+ "idp_protein": "U1 snRNP tails (Sm B-D3, U1-A and U1-C C-terminal regions)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Reconstitution of U1 snRNP for solution NMR, showing its tails are intrinsically disordered within the particle and mapping interaction with the splicing factor PTBP1 and RNA. Small-molecule splicing modifiers are only cited from the authors' earlier work (ref 17); no compound is studied here and no mutants are made."
+}

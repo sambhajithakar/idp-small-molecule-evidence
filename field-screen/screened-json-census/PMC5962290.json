@@ -1,0 +1,20 @@
+{
+ "file": "PMC5962290.txt",
+ "idp_claim": true,
+ "idp_protein": "p27Kip1 (p27-D2 sub-domain of the kinase inhibitory domain)",
+ "small_molecule": "SJ403 (SJ572403)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": true,
+ "mutagenesis_readout": "none",
+ "ph_control": "not reported",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "NMR 1HN relaxation-dispersion and SAXS study of how SJ403 reshapes the conformational landscape of disordered p27-D2; the compound's site is stated at residue level ('binds specifically to aromatic residues', 'predominately interacts with W60 and W76'), but that map and the earlier mutant-binding work are attributed to the companion reference 32 rather than measured here. The W60A, W76A and Y88A mutants made in this paper are read out only by apo-state R_ex relaxation dispersion and SAXS radius of gyration; no binding quantity for any mutant with SJ403 is measured here, hence readout 'none' and an empty quote."
+}

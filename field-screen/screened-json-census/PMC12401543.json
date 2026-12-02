@@ -1,0 +1,20 @@
+{
+ "file": "PMC12401543.txt",
+ "idp_claim": false,
+ "idp_protein": "",
+ "small_molecule": "Apcin (benchmark only)",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "The paper notes that APC/C degrons sit in substrate IDRs and that Cdc20 has flanking IDRs, but the targeted site is the folded Cdc20 WD40 domain, not a disordered region. The designed ligands are D-box peptides with unnatural amino acids (peptidomimetics); the small molecule Apcin appears only as a benchmark (SPR KD 420 nM) with no structure or residue map of its own site. Mutations are in the peptides and in mNeon-D-box reporter constructs, not site-directed mutants of Cdc20."
+}

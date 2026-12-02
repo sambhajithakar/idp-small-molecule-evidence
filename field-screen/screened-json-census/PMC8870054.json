@@ -1,0 +1,20 @@
+{
+ "file": "PMC8870054.txt",
+ "idp_claim": true,
+ "idp_protein": "c-Src SH4-unique region / Src N-terminal regulatory element (SNRE)",
+ "small_molecule": "eltrombopag, terbinafine, conivaptan, manidipine, C-DIM12, OSI-420, flavoxate (plus GW4064, gossypol, 1,8-anthraquinone as non-binders)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not reported",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "FRET biosensor (CLOBY) screen of 1669 FDA-approved/anticancer compounds against the intrinsically disordered Src unique domain, with HSQC chemical shift perturbations on the isolated SNRE mapping six hits to residues 26-30 and 46-49 of the unique domain and flavoxate to the SH3 RT loop. No Kd was measured and no mutants were made here (the unique-domain mutations are cited to earlier work). NMR section gives no pH; ligands were added from DMSO stocks with no buffer-matched control stated."
+}

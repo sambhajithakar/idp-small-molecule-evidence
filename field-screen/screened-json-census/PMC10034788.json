@@ -1,0 +1,20 @@
+{
+ "file": "PMC10034788.txt",
+ "idp_claim": true,
+ "idp_protein": "",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Narrative review of experimental and computational approaches to drugging IDPs (cMyc-Max, p27KID, AR-NTD, PTP1B, NUPR1, Abeta). It describes many targets as intrinsically disordered but reports no primary data and no single target compound of its own; all measurements, maps and mutants cited belong to the primary literature, so every evidence field is scored none/false."
+}

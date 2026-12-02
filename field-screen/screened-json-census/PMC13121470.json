@@ -1,0 +1,20 @@
+{
+ "file": "PMC13121470.txt",
+ "idp_claim": true,
+ "idp_protein": "Androgen receptor N-terminal transactivation domain (AR-TAD/AF-1)",
+ "small_molecule": "BU3-12 (EPI-7170); BU170; BU130; ralaniten/EPI-002",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "MS-covalent",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "7.4",
+ "affinity_pH": "7.4",
+ "covalent": true,
+ "reactivity_matched_control": "not reported",
+ "decisive_quote": "",
+ "notes": "ARTADI small molecules bind purified AR101-485 (disordered AR-TAD) with MST and SPR; LC-MS/MS localized covalent modification by BU3-12 and BU170 to Cys129, giving a residue-level map. No site-directed mutants of AR were made anywhere in the paper, so no mutagenesis at the mapped site; only a DMSO control, no reactivity-matched control compound."
+}

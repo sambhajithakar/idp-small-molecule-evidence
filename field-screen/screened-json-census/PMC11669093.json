@@ -1,0 +1,20 @@
+{
+ "file": "PMC11669093.txt",
+ "idp_claim": true,
+ "idp_protein": "alpha-synuclein C-terminal intrinsically disordered region (monomer and fibril)",
+ "small_molecule": "Givinostat (GS) and its derivative GSD-16-24",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": true,
+ "mutagenesis_readout": "binding",
+ "ph_control": "not reported",
+ "map_pH": "7.0",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "No significant interaction signals were detected between GSD-16-24 andα-syn monomer, α-syn_1–100_ PFF (deletion of the C-terminal 101–140 aa), LAG3 D1, or vRAGE (Figure 4b, Figure S6).",
+ "notes": "ELISA HTS then ITC (GS KD 11.58 uM, GSD-16-24 KD 3.48 uM to alpha-syn PFF) plus solution 1H-15N HSQC titration giving residue-level CSD>0.015 ppm and I/I0 drops across the C-terminal IDR (E114, N122, E126, M127, E130, A140 etc.), and INEPT ssNMR on fibrils. Borderline on mutagenesis: the only sequence perturbation is the alpha-syn_1-100 truncation (deletion of the mapped 101-140 region), not a point mutant or internal deletion, but it is assayed for compound binding by ITC on purified protein. NMR buffer pH 7.0; ITC in PBS with no pH printed and no buffer-matched DMSO/pH control described."
+}

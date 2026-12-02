@@ -1,0 +1,20 @@
+{
+ "file": "PMC3985426.txt",
+ "idp_claim": true,
+ "idp_protein": "Osteopontin (OPN); also BASP1, MAP1B, Tcf4 as IDP examples",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Perspective/methods review on NMR (and EPR) tools for IDPs, with some of the authors' own unpublished data. The only ligand studied is heparin, a highly sulfated glycosaminoglycan rather than a drug-like small molecule, so ligand_is_small_molecule and residue_map are false even though heparin-induced chemical shift changes, PREs, 15N relaxation and ITC on OPN are described. Site-directed Cys mutants of OPN (C54, C108, C188, C247 and double mutants) exist but only as spin-label attachment points chosen in low-compactness regions away from the heparin site, read out by PRE/DEER, so no listed mutagenesis readout applies."
+}

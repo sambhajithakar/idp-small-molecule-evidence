@@ -1,0 +1,20 @@
+{
+ "file": "PMC5986830.txt",
+ "idp_claim": true,
+ "idp_protein": "Src N-terminal disordered region (case study); flexible/disordered proteins generally",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Software paper describing Farseer-NMR for analysing multivariable NMR peaklists; the ligand titration data shown are a synthetic test set. The delta-PRE case study on disordered Src with four aromatic point mutations is summarised from a cited earlier paper, so no mutagenesis or compound binding is reported here."
+}

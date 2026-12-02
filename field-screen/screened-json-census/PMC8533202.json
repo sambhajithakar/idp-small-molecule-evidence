@@ -1,0 +1,20 @@
+{
+ "file": "PMC8533202.txt",
+ "idp_claim": true,
+ "idp_protein": "NUPR1",
+ "small_molecule": "ZZW-115-derived compounds (ZZW-129, ZZW-130, ZZW-131, ZZW-132, ZZW-142, ZZW-143, ZZW-144, ZZW-145, ZZW-148; parent ZZW-115/trifluoperazine)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "7.0",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "NUPR1 described as a totally unstructured IDP; ITC Kd values (1.6-20 uM) at pH 7.0 for nine analogues. The only residue-level information (hot spots around Ala33 and Thr68) comes from docking/MD here, with earlier NMR and mutational studies only cited to other papers, so no residue map and no mutagenesis in this work."
+}

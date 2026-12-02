@@ -1,0 +1,20 @@
+{
+ "file": "PMC13708652.txt",
+ "idp_claim": false,
+ "idp_protein": "",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Explicitly a narrative review of AI/computational approaches to 'undruggable' oncology targets (KRAS, p53, MYC, SHP2), with a section on MYC as an intrinsically disordered target. It reports no experiment of its own: no compound characterised here, no binding measurement, no residue map, no mutagenesis."
+}

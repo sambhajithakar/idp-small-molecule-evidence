@@ -1,0 +1,20 @@
+{
+ "file": "PMC7671692.txt",
+ "idp_claim": true,
+ "idp_protein": "SON and SRRM2",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "cellular",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "This experiment shows that SC35 mAb indeed recognizes SRRM2 on immunoblots (Figure 2C, lane 2).",
+ "notes": "Cell-biology study showing SON and SRRM2 are the scaffolds of nuclear speckles; both are described as largely disordered. No compound engages the disordered region - the only small molecule used is dTAG-7, a degrader acting through an engineered FKBP12(F36V) tag. The 11 CRISPaint SRRM2 truncations are read out by immunoblot/imaging of cell lines, i.e. cellular, and are unrelated to any ligand site."
+}

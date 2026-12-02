@@ -1,0 +1,20 @@
+{
+ "file": "PMC8458463.txt",
+ "idp_claim": true,
+ "idp_protein": "KLF4 N-terminal intrinsically disordered region (residues 1-417)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "aggregation",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "The double mutant domain (DBD^E476D/R501A^) shows decreased LLPS compared to wild type for all three of the tested DNAs (Fig. 5d).",
+ "notes": "KLF4 forms liquid-like condensates with DNA; the N-terminal region is called intrinsically disordered but is shown dispensable for condensation. The only ligand is DNA, so no small molecule. Mutants (R501A, E476D/R501A) and IDR/DBD deletions are read out as in vitro LLPS phase diagrams and cellular puncta, scored as aggregation (condensation); a crystal structure of the folded DBD with DNA exists but is not a compound complex."
+}

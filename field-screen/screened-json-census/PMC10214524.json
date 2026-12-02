@@ -1,0 +1,20 @@
+{
+ "file": "PMC10214524.txt",
+ "idp_claim": true,
+ "idp_protein": "14-3-3 client proteins (ERalpha, FOXO1, C-RAF, USP8, SOS1) - 14-3-3 binds phosphosites in their intrinsically disordered regions",
+ "small_molecule": "disulfide fragments 1-8 (e.g. compounds 1, 2, 5, 7)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "crystal",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": true,
+ "reactivity_matched_control": "not reported",
+ "decisive_quote": "",
+ "notes": "Disulfide tethering of fragments to the native C38 of folded 14-3-3sigma, with co-crystal structures of fragment plus client phosphopeptide; the disorder claim is about the full-length clients' regions, while the compounds are mapped on 14-3-3sigma and short phosphopeptide mimetics. No site-directed mutant was made here (the N42C mutant cited is prior work; alternative cysteine mutations are only proposed), so mutagenesis fields are false/none."
+}

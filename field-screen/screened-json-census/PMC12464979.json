@@ -1,0 +1,20 @@
+{
+ "file": "PMC12464979.txt",
+ "idp_claim": false,
+ "idp_protein": "",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": true,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "mRNA-display discovery of macrocyclic peptides against the SNCA 5' UTR iron-responsive element. The target is a structured RNA, not a disordered protein region; alpha-synuclein is called intrinsically disordered only in passing as the protein the mRNA encodes. The ligands are cyclized peptides (some with a fluorosulfonate covalent warhead), not small molecules, and the only mutant used is a base-paired RNA control."
+}

@@ -1,0 +1,20 @@
+{
+ "file": "PMC13157644.txt",
+ "idp_claim": true,
+ "idp_protein": "MYC",
+ "small_molecule": "KL2-236 (spirocyclic oxindole sulfinyl aziridine); KL4-219A",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "MS-covalent",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": true,
+ "mutagenesis_readout": "cellular",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": true,
+ "reactivity_matched_control": "reported",
+ "decisive_quote": "Disappointingly, KL2-236 still degraded MYC C203A to the same extent as the wild-type protein in HEK293T cells (Figure 4c–4d).",
+ "notes": "KL2-236 covalently labels purified MYC/MAX (gel-based ABPP, dose-responsive, stereoselective) and MS of pure-protein digests localized the only modification to C203, a residue the paper describes as in a disordered region. C203A, E202A, D205A and double mutants were made, i.e. at the mapped residue, but every mutant readout is FLAG-MYC degradation by Western blot in HEK293T cells, not a binding measurement on purified mutant protein. Diastereomer KL4-019 with matched cysteine/GSH reactivity serves as a reactivity-matched control."
+}

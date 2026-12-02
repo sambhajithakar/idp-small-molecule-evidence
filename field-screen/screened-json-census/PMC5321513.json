@@ -1,0 +1,20 @@
+{
+ "file": "PMC5321513.txt",
+ "idp_claim": true,
+ "idp_protein": "HSPB6/HSP20 N-terminal domain (intrinsically disordered region); 14-3-3 partner",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "7.6",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Crystal/SAXS structure of the 14-3-3sigma/phospho-HSPB6 complex, where the disordered HSPB6 NTD becomes partly ordered. The ligands studied are phosphopeptides and the partner protein, not a small molecule; 'druggable pockets' are only a computational PockDrug prediction. The alanine-cluster mutants Clu1 (K159-K160-E161) and Clu3 (E75-E76-K77) of 14-3-3sigma were made purely as surface-entropy-reduction aids to crystallisation and were given no binding or functional readout."
+}

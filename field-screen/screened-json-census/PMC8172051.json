@@ -1,0 +1,20 @@
+{
+ "file": "PMC8172051.txt",
+ "idp_claim": true,
+ "idp_protein": "CXCR1 N-terminal region",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "computational-only",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Atomistic and coarse-grain simulation study of IL8 binding the intrinsically disordered N-terminal region of CXCR1. The ligand is a chemokine protein, not a small molecule, all binding data are simulations, and the NMR chemical shift perturbations compared against are taken from earlier published work. No mutants."
+}

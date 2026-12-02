@@ -1,0 +1,20 @@
+{
+ "file": "PMC5467178.txt",
+ "idp_claim": true,
+ "idp_protein": "p53 transactivation domain and MLL transactivation domain (IDRs)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "binding",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "6.8 for p53:MDM2; 7.4 for MLL:KIX",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "Accordingly, mutation of L8 to Ala decreased the affinity for KIX approximately 53-fold (Table 1, Figure 4, and Figure S3A).",
+ "notes": "Kinetic/thermodynamic study of helix-flanking prolines in the disordered p53 and MLL transactivation domains binding the folded partner proteins MDM2 and CBP KIX. No small molecule is involved, so there is no compound site to map; the point mutants (P27A, P9A, P9/21A, L8A) are read out by Kd and stopped-flow kon/koff on purified protein."
+}

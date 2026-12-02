@@ -1,0 +1,20 @@
+{
+ "file": "PMC12936163.txt",
+ "idp_claim": false,
+ "idp_protein": "N-Myc N-terminal transactivation domain (MB0/MBI, residues 1-100), an IDP; the small molecule AurkinA instead binds the folded Aurora A kinase domain N-lobe",
+ "small_molecule": "AurkinA (AurA Y-pocket inhibitor, used only as a BLI competitor)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "binding",
+ "ph_control": "reported",
+ "map_pH": "not printed",
+ "affinity_pH": "7.5",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "the inhibitor AurkinA, designed to disrupt TPX2 binding by blocking the hydrophobic Y-pocket, also competes efficiently with N-Myc binding to AurA",
+ "notes": "Study of the IDP N-Myc_1-69_/1-100 binding the folded Aurora A kinase domain: ITC, SEC-MALS, SAXS, HDX-MS, nanoDSF, BLI, and 1H-15N HSQC titration mapping CSPs/line broadening onto N-Myc residues 18-38 (MB0), 48-55 (MBI) and 76-89. The only small molecule in the paper is AurkinA, which binds the folded AurA N-lobe Y-pocket (site taken from the prior structure 5DT4, not mapped here) and is used purely as a BLI competitor against N-Myc; no residue-level map of a compound's site on a disordered region. Alanine mutants in N-Myc (F21A, F28A:Y29A, F35A:Y36A:F37A, W50A, F53A) are read out by ITC KD on purified protein, but they sit at the AurA protein-binding residues, not at a compound-mapped site. NMR buffer pH 6.5; ITC and BLI buffers pH 7.5."
+}

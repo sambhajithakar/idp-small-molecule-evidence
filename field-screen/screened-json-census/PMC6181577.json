@@ -1,0 +1,20 @@
+{
+ "file": "PMC6181577.txt",
+ "idp_claim": true,
+ "idp_protein": "Ubiquilin-2 (UBQLN2), low-complexity intrinsically disordered regions (STI1-II, Pxx)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "aggregation",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "6.8",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "UBQLN2 ∆UBA did not phase separate under these conditions, but did so at significantly higher salt and protein concentrations.",
+ "notes": "UBQLN2 liquid-liquid phase separation is eliminated by ubiquitin/polyubiquitin, which are proteins, not small molecules (1,6-hexanediol is mentioned only as 'data not shown'). The CSP map is of ubiquitin binding the folded UBA domain. The target-protein changes are internal deletions (delta-UBA, delta-379-486) read out by LLPS turbidity, SEC and cellular puncta, so the readout is phase separation/aggregation rather than mutant binding; the point mutant L8A/I44A is in ubiquitin, the ligand. affinity_pH 6.8 refers to the ubiquitin Kd titration."
+}

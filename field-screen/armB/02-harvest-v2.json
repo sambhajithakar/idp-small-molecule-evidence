@@ -1,0 +1,65 @@
+{
+  "arm": "B",
+  "version": 2,
+  "run_date": "2026-12-02",
+  "source": "PubMed/PMC only",
+  "queries": {
+    "F1": "(\"intrinsically disordered\"[tiab] OR \"disordered region\"[tiab] OR \"unstructured region\"[tiab]) AND (\"small molecule\"[tiab] OR ligand[tiab] OR inhibitor[tiab]) AND (\"chemical shift perturbation\"[tiab] OR \"HSQC\"[tiab] OR \"NMR titration\"[tiab]) AND (mutant[tiab] OR mutagenesis[tiab] OR substitution[tiab])",
+    "F2": "(\"intrinsically disordered\"[tiab] OR \"disordered region\"[tiab] OR IDR[tiab]) AND (\"small molecule\"[tiab] OR ligand[tiab]) AND (\"binding site\"[tiab] OR \"binding pocket\"[tiab] OR \"interaction site\"[tiab]) AND (\"site-directed mutagenesis\"[tiab] OR \"point mutation\"[tiab] OR \"alanine\"[tiab])",
+    "F3": "(\"intrinsically disordered\"[tiab] OR \"disordered protein\"[tiab]) AND (\"small molecule\"[tiab] OR ligand[tiab] OR compound[tiab]) AND (ITC[tiab] OR \"isothermal titration\"[tiab] OR SPR[tiab] OR \"surface plasmon\"[tiab] OR \"microscale thermophoresis\"[tiab]) AND (mutant[tiab] OR variant[tiab])",
+    "F4": "(\"intrinsically disordered\"[tiab] OR \"disordered region\"[tiab]) AND (\"covalent\"[tiab] OR \"cysteine\"[tiab] OR \"electrophile\"[tiab]) AND (\"small molecule\"[tiab] OR ligand[tiab] OR fragment[tiab]) AND (mutant[tiab] OR \"C-to-S\"[tiab] OR \"cysteine-to-serine\"[tiab])",
+    "F5": "(\"intrinsically disordered\"[tiab] OR \"disordered\"[ti]) AND (\"drug\"[tiab] OR \"small molecule\"[tiab] OR \"inhibitor\"[tiab]) AND (\"dissociation constant\"[tiab] OR \"Kd\"[tiab] OR \"affinity\"[tiab]) AND (\"residue\"[tiab] OR \"residues\"[tiab]) AND (mutant[tiab] OR mutagenesis[tiab])"
+  },
+  "per_query_counts": {
+    "F1": 0,
+    "F2": 0,
+    "F3": 4,
+    "F4": 2,
+    "F5": 2
+  },
+  "per_query_pmids": {
+    "F1": [],
+    "F2": [],
+    "F3": [
+      "42045150",
+      "19584866",
+      "29530795",
+      "20828133"
+    ],
+    "F4": [
+      "40558524",
+      "42943275"
+    ],
+    "F5": [
+      "41015114",
+      "23318954"
+    ]
+  },
+  "n_unique": 8,
+  "n_removed_as_frame_overlap": 4,
+  "removed_as_frame_overlap": [
+    "19584866",
+    "29530795",
+    "42045150",
+    "42943275"
+  ],
+  "pmids_after_overlap_removal": [
+    "20828133",
+    "23318954",
+    "40558524",
+    "41015114"
+  ],
+  "pmid_to_pmcid": {
+    "20828133": "PMC3210020",
+    "40558524": "PMC12190369",
+    "41015114": "PMC13160384"
+  },
+  "pmids_without_pmcid": [
+    "23318954"
+  ],
+  "pmcids_empty_or_failed": [],
+  "n_fulltexts_stored": 3,
+  "fetch_capped": false,
+  "fulltext_dir": "/mnt/project-files/idp-research/field-screen-dec02/armB/fulltext",
+  "notes": "Queries F1-F5 run verbatim as frozen in 06-armB-deviation-and-respec-dec02.md; no rewording, no additions. No query errored on syntax; PubMed query_translation matched each query as written. Hit counts reported as returned, uninterpreted. Frozen runnability criterion (>=25 hits) is recorded in the deviation note; not evaluated here."
+}

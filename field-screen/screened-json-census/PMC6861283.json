@@ -1,0 +1,20 @@
+{
+ "file": "PMC6861283.txt",
+ "idp_claim": true,
+ "idp_protein": "alpha-synuclein",
+ "small_molecule": "576755 (also 582032, 573437, 573434)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "aggregation",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "7.4",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "The activities of all three compounds were verified in the FRET based αSyn biochemical oligomerization assay (Fig. 2f), demonstrating that the compound action was directed at αSyn and not the luciferase tags.",
+ "notes": "High-throughput chemical-microarray SPR imaging screen finds small molecules binding purified monomeric alpha-synuclein, but no residue-level localisation of any compound is reported. The only engineered variants are Gln-to-Cys alpha-synuclein constructs for FRET labelling (read out as oligomerization) and the disease A53T mutant used in cell/neuron assays; neither is a binding measurement at a mapped site."
+}

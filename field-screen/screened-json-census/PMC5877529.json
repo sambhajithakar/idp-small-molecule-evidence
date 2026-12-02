@@ -1,0 +1,20 @@
+{
+ "file": "PMC5877529.txt",
+ "idp_claim": true,
+ "idp_protein": "amyloid beta-protein (Abeta); also alpha-synuclein, prion protein",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Critical review of nucleic-acid aptamers selected against Abeta assemblies and of SDS-PAGE artefacts. The ligands throughout are RNA/DNA aptamers and antibodies, which the field definitions exclude from small molecules; curcumin and methoxy-X04 are mentioned only in passing. No new data and no mutagenesis."
+}

@@ -1,0 +1,20 @@
+{
+ "file": "PMC10843765.txt",
+ "idp_claim": true,
+ "idp_protein": "BRD4 N-terminal phosphorylation sites (NPS, aa 484-503) within an intrinsically disordered region of the phosphorylation-dependent interaction domain (PDID)",
+ "small_molecule": "compound 14 (pNPS14), compound 90 (pNPS90), ZM145 (pNPS145)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "binding",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "7.4 (MST); 6.5 (thermal shift assay)",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "pNPS-dependent compound action was further illustrated by showing that immobilized biotinylated 14 and 90 (Figure S2B) bind only wild-type (WT) Sf9-pPDID and phosphomimetic Bac-PDID 8E, but not NPS-deleted Sf9-pPDID nor unphosphorylated Bac-PDID (Figure 3G).",
+ "notes": "Genuine small molecules against a phospho-IDR, with MST Kd (12.9 uM for phospho-PDID), thermal shift and AlphaScreen on purified protein, but there is no residue-level map of where the compounds engage - no NMR CSP, PRE, covalent-MS or structure anywhere in the paper; localisation is only to the NPS segment via NPS deletion and the 8E phosphomimetic. mutagenesis_at_mapped_site is therefore false by definition. The mutant readout is compound engagement on purified protein (delta-Tm and immobilised-compound pulldown of 8E vs NPS-deleted PDID) rather than a Kd, which is why binding is scored despite the many cellular/replication assays."
+}

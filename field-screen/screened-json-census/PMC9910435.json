@@ -1,0 +1,20 @@
+{
+ "file": "PMC9910435.txt",
+ "idp_claim": true,
+ "idp_protein": "androgen receptor AF-1 / N-terminal domain and AR-V7",
+ "small_molecule": "UT-143 and UT-215 (selective AR irreversible covalent antagonists, SARICAs)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "MS-covalent",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": true,
+ "mutagenesis_readout": "labelling",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": true,
+ "reactivity_matched_control": "reported",
+ "decisive_quote": "Mutation of C406, C327, and C267 to alanine (3C-A) resulted in a complete loss of UT-143 binding to recombinant AF-1",
+ "notes": "Strongest hit in this batch: AF-1/AR-V7 are shown to behave as an IDR (Pondr, instability, LLPS, FRAP); LC-MS/MS on purified recombinant AF-1 localises covalent adducts of UT-143/UT-215 to C406 and C327 (weakly C267), and the C406/C327/C267-to-alanine mutant abolishes labelling of purified AF-1. NB-enob and NB-153 carry the same Michael-acceptor electrophile as specificity controls for reactivity. Other mutant readouts (AR-V7 3C-A, C406A, C327A transactivation; W741L/T877A/F876L) are cellular."
+}

@@ -1,0 +1,20 @@
+{
+ "file": "PMC13330781.txt",
+ "idp_claim": true,
+ "idp_protein": "alpha- and beta-tubulin intrinsically disordered C-terminal tails (CTTs)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "7.5",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "The ligands are molecularly imprinted cross-linked micelle nanoparticles (~5 nm MINPs), not drug-like small molecules, so ligand_is_small_molecule is false. ITC gives Kd for MINP binding to synthetic tubulin CTT peptides (pH 7.5), but there is no residue-level map of the binding site and no mutagenesis; downstream readouts are tubulin polymerization, TEM, immunostaining, MTT and cell cycle."
+}

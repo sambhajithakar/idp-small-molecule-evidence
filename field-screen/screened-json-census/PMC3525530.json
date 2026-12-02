@@ -1,0 +1,20 @@
+{
+ "file": "PMC3525530.txt",
+ "idp_claim": true,
+ "idp_protein": "Human pancreatic glucokinase (GCK) small domain, including the intrinsically disordered 151-179 loop",
+ "small_molecule": "synthetic allosteric GCK activator (not named in the text)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": true,
+ "mutagenesis_readout": "enzymatic-activity",
+ "ph_control": "not reported",
+ "map_pH": "8.0",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "These substitutions had a minimal impact upon the kinetic properties of the enzyme (Table S1); however, the removal of I159 and I163 did not eliminate all peak intensity in the region of the spectrum where disordered side chains are expected.",
+ "notes": "Methyl-TROSY (1H-13C HMQC) NMR of purified GCK shows the small domain, including the 151-179 loop, is intrinsically disordered when unliganded and ordered by glucose, by activating PHHI-type substitutions, or by a synthetic allosteric activator. Activator-induced chemical shift changes are localised residue-by-residue (I211 interacts directly with the activator; I159 within 5.8 A, I404 within 9 A), giving a CSP-based residue map at pH 8.0. Site-directed mutants exist at or inside those residues (I159L/I163L, and the redesigned alpha13-helix variant whose V452/V455/A456 form one face of the activator site), but their readouts are steady-state kinetics (K0.5, Hill, kcat), glucose KD and NMR spectral ordering - no activator-binding quantity is measured for any mutant, so the readout is enzymatic-activity, not binding. No buffer-matched activator stock or pH-only control is described."
+}

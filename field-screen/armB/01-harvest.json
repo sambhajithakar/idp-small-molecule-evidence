@@ -1,0 +1,36 @@
+{
+  "queries": {
+    "E1": "intrinsically disordered protein small molecule chemical shift perturbation mutant binding affinity",
+    "E2": "disordered region ligand binding site mutation isothermal titration calorimetry",
+    "E3": "IDP ligand NMR mapping alanine substitution dissociation constant",
+    "E4": "disordered protein small molecule site-directed mutagenesis surface plasmon resonance",
+    "E5": "unstructured region drug binding residue mutation fluorescence titration"
+  },
+  "per_query_counts": {
+    "E1": 0,
+    "E2": 0,
+    "E3": 0,
+    "E4": 1,
+    "E5": 0
+  },
+  "per_query_pmids": {
+    "E1": [],
+    "E2": [],
+    "E3": [],
+    "E4": [
+      "21840989"
+    ],
+    "E5": []
+  },
+  "n_unique": 0,
+  "n_unique_before_overlap_removal": 1,
+  "n_removed_as_frame_overlap": 1,
+  "removed_as_frame_overlap": [
+    "21840989"
+  ],
+  "pmid_to_pmcid": {},
+  "pmids_without_pmcid": [],
+  "pmcids_empty_or_failed": [],
+  "n_fulltexts_stored": 0,
+  "notes": "Queries run verbatim as fixed in 05-amendment-census-dec02.md Arm B, max_results=100, sort=relevance, no date filter. PubMed joins all terms with AND, so each 7-9 term query is a near-degenerate conjunction: E1, E2, E3, E5 returned total_count=0; E4 returned exactly 1 record (PMID 21840989), which already appears in the frozen frame pool (harvest/01-pool.json). After de-duplication and frame-overlap removal 0 records remain, so no ID conversion or full-text fetching was performed and armB/fulltext/ is empty."
+}

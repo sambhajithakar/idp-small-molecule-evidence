@@ -1,0 +1,20 @@
+{
+ "file": "PMC3647075.txt",
+ "idp_claim": true,
+ "idp_protein": "Cytosolic ITAM-containing domains of the T- and B-cell receptors (CD79a, CD79b, CD3epsilon, CD3gamma, TCRzeta)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "NMR methodology paper (cell-free synthesis plus targeted acquisition and jackknife validation) for backbone assignment of disordered receptor cytosolic domains. Site-directed CD79a mutants exist (Y25E/Y36E and K4C/C33S) but are only used as additional NMR samples - no ligand, no binding measurement, no compound site; TFE, urea and the MTSL spin label are not drug-like small molecules, so mutagenesis_readout is scored none and the quote is left empty."
+}

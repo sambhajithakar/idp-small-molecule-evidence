@@ -1,0 +1,20 @@
+{
+ "file": "PMC12262816.txt",
+ "idp_claim": true,
+ "idp_protein": "TOX",
+ "small_molecule": "KI-TOX-A3",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "TOX is explicitly called an intrinsically disordered protein; KI-TOX-A3 binds purified TOX by ITC (KD=1.05 uM) and SPR (KD=0.92 uM). The only residue-level assignment (Trp-507, Asn-508, Asp-520, Tyr-511) comes from AutoDock docking, not an experimental map, and the paper states it has not determined the binding site. No site-directed mutants of TOX are made."
+}

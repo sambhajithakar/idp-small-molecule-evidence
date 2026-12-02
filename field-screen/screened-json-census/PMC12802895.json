@@ -1,0 +1,20 @@
+{
+ "file": "PMC12802895.txt",
+ "idp_claim": true,
+ "idp_protein": "TREX1 alpha7-alpha8 loop (residues 167-178), mouse and human",
+ "small_molecule": "NSC37203, NSC37204, NSC37215 (PV6R derivatives), NSC292217",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "crystal",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "cellular",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "7.0",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "Cells transfected with FLAG-hTREX1-D18N do not show much sensitivity to the treatment of NSC37215 for the induction of IFNB1 mRNA.",
+ "notes": "Strong case for small molecules engaging a disordered region: the alpha7-alpha8 loop is explicitly called an IDR/SLiM and eleven mTREX1-inhibitor crystal structures map the compounds onto loop residues (Pro168, Ser169, Arg174, Lys175) plus alpha8 (Arg185, Trp188), with intrinsic tryptophan fluorescence Kd values at pH 7.0. However the only site-directed mutant is hTREX1 D18N, an active-site nuclease-dead control far from the mapped modulation site, read out as IFNB1 mRNA in cells. Crystallisation pH is only in supplementary tables, so not printed here."
+}

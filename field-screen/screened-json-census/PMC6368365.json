@@ -1,0 +1,20 @@
+{
+ "file": "PMC6368365.txt",
+ "idp_claim": true,
+ "idp_protein": "HIV-1 Tat",
+ "small_molecule": "didehydro-cortistatin A (dCA)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "cellular",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "In OM10.1 cells, Tat significantly activated HIV-1 transcription, while Tat Mut did not (Fig. 1F).",
+ "notes": "ITC gives Kd ~100 nM for dCA binding purified Tat, but the residue-level assignment of the dCA site (Lys51, Arg52, Arg55, Pro3) comes only from AutoDock Vina docking onto PDB NMR structures; the authors state direct NMR of Tat with dCA was not possible. The only mutant (Tat Mut, basic-domain Arg to Ala) is read out by transactivation/ChIP in cells, not by binding on purified protein."
+}

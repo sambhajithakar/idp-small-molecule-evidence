@@ -1,0 +1,20 @@
+{
+ "file": "PMC8776815.txt",
+ "idp_claim": true,
+ "idp_protein": "c-Myb transactivation domain (Myb32)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "binding",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "7.0",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "The K_d_ values for K291R, K293R, and K296R were 0.21, 0.22, and 0.16 µM, respectively.",
+ "notes": "The designed inhibitor is a 33-residue peptide (Myb32 mutants), not a small molecule, so the compound fields are false. Point mutants of the disordered c-Myb TAD were made and their KIX-binding Kd measured by ITC on purified protein (hence readout 'binding'), but there is no residue-level map of any compound site, so mutagenesis_at_mapped_site is false."
+}

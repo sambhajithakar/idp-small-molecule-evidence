@@ -1,0 +1,20 @@
+{
+ "file": "PMC11108026.txt",
+ "idp_claim": true,
+ "idp_protein": "amyloid-beta 42 (Abeta42) and alpha-synuclein",
+ "small_molecule": "10074-G5, Fasudil, ligand 47",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "computational-only",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Methods paper: t-SNE/K-means clustering of all-atom MD ensembles of disordered Abeta42 and alpha-synuclein with and without small molecules. Contact probabilities from simulation are the only localisation of the ligand, which is not one of the enumerated residue-map methods, so residue_map is false; no experimental binding measurement of its own."
+}

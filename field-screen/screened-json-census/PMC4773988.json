@@ -1,0 +1,20 @@
+{
+ "file": "PMC4773988.txt",
+ "idp_claim": true,
+ "idp_protein": "c-Myc (disordered bHLH-LZ domain, c-Myc 370-409)",
+ "small_molecule": "PKUMDL-YC-1205 (plus PKUMDL-YC-1101, -1201, -1202, -1203, -1204, -1301; 10074-A4 as control)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "other",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not reported",
+ "map_pH": "6.3",
+ "affinity_pH": "7.4",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Virtual screen against disordered c-Myc 370-409 with CD apparent Kd and SPR Kd on purified peptide plus STD NMR. Residue-level information is a 1H-1H TOCSY cross-peak disappearance for Arg372 and Ser373 (hence map_method 'other', not HSQC CSP); no site-directed mutants are made in this work, the single-substitution Myc mutants mentioned in the Introduction are cited prior literature."
+}

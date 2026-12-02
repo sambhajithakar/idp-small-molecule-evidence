@@ -1,0 +1,20 @@
+{
+ "file": "PMC10143822.txt",
+ "idp_claim": true,
+ "idp_protein": "E. coli single-stranded DNA-binding protein (SSB) C-terminal IDP region / SSB-Ct",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "8.0 (ExoI and RecO fluorescence anisotropy and ITC buffers); 7.5 (RecO ITC buffer)",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "The ligands are synthetic octapeptides (SSB-Ct variants with non-natural amino acids), explicitly peptidomimetics, so not small molecules; affinities were measured by fluorescence anisotropy, ITC and 19F-NMR. The chemically modified residues are in the peptide ligand, and the only mutational analysis of a protein (RecO alanine scan) was an in silico REST-MD calculation, not an expressed mutant."
+}

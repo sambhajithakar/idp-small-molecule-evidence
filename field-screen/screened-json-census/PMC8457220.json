@@ -1,0 +1,20 @@
+{
+ "file": "PMC8457220.txt",
+ "idp_claim": true,
+ "idp_protein": "Midkine (flexible central region between the two beta-sheet domains)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "7.4",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Chondroitin sulfate / CS-DS tetrasaccharides and their benzylated mimetics binding Midkine, measured by fluorescence polarisation IC50 and ITC on purified protein. Scored not a small molecule because the ligands are synthetic sulfated oligosaccharide GAG fragments rather than drug-like small molecules (borderline). The protein side of the site comes only from Glide/AutoDock Vina docking onto NMR models; STD NMR maps the ligand epitope, not protein residues. No mutants."
+}

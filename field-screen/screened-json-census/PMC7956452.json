@@ -1,0 +1,20 @@
+{
+ "file": "PMC7956452.txt",
+ "idp_claim": true,
+ "idp_protein": "PQBP-1 (also prion protein, alpha-synuclein, polyQ proteins)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Review of IDP/IDR oligomerisation in neuronal disease plus the authors' own earlier work on PQBP-1 XLID frameshift mutants. No small molecule anywhere; the mutants discussed are naturally occurring disease frameshifts, not site-directed mutants made to test a ligand site."
+}

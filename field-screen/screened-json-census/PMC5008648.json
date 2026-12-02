@@ -1,0 +1,20 @@
+{
+ "file": "PMC5008648.txt",
+ "idp_claim": true,
+ "idp_protein": "Androgen receptor N-terminal domain (AR-NTD), P11 motif K237-M247",
+ "small_molecule": "Bisphenol A (BPA); also EPI-001, testosterone, resveratrol, EGCG, chloramphenicol",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "binding",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "7.0",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "However, the addition of BPA to a solution of the mut peptide, where the cysteine is replaced by a serine, leaves the proton spectrum of the peptide unchanged, indicating that BPA has no measurable affinity for the mutated peptide sequence.",
+ "notes": "Ligand-detected WaterLOGSY NMR shows weak BPA binding, but only to the P11 peptide once it has assembled into ordered amyloid fibres, and the paper concludes recognition is a property of the amyloid state independent of primary sequence, so there is no residue-level map of the compound's site on a disordered region. The C240S 'mut' peptide is read out by 1H NMR/WaterLOGSY binding, but that cysteine is what drives fibre formation rather than a mapped BPA contact."
+}

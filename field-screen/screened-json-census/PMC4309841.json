@@ -1,0 +1,20 @@
+{
+ "file": "PMC4309841.txt",
+ "idp_claim": true,
+ "idp_protein": "Cu/Zn superoxide dismutase (SOD1), monomeric variant SOD1 6/111/50/51 in urea",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "CSP/HSQC",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "binding",
+ "ph_control": "reported",
+ "map_pH": "6.3",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "To monitor Zn^2+^-binding of urea-denatured SOD1^6/111/50/51^ we performed a series of ^15^N-HSQC experiments (Fig. 5A).",
+ "notes": "The protein is described as unstructured/denatured in 9 M urea (chemical denaturation, not intrinsic disorder); the ligand is the Zn2+ ion, a metal cofactor, not a drug-like small molecule. 15N-HSQC titration maps Zn2+ to the His residues, but the only mutations (F50E/G51E to block dimerisation, C6A/C111A to block disulfides) lie outside those residues and serve only as the construct background."
+}

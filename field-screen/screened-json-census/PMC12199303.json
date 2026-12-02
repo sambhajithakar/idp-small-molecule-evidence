@@ -1,0 +1,20 @@
+{
+ "file": "PMC12199303.txt",
+ "idp_claim": true,
+ "idp_protein": "androgen receptor N-terminal transactivation domain, Tau-5_R2_R3 (residues L391-G446)",
+ "small_molecule": "EPI-002 (Ralaniten) and EPI-7170",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "computational-only",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": true,
+ "reactivity_matched_control": "not reported",
+ "decisive_quote": "",
+ "notes": "REST2 all-atom MD (a99SB-disp) of EPI-002 and EPI-7170 covalently attached to Cys404 of Tau-5_R2_R3, with maximum-entropy reweighting against previously published backbone chemical shifts of an EPI-001 Cys404 adduct. The covalent attachment point is imposed by construction, not mapped here, and no site-directed mutants or new binding measurements are reported; BADGE is cited only as a literature-reported inactive analog."
+}

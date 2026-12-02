@@ -1,0 +1,20 @@
+{
+ "file": "PMC3210020.txt",
+ "idp_claim": true,
+ "idp_protein": "fibrinogen (carboxy-terminal segment of the gamma-chain / gammaC module)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "binding",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "In contrast, no binding signals were detected with rFgn γΔ408–411, even at 100 nM (Figure 3A, empty symbols).",
+ "notes": "IDP claim is hedged: the paper says fibrinogen's gamma-chain segment is 'highly flexible and possibly intrinsically disordered'. The ligands studied are fibrinogen (a protein), the cyclic peptide eptifibatide and the peptide HHLGGAKQAGDV, so no drug-like small molecule is tested; the mutant is the recombinant fibrinogen deletion rFgn gammaDelta408-411 and its readout is an SPR binding measurement on purified protein, hence 'binding'. No residue-level map of a compound is generated here — Figure 7 only re-analyses previously deposited crystal structures (PDB 2VDN, 2VDO), so residue_map is false and mutagenesis_at_mapped_site is false by rule; the SPR running buffer pH is not printed (pH 7.4 appears only for the fibrinogen dialysis buffer)."
+}

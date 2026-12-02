@@ -1,0 +1,20 @@
+{
+ "file": "PMC3124363.txt",
+ "idp_claim": true,
+ "idp_protein": "p21Cip1 (and p27Kip1) kinase inhibitory domain",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "enzymatic-activity",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "To test this hypothesis, we determined the activity of wild-type p21-KID and the LH sub-domain variants in vitro toward a panel of catalytically active Cdk/cyclin complexes, including Cdk1/cyclin B1, Cdk2/cyclin A, Cdk4/cyclin D1, and Cdk6/cyclin D1 (Fig. 4a and Supplementary Fig. 5).",
+ "notes": "Mechanistic biophysics of the disordered p21/p27 KID bound to Cdk/cyclin complexes; no small molecule anywhere in the paper, so there is no compound site and no compound map. Site-directed variants do exist (three-residue insertion p21-KID-LH+3 and three-residue internal deletion p21-KID-LH-3), but they are scored against Cdk kinase inhibition IC50s, thermal denaturation, NMR chemical shifts and cell-cycle/co-IP readouts, not against ligand binding."
+}

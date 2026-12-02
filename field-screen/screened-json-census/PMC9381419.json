@@ -1,0 +1,20 @@
+{
+ "file": "PMC9381419.txt",
+ "idp_claim": true,
+ "idp_protein": "tau (microtubule binding region, Tau4RD/K18)",
+ "small_molecule": "Compound 1 and analogues (1.1-1.8); Compound 6 and analogues (6.1-6.3)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "7.4",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "SAR follow-up of computationally identified Tau4RD ligands. Activity read out by ThT/tyrosine-fluorescence/gel-densitometry aggregation assays; Compound 6's fibril affinity (Kf 0.31 uM) was obtained from compound depletion (A248) on purified protein, which is the only binding quantity, hence 'biophysical' (borderline - no ITC/SPR/NMR). Binding sites come only from docking against MD-derived segments; no mutants."
+}

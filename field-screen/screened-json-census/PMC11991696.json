@@ -1,0 +1,20 @@
+{
+ "file": "PMC11991696.txt",
+ "idp_claim": true,
+ "idp_protein": "transcription factors in T cell dysfunction (TOX, NFAT, AP-1); transactivation domains described as IDRs",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Review of transcription-factor targeting in CD8+ T cell dysfunction/exhaustion. It notes that transactivation domains are often intrinsically disordered regions and lists published TF modulators, but reports no experiments of its own, so all evidence fields are none/false."
+}

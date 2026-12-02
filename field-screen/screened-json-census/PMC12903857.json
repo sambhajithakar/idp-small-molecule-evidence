@@ -1,0 +1,20 @@
+{
+ "file": "PMC12903857.txt",
+ "idp_claim": true,
+ "idp_protein": "C-RAF pS259 region (described as a disordered beta-loop); 14-3-3 sigma is the folded partner",
+ "small_molecule": "compounds 22, 23, 37, 70, 78, 86 (covalent chloroacetamide 14-3-3/C-RAF molecular glues)",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "biophysical",
+ "residue_map": true,
+ "map_method": "crystal",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": true,
+ "mutagenesis_readout": "cellular",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": true,
+ "reactivity_matched_control": "not reported",
+ "decisive_quote": "the molecular glues did not increase the BRET signal when the native C38 was mutated to N, the residue found in the other 14-3-3 isoforms",
+ "notes": "Fragment-merged covalent molecular glues for 14-3-3 sigma/C-RAF pS259; the C-RAF phosphosite is explicitly said to sit on a disordered beta-loop, and ternary crystal structures map the compounds onto C-RAF T260/V263/H264/M265 as well as 14-3-3 C38, R41, N42, K122, D215, L218, I219, with MS adduct, fluorescence anisotropy and SPR on purified protein/peptide. The site-directed mutant 14-3-3 C38N is at a mapped residue (the covalent attachment point) but lies on the folded 14-3-3 partner, not the disordered C-RAF loop, and is read out only by NanoBRET and pS259 Western blot in cells, not by a mutant binding measurement. Compound 8 is an inactive analog control but no reactivity-matched control is reported."
+}

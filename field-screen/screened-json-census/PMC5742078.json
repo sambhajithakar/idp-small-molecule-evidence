@@ -1,0 +1,20 @@
+{
+ "file": "PMC5742078.txt",
+ "idp_claim": true,
+ "idp_protein": "various (mini-review; IDPs generally, e.g. amyloid-beta, alpha-synuclein, amylin)",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "none",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Introductory mini-review on NMR spectroscopy in molecular medicine, with one section on IDPs and one on chemical-shift mapping in drug discovery. No specific compound, no experimental data and no mutagenesis."
+}

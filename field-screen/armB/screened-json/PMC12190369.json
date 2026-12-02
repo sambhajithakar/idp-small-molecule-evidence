@@ -1,0 +1,20 @@
+{
+ "file": "PMC12190369.txt",
+ "idp_claim": true,
+ "idp_protein": "PDE11A4 (N-terminal intrinsically disordered region)",
+ "small_molecule": "tadalafil; BC11-38",
+ "ligand_is_small_molecule": true,
+ "binding_evidence": "cellular-only",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "cellular",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "Whereas GFP-mPDE11A4^WT^ undergoes robust LLPS in HT22 cells, GFP-mPDE11A4 ^xN-IDR^ does not (n = 5/group; fails normality; Rank Sum: T(5,5) = 40.0, * p = 0.0079; representative of 3 experiments).",
+ "notes": "No measurement on purified protein is reported in this work: the only quantitative compound data are cAMP/cGMP-PDE activity in treated HT22 cells (and pure-enzyme IC50s cited from prior references 48/49), so binding_evidence is cellular-only at best and there is no residue-level map of where tadalafil or BC11-38 engages. The only target-protein mutant is the xN-IDR deletion (plus an A206Y point mutation in the GFP tag), and its readout is the percentage of transfected cells showing droplets — a cellular imaging LLPS readout (borderline cellular vs aggregation; scored in cells, so recorded as cellular). The paper itself concedes it 'cannot unequivocally confirm' the effect is mediated by binding PDE11A4; a covalent low-affinity site is only speculated about."
+}

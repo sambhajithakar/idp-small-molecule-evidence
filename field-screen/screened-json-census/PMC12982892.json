@@ -1,0 +1,20 @@
+{
+ "file": "PMC12982892.txt",
+ "idp_claim": true,
+ "idp_protein": "Ras isoform hypervariable C-termini (disordered, highly charged) of KRAS4A, KRAS4B, HRAS, NRAS",
+ "small_molecule": "none (de novo designed mini-protein binders, RIBs; Sotorasib is used only as a KRAS-G12C inhibitor against the folded domain)",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "biophysical",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": true,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "cellular",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "NRAS RIBs in thse cells pulled down NRAS C181S",
+ "notes": "De novo designed protein binders (RIBs) to the disordered Ras C-termini, with BLI affinities of 35-1300 nM on purified protein; the ligands are designed mini-proteins, not small molecules. The only residue-level interface information is from AF2/RFDiffusion design models and predicted complexes, not an experimental map. The NRAS C181S palmitoylation-resistant mutant is read out by a pull-down in Ras-less MEFs (cellular), not by a mutant binding measurement on purified protein. BLI was run in HBS-EP+ buffer with no pH printed."
+}

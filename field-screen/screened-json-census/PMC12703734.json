@@ -1,0 +1,20 @@
+{
+ "file": "PMC12703734.txt",
+ "idp_claim": false,
+ "idp_protein": "",
+ "small_molecule": "",
+ "ligand_is_small_molecule": false,
+ "binding_evidence": "computational-only",
+ "residue_map": false,
+ "map_method": "none",
+ "mutagenesis_present": false,
+ "mutagenesis_at_mapped_site": false,
+ "mutagenesis_readout": "none",
+ "ph_control": "not applicable",
+ "map_pH": "not printed",
+ "affinity_pH": "not printed",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "decisive_quote": "",
+ "notes": "Purely methodological computational paper benchmarking a Mix-and-Match MM-GBSA protocol on 20 protein-protein complexes from the PDB. No small molecule, no disordered target of its own (an earlier AF9-BCOR IDR application is only cited), no experimental binding data and no mutagenesis."
+}
