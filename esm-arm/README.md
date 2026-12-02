@@ -15,6 +15,7 @@ it could be refuted, before any embedding was computed.
 | `run-esm.sh` | venv, install, both model sizes, logs |
 | `score.py` | the analysis, written and validated on synthetic data **before** any embedding existed |
 | `01-length-control.md` | the length control, which needed no embedding and was run first |
+| `03-correction.md` | the method defect that made the first version of that control wrong, and what was changed in the code because of it |
 
 `embed.py` must run where the ESM weights are reachable; `score.py` runs
 anywhere. Results and any departure from the protocol go in numbered files

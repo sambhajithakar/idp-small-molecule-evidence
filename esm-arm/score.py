@@ -48,27 +48,51 @@ def auroc(y, s):
     return (R - len(pos) * (len(pos) + 1) / 2) / (len(pos) * len(neg))
 
 
-def lopo_meandiff(X, y, g):
+def lopo_meandiff(X, y, g, diag=None):
     """Out-of-fold score: project the held-out region onto the training-fold
-    difference of class means, on features standardised on the training fold.
-    Dimension-general, and for a single feature it reduces exactly to that
-    feature's value with the sign learned from the training fold — which is why
-    it, and not centroid cosine, is the primary: cosine is degenerate in one
-    dimension (found on synthetic data before any real embedding existed)."""
+    difference of class means.
+
+    Standardisation is GLOBAL and unsupervised, deliberately. An earlier version
+    standardised inside each fold and pooled the scores, and on this region set
+    that produced a number that did not reproduce: see `03-correction.md`. No
+    protein here carries both a label and a control, so every held-out fold is
+    single-class, and pooling scores that were centred and scaled against 205
+    different fold statistics compares incomparable things. What the fold
+    structure does buy, and all it buys, is that a region's own label never
+    contributes to the direction it is scored on.
+
+    `diag`, if a dict is passed, receives a direction-stability diagnostic:
+    the mean pairwise cosine between the per-fold directions, and the number of
+    folds whose direction points opposite the pooled one. A near-zero mean
+    difference makes the direction's sign unstable and the pooled AUROC
+    meaningless, which is exactly the failure this diagnostic exists to catch."""
+    mu, sd = X.mean(0), X.std(0)
+    sd = np.where(sd < 1e-9, 1.0, sd)
+    Z = (X - mu) / sd
     out = np.full(len(y), np.nan)
+    dirs = []
     for acc in np.unique(g):
         te = g == acc
         tr = ~te
         if y[tr].sum() == 0 or (1 - y[tr]).sum() == 0:
             out[te] = 0.0
             continue
-        mu, sd = X[tr].mean(0), X[tr].std(0)
-        sd[sd < 1e-9] = 1.0
-        A = (X[tr] - mu) / sd
-        B = (X[te] - mu) / sd
-        w = A[y[tr] == 1].mean(0) - A[y[tr] == 0].mean(0)
+        w = Z[tr][y[tr] == 1].mean(0) - Z[tr][y[tr] == 0].mean(0)
         nw = np.linalg.norm(w)
-        out[te] = B @ (w / nw) if nw > 1e-12 else 0.0
+        if nw <= 1e-12:
+            out[te] = 0.0
+            continue
+        w = w / nw
+        dirs.append(w)
+        out[te] = Z[te] @ w
+    if diag is not None and dirs:
+        D = np.array(dirs)
+        ref = D.mean(0)
+        ref = ref / max(1e-12, np.linalg.norm(ref))
+        cos = D @ ref
+        diag["mean_cos_to_pooled"] = float(cos.mean())
+        diag["folds_opposed"] = int((cos < 0).sum())
+        diag["folds"] = len(dirs)
     return out
 
 
@@ -92,14 +116,15 @@ def lopo_centroid(X, y, g):
 
 
 def lopo_logistic(X, y, g, C=1.0, iters=50):
-    """L2 logistic regression, Newton, standardised on the training fold only."""
+    """L2 logistic regression, Newton. Standardisation is global and
+    unsupervised, for the reason given in lopo_meandiff."""
     out = np.full(len(y), np.nan)
     lam = 1.0 / C
+    mu, sd = X.mean(0), X.std(0)
+    sd = np.where(sd < 1e-9, 1.0, sd)
     for acc in np.unique(g):
         te = g == acc
         tr = ~te
-        mu, sd = X[tr].mean(0), X[tr].std(0)
-        sd[sd < 1e-9] = 1.0
         A = np.c_[(X[tr] - mu) / sd, np.ones(tr.sum())]
         B = np.c_[(X[te] - mu) / sd, np.ones(te.sum())]
         w = np.zeros(A.shape[1])
@@ -146,12 +171,27 @@ def perm_p(X, y, g, obs, scorer, n=2000):
     return (ge + 1) / (n + 1)
 
 
+def plain_arm(name, v, y, g, nboot, nperm):
+    """A single feature, scored as itself: no fit, no folds, nothing to pool.
+    This is the number another party can reproduce from the archived files, and
+    for a one-parameter arm there is nothing a fitted direction adds."""
+    a = auroc(y, v)
+    lo, hi = boot_ci(y, v, g, nboot)
+    obs, ge = abs(a - 0.5), 0
+    for _ in range(nperm):
+        if abs(auroc(RNG.permutation(y), v) - 0.5) >= obs:
+            ge += 1
+    return dict(arm=name, auroc=a, lo=lo, hi=hi, p=(ge + 1) / (nperm + 1),
+                scores=v, diag=None)
+
+
 def arm(name, X, y, g, scorer, nperm, nboot):
-    s = scorer(X, y, g)
+    diag = {}
+    s = scorer(X, y, g, diag) if scorer is lopo_meandiff else scorer(X, y, g)
     a = auroc(y, s)
     lo, hi = boot_ci(y, s, g, nboot)
     p = perm_p(X, y, g, a, scorer, nperm) if nperm else None
-    return dict(arm=name, auroc=a, lo=lo, hi=hi, p=p, scores=s)
+    return dict(arm=name, auroc=a, lo=lo, hi=hi, p=p, scores=s, diag=diag or None)
 
 
 def main():
@@ -166,10 +206,10 @@ def main():
     res = []
     res.append(arm(f"ESM-2 embedding, {d}-d (primary, mean-difference projection)",
                    X, y, g, lopo_meandiff, a.nperm, a.nboot))
-    res.append(arm("aromatic fraction, 1 parameter (same procedure)",
-                   arom[:, None], y, g, lopo_meandiff, a.nperm, a.nboot))
-    res.append(arm("region length, 1 parameter — the known confound (same procedure)",
-                   ln[:, None], y, g, lopo_meandiff, a.nperm, a.nboot))
+    res.append(plain_arm("aromatic fraction, 1 parameter (plain AUROC)",
+                         arom, y, g, a.nboot, a.nperm))
+    res.append(plain_arm("region length, 1 parameter — the known confound (plain AUROC)",
+                         ln, y, g, a.nboot, a.nperm))
     res.append(arm(f"ESM-2 embedding, {d}-d, centroid cosine (secondary)",
                    X, y, g, lopo_centroid, a.nperm, a.nboot))
     res.append(arm(f"ESM-2 embedding, {d}-d, L2 logistic (secondary)", X, y, g,
@@ -199,6 +239,15 @@ def main():
     for r in res:
         pp = "—" if r["p"] is None else (f"{r['p']:.4f}" if r["p"] > 1e-4 else "<1e-4")
         o.append(f"| {r['arm']} | {r['auroc']:.3f} | {r['lo']:.3f}–{r['hi']:.3f} | {pp} |")
+    d = res[0].get("diag")
+    if d:
+        o += ["", f"Direction stability of the primary arm: mean cosine of the "
+                  f"{d['folds']} per-fold directions to the pooled direction "
+                  f"**{d['mean_cos_to_pooled']:.3f}**, folds pointing opposite "
+                  f"**{d['folds_opposed']}**. A low cosine or a non-trivial number of "
+                  f"opposed folds means the direction is unstable and the pooled "
+                  f"AUROC above must not be read as a separation; that is the failure "
+                  f"recorded in `03-correction.md`."]
     o += ["", "## The pre-specified comparison", "",
           f"- embedding minus aromatic baseline: **{emb['auroc'] - aro['auroc']:+.3f}** AUROC",
           f"- §5 expectation was that the embedding would **not** beat the one-parameter "

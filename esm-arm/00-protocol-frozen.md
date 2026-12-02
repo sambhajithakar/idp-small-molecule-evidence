@@ -70,6 +70,18 @@ at AUROC 0.500; it is kept as a secondary for the embedding only. L2 logistic re
 reported beside it as a secondary, with its regularisation fixed in advance
 (C = 1.0 on standardised features).
 
+**Amended 2 December 2026, before any embedding existed, as a correction and not
+a refinement** (`03-correction.md`): standardisation is **global and
+unsupervised**, never per fold, because no protein on this set carries both a
+label and a control, so every held-out fold is single-class and pooling scores
+scaled against 205 different fold statistics compares incomparable quantities.
+The **one-parameter comparators are scored as plain AUROCs**, with no fit and no
+folds, because a fitted direction on a single feature adds nothing and can only
+destabilise — on region length, whose class means differ by half a residue, it
+produced a separation twice the true one. The primary arm now reports a
+**direction-stability diagnostic** beside its AUROC, and a low mean cosine or a
+non-trivial count of opposed folds voids that AUROC rather than qualifying it.
+
 95% CI by bootstrap over proteins (2000 resamples of the 206 accessions, the
 AUROC recomputed from the out-of-fold scores of the resampled proteins). p by
 **label permutation with the whole leave-one-protein-out procedure refitted**
