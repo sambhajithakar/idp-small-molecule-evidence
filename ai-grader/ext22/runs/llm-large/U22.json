@@ -1,0 +1,13 @@
+{
+ "unit": "U22",
+ "tier": "B",
+ "best_compound": "iminosugar 3",
+ "decisive_quote": "The data thus confirm that a direct interaction occurs between iminosugar derivatives and α-syn, in particular, for compound 3.",
+ "residue_map": true,
+ "confirmation": "none",
+ "ph_control": "not reported",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "confidence": "medium",
+ "notes": "NMR HSQC/CON CSP map (C-terminal region) and ligand-side shifts; no mutagenesis or structure; no pH control in text. Compounds 1, 2 weaker than 3."
+}

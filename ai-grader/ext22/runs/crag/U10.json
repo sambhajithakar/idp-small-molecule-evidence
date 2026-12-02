@@ -1,0 +1,11 @@
+{
+ "unit": "U10",
+ "tier": "EXCLUDED",
+ "blocking_criterion": "not_drug_like_ligand",
+ "decisive_quote": "To determine the solution structural model of the p53^TAD2^-FOXO4-DRI complex using NMR spectroscopy, we recorded several sets of NMR experiments",
+ "confidence": "",
+ "trace": [
+  "ligand_class=not-small-molecule"
+ ],
+ "notes": "[CRAG] blocking criterion: not_drug_like_ligand"
+}

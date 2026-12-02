@@ -1,0 +1,203 @@
+[
+ {
+  "unit": "U01",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "AM-7209 is a non-covalent MDM2 inhibitor; no covalent labelling in the supplied text."
+ },
+ {
+  "unit": "U02",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "No covalent adduct; fragment-like aromatic binders by NMR."
+ },
+ {
+  "unit": "U04",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "K53 designed for non-covalent pi-stacking; paper says covalent chemistry of EPI-002 not modelled; K53 not shown to be covalent."
+ },
+ {
+  "unit": "U06",
+  "answer": {
+   "covalent": true,
+   "reactivity_matched_control": "reported"
+  },
+  "quote": "We also tested the in vitro stability of KL2-236 and KL4-019 in the presence of glutathione (GSH) and observed comparable GSH half-lives of 50.6 minutes for KL2-236 and 59.4 minutes for KL4-019, respectively.",
+  "notes": "Diastereomer KL4-019 has comparable GSH half-life and similar reactivity with cysteine in peptide, yet is less active/enriched at MYC (stereoselective enrichment in cells)."
+ },
+ {
+  "unit": "U07",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "No covalent adduct reported; non-covalent/unspecified binding."
+ },
+ {
+  "unit": "U08",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "No covalent adduct reported; non-covalent/unspecified binding."
+ },
+ {
+  "unit": "U10",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "FOXO4-DRI is a peptide; no covalent adduct."
+ },
+ {
+  "unit": "U11",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "No covalent mechanism reported in text."
+ },
+ {
+  "unit": "U14",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "No covalent adduct reported; non-covalent/unspecified binding."
+ },
+ {
+  "unit": "U15",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "No covalent adduct reported."
+ },
+ {
+  "unit": "U17",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "nESI-MS shows non-covalent complexes."
+ },
+ {
+  "unit": "U18",
+  "answer": {
+   "covalent": true,
+   "reactivity_matched_control": "not reported"
+  },
+  "quote": "Some of the tested ARTADIs were expected to act as covalent binders to ARTAD, as they contain the same chlorohydrin group as EPI-001.",
+  "notes": "BU3-12 and BU170 form slow covalent adducts at Cys129 (LC-MS/MS) after 20 h; masofaniten has no chlorohydrin and no covalent modification reported. Chlorohydrin-lacking analogs (BU27, BU130) differ in electrophile, so are not reactivity-matched controls; no matched-reactivity inactive comparator reported."
+ },
+ {
+  "unit": "U19",
+  "answer": {
+   "covalent": true,
+   "reactivity_matched_control": "not reported"
+  },
+  "quote": "We expected that EN4 would undergo Michael addition to a cysteine on MYC (Fig. 2a). As such, we next used liquid-chromatography-tandem mass spectrometry (LC-MS/MS) to identify the single site of EN4 labeling on pure human MYC as C171",
+  "notes": "EN4 acrylamide labels C171 (MS). Analogs with altered warhead (CF3-acrylamide EN4-6, chloroacetamide EN4-3) lost activity, but no equal-electrophilicity compound with measured matched reactivity reported; non-reactive analog EN4-18 is not matched electrophile."
+ },
+ {
+  "unit": "U20",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "No covalent adduct reported; non-covalent/unspecified binding."
+ },
+ {
+  "unit": "U21",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "No covalent adduct reported; non-covalent/unspecified binding."
+ },
+ {
+  "unit": "U22",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "No covalent adduct reported; non-covalent/unspecified binding."
+ },
+ {
+  "unit": "U31",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "No covalent adduct reported; non-covalent/unspecified binding."
+ },
+ {
+  "unit": "U32",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "not applicable"
+  },
+  "quote": "",
+  "notes": "MSI-1436 binds non-covalently (allosteric); covalent hits relate only to bead immobilisation."
+ },
+ {
+  "unit": "U33",
+  "answer": {
+   "covalent": true,
+   "reactivity_matched_control": "not reported"
+  },
+  "quote": "Stabilization of the pocket and covalent modification of the cysteine residues found in the AR AD trap it in a conformation that disfavors interactions with effector partners.",
+  "notes": "Weak: covalent modification of AR AD cysteines is asserted in Discussion for the chlorine-containing EPI-type compounds incl. 1aa; no adduct MS data or matched-reactivity control seen in supplied text."
+ },
+ {
+  "unit": "U34",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "n/a",
+   "adduct_evidence": "n/a"
+  },
+  "quote": "Covalent interactions can also be discounted, as no mass change is observed of the αS monomer by mass spectrometry.",
+  "notes": "Compounds tested here (fasudil and the machine-learning-derived ligands, e.g. I4.05) bind alpha-synuclein/fibrils non-covalently and reversibly. The ML campaign paper explicitly rules out covalency by showing no mass change of the aS monomer by MS. The fasudil MD/NMR papers describe transient, weak, non-specific interactions ('The small molecule interaction with aS operates transiently, and not strongly as seen in structured proteins'), with equilibrium binding/unbinding rather than adduct formation. No reactive warhead, Michael acceptor, aldehyde or disulfide is present in fasudil or the reported leads. reactivity_matched_control is n/a because covalent is false; note that Anle-138b is used as a benchmark comparator but as a potency reference, not a reactivity control."
+ },
+ {
+  "unit": "U35",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "n/a",
+   "adduct_evidence": "n/a"
+  },
+  "quote": "Critically, all interactions were found to be transient and no long-lived. Therefore, both small molecules modulate Aβ42 conformation through a non-specific binding mechanism.",
+  "notes": "Homotaurine and scyllo-inositol interact with the Abeta42 monomer only through transient, non-specific contacts in atomistic REST MD simulations; the modulation of the conformational ensemble is attributed to reversible, non-covalent backbone contacts (sulfonate/amino groups of HT, polyol ring of SI). Neither compound carries a reactive warhead. The companion NMR paper (10.1016/j.bpc.2020.106531) involves urea denaturation and peptide fragments rather than covalent ligands; it contains no mention of covalent modification, adducts or reactive compounds. reactivity_matched_control is n/a since covalent is false."
+ },
+ {
+  "unit": "U36",
+  "answer": {
+   "covalent": false,
+   "reactivity_matched_control": "n/a",
+   "adduct_evidence": "n/a"
+  },
+  "quote": "Results showed the equilibrium dissociation constant (Kd) of 14 was 12.9 μM for Sf9-pPDID, 157.9 μM for λPPase-dephosphorylated Sf9-pPDID, and ~1.0 mM for Bac-PDID (Figure 3C), validating the requirement of NPS phosphorylation for 14 binding.",
+  "notes": "Compound 14 (bis-indolyl thiazole) and its methoxy analogue 90 bind the phosphorylated NPS within the BRD4 PDID reversibly and non-covalently: affinity is measured as an equilibrium dissociation constant by MST (Kd 12.9 uM for phospho-PDID vs ~1.0 mM for unphosphorylated PDID), plus thermal shift (delta-Tm), CETSA, AlphaScreen IC50 and pull-down with biotinylated compound. The bis-indolyl thiazole scaffold has no electrophilic warhead; the synthesis sections describe a simple thiazole condensation product. Neither paper mentions covalent adducts, mass-spectrometric adduct detection, or irreversible engagement. Specificity controls that are reported are target-state controls (dephosphorylated/unphosphorylated PDID, NPS-deleted PDID, BRD2 vs BRD3, JQ1 as a bromodomain-binding comparator) rather than a reactivity-matched control; reactivity_matched_control is n/a because covalent is false."
+ }
+]

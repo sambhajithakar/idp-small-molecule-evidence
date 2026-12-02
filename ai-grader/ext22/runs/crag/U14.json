@@ -1,0 +1,14 @@
+{
+ "unit": "U14",
+ "tier": "B",
+ "blocking_criterion": "no_residue_level_map",
+ "decisive_quote": "The largest protein-detected chemical shift perturbations we observe (more than 1 SD across all residues, each less than 12 ppb), which are consistent across two concentrations of 5-fluoroindole, occur at residues A308, W312, A313, T334, S414, and S448.",
+ "confidence": "",
+ "trace": [
+  "ligand_class=small-molecule",
+  "direct_binding=True",
+  "residue_map=False",
+  "confirmation=none"
+ ],
+ "notes": "[CRAG] blocking criterion: no_residue_level_map"
+}

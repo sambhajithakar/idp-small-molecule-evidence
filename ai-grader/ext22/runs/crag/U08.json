@@ -1,0 +1,14 @@
+{
+ "unit": "U08",
+ "tier": "B",
+ "blocking_criterion": "no_residue_level_map",
+ "decisive_quote": "The interaction between ZZW-115-Derived compounds and NUPR1 was studied by using ITC, the gold-standard technique in binding-affinity determination, to test our theoretical prediction.",
+ "confidence": "",
+ "trace": [
+  "ligand_class=small-molecule",
+  "direct_binding=True",
+  "residue_map=False",
+  "confirmation=none"
+ ],
+ "notes": "[CRAG] blocking criterion: no_residue_level_map"
+}

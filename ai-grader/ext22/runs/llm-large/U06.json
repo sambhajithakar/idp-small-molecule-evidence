@@ -1,0 +1,13 @@
+{
+ "unit": "U06",
+ "tier": "B",
+ "best_compound": "KL2-236",
+ "decisive_quote": "The only modification found was on cysteine C203 (Figure S3b–S3c).",
+ "residue_map": true,
+ "confirmation": "mutagenesis-other-readout",
+ "ph_control": "not applicable",
+ "covalent": true,
+ "reactivity_matched_control": "not reported",
+ "confidence": "medium",
+ "notes": "MS maps the covalent site to C203 and gel-ABPP shows direct labelling of purified MYC/MAX, but the C203A mutant still degraded MYC (a degradation readout, not labelling), so the map is not confirmed. No reactivity-matched control is established (the diastereomer KL4-019 is less active, but no matched-GSH-reactivity statement was found), so B. KL4-219A is no better supported on binding."
+}

@@ -1,0 +1,14 @@
+{
+ "unit": "U33",
+ "tier": "B",
+ "blocking_criterion": "map_unconfirmed",
+ "decisive_quote": "The chemical-shift perturbations caused by 1 molar equivalent of 1aa were larger than those induced by EPI-001, indicating that the interaction’s strength was enhanced",
+ "confidence": "",
+ "trace": [
+  "ligand_class=small-molecule",
+  "direct_binding=True",
+  "residue_map=True",
+  "confirmation=none"
+ ],
+ "notes": "[CRAG] blocking criterion: map_unconfirmed"
+}

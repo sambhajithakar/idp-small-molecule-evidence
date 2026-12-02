@@ -1,0 +1,13 @@
+{
+ "unit": "U21",
+ "tier": "B",
+ "best_compound": "fasudil",
+ "decisive_quote": "The addition of fasudil to a C-α-syn solution induces only minor changes in the spectra, consistent with previous reports on the full-length protein. The most perturbed signals correspond to residues Y125, E126, M127, S129, Y133, Q134, and Y136",
+ "residue_map": true,
+ "confirmation": "none",
+ "ph_control": "not reported",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "confidence": "medium",
+ "notes": "NMR CSP map (backbone and side-chain) plus NMR-derived Kd (3.5 mM, 10.9 mM with Ca2+); only MD supports it in this paper (mutagenesis is cited from earlier work, not performed), so Tier A not met."
+}

@@ -1,0 +1,12 @@
+{
+ "unit": "U35",
+ "tier": "C",
+ "blocking_criterion": "no_direct_binding_measurement",
+ "decisive_quote": "To further characterize how small molecules initiate structural modulation on Aβ42, the probability of small molecules contacting with each Aβ42 residue was calculated and shown in Figure 4.",
+ "confidence": "",
+ "trace": [
+  "ligand_class=small-molecule",
+  "direct_binding=False"
+ ],
+ "notes": "[CRAG] blocking criterion: no_direct_binding_measurement"
+}

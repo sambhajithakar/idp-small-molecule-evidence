@@ -1,0 +1,244 @@
+[
+ {
+  "unit": "U01",
+  "answer": {
+   "ph_control": "not reported",
+   "map_pH": "not printed",
+   "affinity_pH": "not printed",
+   "pH_mismatch": null
+  },
+  "quote": "",
+  "notes": "AM-7209 HSQC titrations into MDM2 (s42004 Fig 4/S14) but no pH, buffer or ligand-stock details printed in the main text (supplement not supplied); ITC section also prints no pH. No pH-only titration or buffer-matched stock reported."
+ },
+ {
+  "unit": "U02",
+  "answer": {
+   "ph_control": "not reported",
+   "map_pH": "pH 6.5 (20 mM Na phosphate, 200 mM NaCl)",
+   "affinity_pH": "NMR-derived Kd at pH 6.5; FA displacement at pH 7 (20 mM Na phosphate); ITC (protein variants) pH 7.5",
+   "pH_mismatch": true
+  },
+  "quote": "DMSO-D_6_ was added to maintain a constant concentration (2% vol/vol).",
+  "notes": "Compounds titrated from DMSO-D6 stocks into buffer; only the DMSO level is held constant. No pH-only titration or statement that the stock was buffered/pH-checked. pH differs between NMR (6.5) and FA/ITC (7.0/7.5)."
+ },
+ {
+  "unit": "U04",
+  "answer": {
+   "ph_control": "not applicable",
+   "map_pH": "no residue-level NMR map (ligand-observed 1H/WaterLOGSY only; buffer pH not printed)",
+   "affinity_pH": "SPR in PBST pH 7.4",
+   "pH_mismatch": null
+  },
+  "quote": "",
+  "notes": "K53: ligand-observed 1H NMR and WaterLOGSY only, no protein chemical-shift map."
+ },
+ {
+  "unit": "U06",
+  "answer": {
+   "ph_control": "not applicable",
+   "map_pH": "none",
+   "affinity_pH": "not printed",
+   "pH_mismatch": null
+  },
+  "quote": "",
+  "notes": "No NMR in the paper; evidence is gel-ABPP, cell assays, mutagenesis."
+ },
+ {
+  "unit": "U07",
+  "answer": {
+   "ph_control": "not reported",
+   "map_pH": "pH 6.3 (5 mM Na phosphate, 200 mM NaCl, 5% DMSO-D6) for TOCSY",
+   "affinity_pH": "MST pH 6.8 (50 mM PB, 150 mM NaCl); SPR in 1x PBS-P (pH not printed)",
+   "pH_mismatch": true
+  },
+  "quote": "Samples of 200 μM p53 TAD1 binder treatment for 100 μM p53 TAD1 peptide, shuffled peptide and amino acid l-tryptophan in 5 mM Na phosphate, pH 6.3, 200 mM NaCl, 5% DMSO-D_6_, and 95% D_2_O were prepared for 2D ^1^H–^1^H TOCSY spectra, respectively.",
+  "notes": "Controls are a shuffled-sequence peptide and Trp (specificity controls), not a pH-only titration; no statement that ligand stock was pH-matched. Same buffer composition printed for all samples, but no pH check after ligand addition. Map pH 6.3 vs MST pH 6.8."
+ },
+ {
+  "unit": "U08",
+  "answer": {
+   "ph_control": "not applicable",
+   "map_pH": "no NMR chemical-shift map in supplied text (NMR only for compound characterisation)",
+   "affinity_pH": "ITC pH 7.0 (20 mM Na phosphate, 2% DMSO)",
+   "pH_mismatch": null
+  },
+  "quote": "",
+  "notes": "Neither NUPR1 paper reports protein HSQC/CSP data; only ITC and cell assays."
+ },
+ {
+  "unit": "U10",
+  "answer": {
+   "ph_control": "not reported",
+   "map_pH": "pH 7.5 (50 mM NaH2PO4/Na2HPO4) for p53/FOXO4 samples; pH 6.5 for FOXO4-LRI relaxation samples",
+   "affinity_pH": "ITC 20 mM Hepes pH 7.0",
+   "pH_mismatch": true
+  },
+  "quote": "All samples were in 50 mM NaH_2_PO_4_/Na_2_HPO_4_, pH 7.5 and 10 % D_2_O was added for the lock.",
+  "notes": "FOXO4-DRI is a peptide titrated into 15N-p53; no pH-only or buffer-matched control stated. Map pH 7.5 (6.5 for one sample) vs ITC pH 7.0."
+ },
+ {
+  "unit": "U11",
+  "answer": {
+   "ph_control": "not applicable",
+   "map_pH": "none",
+   "affinity_pH": "FP assay pH 7.4 (20 mM Tris, 500 mM NaCl, imidazole); SPR pH not printed",
+   "pH_mismatch": null
+  },
+  "quote": "",
+  "notes": "No NMR map in the paper (SPR, FP, cell/in vivo)."
+ },
+ {
+  "unit": "U14",
+  "answer": {
+   "ph_control": "not reported",
+   "map_pH": "not printed",
+   "affinity_pH": "not printed",
+   "pH_mismatch": null
+  },
+  "quote": "Furthermore, it has recently been reported that heteronuclear single-quantum coherence spectra (HSQCs) of disordered proteins are highly prone to false-positive characterization of ligand interactions due to artifacts arising from mismatched pH.[36]",
+  "notes": "Main text reports tiny protein-detected CSPs (<12 ppb, Figs S6-S8) and cites pH-mismatch artefacts, but prints no pH, buffer or pH-matched stock/pH-only control; 19F relaxation is the primary evidence. The paper itself notes the 1D changes could be mistaken for mismatched buffers."
+ },
+ {
+  "unit": "U15",
+  "answer": {
+   "ph_control": "not applicable",
+   "map_pH": "no NMR map",
+   "affinity_pH": "fluorescence/FA/gel assays pH 7.0 (20 mM Tris-HCl)",
+   "pH_mismatch": null
+  },
+  "quote": "",
+  "notes": "TREX1 evidence is crystallography, FA, tryptophan fluorescence; no NMR."
+ },
+ {
+  "unit": "U17",
+  "answer": {
+   "ph_control": "not reported",
+   "map_pH": "pH 6.8 (25 mM sodium phosphate)",
+   "affinity_pH": "SPR running buffer pH 6.8; ThT/nESI-MS pH 6.8",
+   "pH_mismatch": false
+  },
+  "quote": "NMR samples were prepared by diluting the peptide stock in 25 mM sodium phosphate buffer, pH 6.8 at a concentration of 20 μM containing 8% (v/v) D_2_O. DMSO (final concentration 2% (v/v)) or small molecule (final concentration: 100 µM for YX-I-1 and 20 µM for YX-A-1) was then added.",
+  "notes": "Reference spectrum is peptide + 2% DMSO in the same pH 6.8 buffer (vehicle-matched), and YX-A-1 gives no CSPs, but there is no pH-only titration nor stated pH-adjusted/buffered stock (stocks are 25 mM in 100% DMSO). Map and affinity assays at same pH."
+ },
+ {
+  "unit": "U18",
+  "answer": {
+   "ph_control": "not applicable",
+   "map_pH": "none (no NMR in paper)",
+   "affinity_pH": "SPR PBS pH 7.4; incubation/MS buffer 20 mM HEPES pH 7.4; MST pH not printed",
+   "pH_mismatch": null
+  },
+  "quote": "",
+  "notes": "No HSQC/CSP data for BU3-12; evidence is MST, SPR, intact MS."
+ },
+ {
+  "unit": "U19",
+  "answer": {
+   "ph_control": "not applicable",
+   "map_pH": "none (NMR only for synthesis characterisation)",
+   "affinity_pH": "not printed",
+   "pH_mismatch": null
+  },
+  "quote": "",
+  "notes": "Covalent chemoproteomic study; no protein NMR map."
+ },
+ {
+  "unit": "U20",
+  "answer": {
+   "ph_control": "not reported",
+   "map_pH": "not printed",
+   "affinity_pH": "not printed",
+   "pH_mismatch": null
+  },
+  "quote": "^15^N–^1^H HSQC titration experiments of this compound with αS bound to POPG were performed as described previously (37).",
+  "notes": "Map is a displacement/intensity titration of liposome-bound alpha-syn; reference is protein without liposomes, not a pH control. pH of the titration is not printed (only SDS-assignment buffer pH 5.5 is). 1% DMSO reference used in cross-linking, not NMR."
+ },
+ {
+  "unit": "U21",
+  "answer": {
+   "ph_control": "not reported",
+   "map_pH": "not printed",
+   "affinity_pH": "not printed",
+   "pH_mismatch": null
+  },
+  "quote": "",
+  "notes": "HN/CACO/HC-TROSY CSPs of C-alpha-syn with fasudil, reference spectra of free protein only; buffer/pH details deferred to Supporting Information. No pH control stated in main text."
+ },
+ {
+  "unit": "U22",
+  "answer": {
+   "ph_control": "not reported",
+   "map_pH": "not printed",
+   "affinity_pH": "not printed",
+   "pH_mismatch": null
+  },
+  "quote": "",
+  "notes": "HSQC CSP map for iminosugar 3 (Fig 1) with reference spectrum only; NMR buffer, pH, stock details only in Supporting Information; no pH control in main text."
+ },
+ {
+  "unit": "U31",
+  "answer": {
+   "ph_control": "reported",
+   "map_pH": "pH 7 (10 mM Na2HPO4/NaH2PO4); also pH 4.5 (10 mM sodium acetate)",
+   "affinity_pH": "ITC pH 7 (same buffer); STD pH 7; DMR immobilisation in acetate pH 5; SAXS pH 7.0",
+   "pH_mismatch": false
+  },
+  "quote": "Proteins, peptides and porphyrins were in the same buffer: 10 mM CH_3_COONa pH 4.5 or 10 mM Na_2_HPO_4_/NaH_2_PO_4_ pH 7.",
+  "notes": "Protein, peptide and porphyrin were prepared in the same buffer (buffer-matched ligand); ITC also uses same buffer for protein and ligand. The pH 4.5 titration (His protonated, CSPs negligible) is a mechanistic comparison, not a pH-only titration without ligand."
+ },
+ {
+  "unit": "U32",
+  "answer": {
+   "ph_control": "not reported",
+   "map_pH": "not printed",
+   "affinity_pH": "enzyme/binding assays pH 6.5 (50 mM Hepes); ITC pH 7.0 (50 mM HEPES, 2% DMSO, protein dialysed)",
+   "pH_mismatch": null
+  },
+  "quote": "No chemical shift perturbations (CSPs) were detected upon addition of MSI-1436 to PTP1B_1-301_; however, NMR CSP mapping showed that Arg371, Arg373 and Val375 in α9′ and residues Leu299, His310, Ile311, Val334 and Ser393, were most affected by MSI-1436 binding to PTP1B_1-393_ (Fig. 4c, d)",
+  "notes": "The PTP1B(1-301) no-CSP spectrum is an internal specificity control but not a pH control; NMR buffer/pH not printed in the supplied text. ITC buffer pH 7.0 and activity assay pH 6.5 are printed; NMR pH unknown so mismatch cannot be determined."
+ },
+ {
+  "unit": "U33",
+  "answer": {
+   "ph_control": "not reported",
+   "map_pH": "pH 6.6 (NMR buffer, 200 mM NaCl, 2% DMSO-d6, 37 C)",
+   "affinity_pH": "phase-separation/other in vitro assays pH 7.4 (20 mM sodium phosphate)",
+   "pH_mismatch": true
+  },
+  "quote": "Samples contained NMR buffer (above) at pH 6.6 with 200 mM NaCl and 2% DMSO-d_6_.",
+  "notes": "Free and compound samples at 1:1 in matched buffer/DMSO, but no pH-only titration or buffered-stock statement; the pH 6.6 choice is explained as reducing amide exchange. Map pH 6.6 vs pH 7.4 for assignment/phase-separation assays; no direct affinity (Kd) measurement printed for 1aa."
+ },
+ {
+  "unit": "U34",
+  "answer": {
+   "ph_control": "reported",
+   "map_pH": "pH 7.0 (HSQC/CSP residue mapping, repeated at pH 5.0) in 10.1021/acschemneuro.2c00782, whose Methods also print 'pH 6 phosphate buffer'; not printed in 10.7554/eLife.97709 (all-atom MD of the fasudil map) or for the docking site in 10.1038/s41589-024-01580-x",
+   "affinity_pH": "pH 4.8 and pH 8 (SPR K_D, 10.1038/s41589-024-01580-x); SPR running buffer printed as 'sodium phosphate (20 mM, 1 mM EDTA, variable pH)'",
+   "same_pH": false
+  },
+  "quote": "The binding was tested under the conditions of the αS secondary nucleation assay (pH 4.8), and also at pH 8, allowing direct comparison to the secondary nucleation conditions of Aβ42, which were tested as a negative control in Fig. 4d.",
+  "notes": "Three papers read in full. (1) 10.1021/acschemneuro.2c00782 is entirely a pH-control study: it repeats aSyn HSQC at pH 7.4-4.5, uses a micro-pH electrode plus the His50 resonance as an internal pH calibration, and shows DOPA CSPs are a pH artefact unless pH is corrected (apo pH 7.0 vs DOPA pH 7.0, apo pH 5.0 vs DOPA pH 5.0). Residue-level maps there are at pH 7.0 (compound runs) and pH 5.0 (DOPA); its NMR Methods paragraph inconsistently prints 'pH 6 phosphate buffer'. (2) 10.1038/s41589-024-01580-x repeats SPR affinity for I4.05 at pH 4.8 (K_D 68 nM) and pH 8 (K_D 13 nM) and explains the pH choice (aSyn pI 4.7 vs Abeta42), so the binding effect is explicitly shown not to be pH-specific; its aggregation kinetics are pH 4.8, RT-QuIC pH 8, uFFE pH 7.4, seeds pH 6.5. (3) 10.7554/eLife.97709 (fasudil, MD + beta-VAE/MSM, the residue-level entropy/contact map for fasudil) contains the string 'pH' zero times - no pH is printed anywhere; its conditions are 50 mM NaCl explicit-solvent MD. So ph_control is 'reported' at unit level, but it comes from the two companion papers, not from the fasudil mapping paper. map and affinity pH values never coincide (7.0/5.0 vs 4.8/8), hence same_pH false."
+ },
+ {
+  "unit": "U35",
+  "answer": {
+   "ph_control": "not-reported",
+   "map_pH": "pH 6.8 (all NMR in 10.1016/j.bpc.2020.106531; one HSQC figure at pH 7.4); not printed in 10.1021/acs.jctc.9b00599 (REST MD)",
+   "affinity_pH": "not printed",
+   "same_pH": "cannot tell"
+  },
+  "quote": "All NMR measurements were carried out in 45 mM Tris-HCl, 20 mM KCl, pH 6.8 with 2% D_2_O and 0.15 mM DSS.",
+  "notes": "Both papers read in full. 10.1021/acs.jctc.9b00599 is the only small-molecule paper of the pair (homotaurine and scyllo-inositol with Abeta42 monomer, 16-replica REST MD, 160 us per system, CHARMM36m/CGenFF/TIP3P). It contains one single occurrence of 'pH', in the descriptive phrase 'HT is a zwitterion at the physiological pH'; no buffer, no simulated protonation condition, no second pH, and no measured affinity at all - its binding readout is residue contact probability, explicitly 'non-specific' and 'transient', with no K_d. So nothing addresses whether the small-molecule structural effect is pH dependent: ph_control not-reported and affinity_pH not printed. 10.1016/j.bpc.2020.106531 is a ligand-free multinuclear NMR/urea-denaturation study of the transient C-terminal beta-sheet; all its NMR is at pH 6.8 (one Abeta42-A42C-MTSL HSQC figure at pH 7.4), and it does control pH for ITS OWN effect - it states that the I32-to-C-terminus residues it analyses 'are quite insensitive to the precise pH value' and attributes N-terminal perturbations to His protonation by correlating them with a measured pH dependence (SI Figure S3). That is a pH control for a ligand-free structural effect, not for ligand binding, so I did not count it for ph_control; flagging it as the one arguable call in this unit. same_pH is 'cannot tell' because no affinity pH exists to compare."
+ },
+ {
+  "unit": "U36",
+  "answer": {
+   "ph_control": "not-reported",
+   "map_pH": "pH 6.5 (thermal shift assay on PDID/pPDID, 20 mM HEPES or Tris-HCl); residue/phosphosite-level NPS-peptide and immobilized-compound binding at pH 7.9; AlphaScreen pNPS-interaction competition at pH 7.3 (pH 6.5 HEPES for BRCT1/2 and H4-peptide versions)",
+   "affinity_pH": "pH 7.4 (MST K_d, 50 mM HEPES labeling buffer)",
+   "same_pH": false
+  },
+  "quote": "In brief, untagged PDID proteins, including phosphorylated Sf9-pPDID, unphosphorylated Bac-PDID, and λPPase-dephosphorylated Sf9-pPDID, were first incubated with Sulfo-Cyanine5.5 NHS ester (Lumiprobe, 23020) in buffer containing 50 mM HEPES (pH 7.4) and 150 mM NaCl at 4°C for 2 hours according to the manufacturer’s instruction.",
+  "notes": "Both papers read. 10.1016/j.molcel.2023.11.022 (compound 14, methoxy analogue 90, ZM145 vs the BRD4 PDID/pNPS) prints pH for every buffer but never tests pH: no assay is repeated at a second pH and nothing is said about pH dependence or a pH artefact, so ph_control is not-reported. The pH values are also mutually inconsistent across the assays that support the same claim - verbatim, 'TSA[52],[53] was performed as described.[110] Briefly, PDID/compound mix (each in final 25 μM, 10 μl per well) was added into a 384-well PCR plate (Bio-Rad, HSP3801) in assay buffer containing 20 mM HEPES (pH 6.5) for untagged PDID or 20 mM Tris-HCl (pH 6.5) for FLAG-tagged PDID, 100 mM NaCl, 2.5% glycerol, and 5x SYBRO Orange (Invitrogen, S6650).' for the structural/thermostability readout at pH 6.5, versus pH 7.4 for the MST K_d quoted above, pH 7.3 for AlphaScreen IC50, and 'pH7.9 at 4°C' for the immobilized NPS-peptide and biotinylated-14/90 pulldowns. There is no residue-resolved structural method (no NMR of PDID, no crystal/cryo-EM); residue-level resolution comes from phosphosite mutants (8E, 7A, dNPS, single/multiple S/T alanine) and synthetic NPS peptides. The 2026 paper, 10.1016/j.molcel.2026.07.004, is a review of BRD4 biology and of this inhibitor class and contains no occurrence of 'pH' at all (all apparent hits are 'ph' inside words such as phosphorylation), so it adds no condition. map (pH 6.5) and affinity (pH 7.4) differ, hence same_pH false."
+ }
+]

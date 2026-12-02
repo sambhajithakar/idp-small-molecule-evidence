@@ -1,0 +1,13 @@
+{
+ "unit": "U02",
+ "tier": "A",
+ "best_compound": "SJ403 (Group 2 fragment; SJ710 Group 1)",
+ "decisive_quote": "However, the two doubly mutated p27-KID variants exhibited only very weak CSPs within the F_87_YY_89_ aromatic cluster (Suppl. Fig. 5c,f).",
+ "residue_map": true,
+ "confirmation": "mutagenesis-binding",
+ "ph_control": "not reported",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "confidence": "medium",
+ "notes": "HSQC titrations map SJ710 and SJ403 binding to W60/W76/F87-Y89 regions of p27-KID. Trp and Phe/Tyr to Ala/Phe mutants were re-titrated and lost or weakened CSPs, so the readout is compound binding. The 2021 analogues (SJ749/755/757) were mapped by CSP only, with Kd 140-390 uM, and fall at or below this tier."
+}

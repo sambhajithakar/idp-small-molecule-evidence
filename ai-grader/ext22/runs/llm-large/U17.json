@@ -1,0 +1,13 @@
+{
+ "unit": "U17",
+ "tier": "B",
+ "best_compound": "YX-I-1",
+ "decisive_quote": "Accordingly, the K_d_ and binding stoichiometry of YX-I-1 binding to hIAPP could be determined using the modified Stern-Volmer equation (see Methods), yielding values of 32 μM and ~1:1, respectively (Supplementary Table 2).",
+ "residue_map": true,
+ "confirmation": "none",
+ "ph_control": "not reported",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "confidence": "medium",
+ "notes": "HMQC CSPs for YX-I-1 map to residues 10-14, 17-20, 23-28 and Tyr37; fluorescence quenching Kd 32 uM and SPR (~240 uM) show direct binding, nESI-MS too. No mutagenesis or structure confirms the map (S20G is a natural variant, used only for NMR/aggregation comparison); YX-A-1 binds weakly/not at all, EGCG Kd ~13-40 uM."
+}

@@ -1,0 +1,14 @@
+{
+ "unit": "U06",
+ "tier": "B",
+ "blocking_criterion": "mutagenesis_readout_is_not_binding",
+ "decisive_quote": "The only modification found was on cysteine C203",
+ "confidence": "",
+ "trace": [
+  "ligand_class=small-molecule",
+  "direct_binding=True",
+  "residue_map=True",
+  "confirmation=mutagenesis-other-readout"
+ ],
+ "notes": "[CRAG] blocking criterion: mutagenesis_readout_is_not_binding"
+}

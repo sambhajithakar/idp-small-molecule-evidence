@@ -1,0 +1,13 @@
+{
+ "unit": "U14",
+ "tier": "B",
+ "best_compound": "5-fluoroindole",
+ "decisive_quote": "The analysis gave a K_d_ of 260 ± 110 μM (Figure 3a,b), a k_off_ of 800 ± 500 s^–1^ (Figure 3a,c), a τ_c,F_ of 27.0 ± 1.3 ps, a τ_c,B_ of 46 ± 10 ps (Figure 3b,c), and a D_B_ of (1.5 ± 0.6) × 10^–9^ m^2^ s^–1^.",
+ "residue_map": false,
+ "confirmation": "none",
+ "ph_control": "not applicable",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "confidence": "high",
+ "notes": "Ligand-detected 19F relaxation/CSP/DOSY titration gives direct binding. Protein-detected CSPs are minimal (<12 ppb at a few residues) and there is no confirming mutagenesis or structure, so not A."
+}

@@ -1,0 +1,13 @@
+{
+ "unit": "U04",
+ "tier": "B",
+ "best_compound": "K53",
+ "decisive_quote": "Surface plasmon resonance (SPR) assays using the AR-NTD-AF1 fragment revealed its direct binding with a dissociation constant (K_D_) of 2.41 × 10⁻⁵ M (Fig. 6e).",
+ "residue_map": false,
+ "confirmation": "none",
+ "ph_control": "not applicable",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "confidence": "high",
+ "notes": "Direct binding is shown by SPR, ligand-observed 1H NMR line broadening and WaterLOGSY on AF1. There is no residue-level map and the binding pose is computational only, so not A."
+}

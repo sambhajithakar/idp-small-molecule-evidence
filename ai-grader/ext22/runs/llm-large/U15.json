@@ -1,0 +1,13 @@
+{
+ "unit": "U15",
+ "tier": "A",
+ "best_compound": "NSC37215",
+ "decisive_quote": "Instead of the active site, all of the tested inhibitors bind mTREX1 at a novel modulation site formed by α8 (180–188 a.a) and α7–α8 loop (Fig. 2A and B). The α7–α8 loop is fully resolved in the bound protomer but remains unstructured in the other, indicating inhibitor binding-coupled disordered-to-ordered transition.",
+ "residue_map": true,
+ "confirmation": "structure",
+ "ph_control": "not applicable",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "confidence": "medium",
+ "notes": "Co-crystal structures (PDB 9KJG-9KJS) with NSC37203, NSC37204, NSC37215 give residue-level contacts; ITF Kd measured for NSC37215. No NMR map or binding-readout mutagenesis, so A rests on reading an experimental complex structure as satisfying the map-plus-structure criterion; strict reading would give B. NSC37203/37204 lack a Kd (precipitation/interference)."
+}

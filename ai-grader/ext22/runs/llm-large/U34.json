@@ -1,0 +1,13 @@
+{
+  "unit": "U34",
+  "tier": "C",
+  "best_compound": "fasudil",
+  "decisive_quote": "Fasudil has been experimentally reported to curb the aggregation of αS both in vivo and in vitro.",
+  "residue_map": false,
+  "confirmation": "none",
+  "ph_control": "not applicable",
+  "covalent": false,
+  "reactivity_matched_control": "not applicable",
+  "confidence": "medium",
+  "notes": "For fasudil the only evidence in the supplied papers is all-atom MD/Markov-state simulation plus anti-aggregation activity cited from earlier work; per Step 3.3 simulation-derived residue contact profiles are not a map and cannot support B or A. The iterative-learning leads (I4.05, I3.02 etc.) do have biophysical binding (SPR, K_D 68 nM at pH 4.8 and 13 nM at pH 8) but to aSyn fibrils, and the paper itself states 'Support for this mechanism of action comes from the observations that the molecules function at substoichiometric ratios, discounting monomer interactions, and also show negligible effect on elongation.', so that binding claim is not about the disordered protein and under Step 1 those compounds would be excluded rather than scored B; the unit is therefore graded on fasudil. Ambiguity: a grader who read the ML leads as in-scope for full-length aSyn could argue EXCLUDED for the whole unit instead of C. The third supplied paper (acschemneuro 2c00782) is a pH-control/HSQC methods study on EGCG, baicalin, dopamine, DEM, BAY and RO and contains neither fasudil nor the ML compounds, so it contributes no evidence for the named ligands."
+}

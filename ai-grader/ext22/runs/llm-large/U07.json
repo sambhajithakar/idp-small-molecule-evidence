@@ -1,0 +1,13 @@
+{
+ "unit": "U07",
+ "tier": "B",
+ "best_compound": "PKUMDL-RH-1047",
+ "decisive_quote": "We then measured the binding strength of 1047 to the p53 TAD1 peptide using SPR, and the equilibrium dissociation constant (K_D_) was 13.8 ± 4.8 μM",
+ "residue_map": false,
+ "confirmation": "none",
+ "ph_control": "not applicable",
+ "covalent": false,
+ "reactivity_matched_control": "not applicable",
+ "confidence": "medium",
+ "notes": "SPR on the TAD1 peptide establishes direct binding. NMR gives only aromatic-proton TOCSY CSPs (W23) on a peptide with no confirming mutation or structure, and the pose is MD/docking, so not A. 1050 is in the same position."
+}

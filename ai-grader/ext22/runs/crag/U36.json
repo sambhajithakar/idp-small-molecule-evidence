@@ -1,0 +1,14 @@
+{
+ "unit": "U36",
+ "tier": "B",
+ "blocking_criterion": "no_residue_level_map",
+ "decisive_quote": "Collectively, these analyses demonstrate 14 and 90 target the pNPS of BRD4.",
+ "confidence": "",
+ "trace": [
+  "ligand_class=small-molecule",
+  "direct_binding=True",
+  "residue_map=False",
+  "confirmation=mutagenesis-binding"
+ ],
+ "notes": "[CRAG] blocking criterion: no_residue_level_map"
+}

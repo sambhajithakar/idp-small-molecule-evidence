@@ -1,0 +1,13 @@
+{
+  "unit": "U36",
+  "tier": "B",
+  "best_compound": "compound 14 (bis-indolyl thiazole)",
+  "decisive_quote": "Results showed the equilibrium dissociation constant (Kd) of 14 was 12.9 μM for Sf9-pPDID, 157.9 μM for λPPase-dephosphorylated Sf9-pPDID, and ~1.0 mM for Bac-PDID (Figure 3C), validating the requirement of NPS phosphorylation for 14 binding.",
+  "residue_map": false,
+  "confirmation": "mutagenesis-binding",
+  "ph_control": "not applicable",
+  "covalent": false,
+  "reactivity_matched_control": "not applicable",
+  "confidence": "high",
+  "notes": "Direct binding to the phospho-NPS segment of the BRD4 PDID is established biophysically by microscale thermophoresis (Kd 12.9 uM for Sf9-pPDID vs ~1.0 mM for unphosphorylated PDID), supported by thermal-shift assay and by immobilized biotinylated-14/90 pulldowns that bind wild-type Sf9-pPDID and the 8E phosphomimetic but not NPS-deleted pPDID or unphosphorylated PDID. Those construct/phosphosite experiments are read out as binding, but there is no residue-level map (no HSQC/CSP, PRE or MS site assignment) and no structure or model of the complex anywhere in the supplied text, so Tier A cannot be reached - the confirmation has nothing to confirm. Methoxy analogue 90 is the more potent compound (AlphaScreen IC50 1.6 uM vs 5.1 uM; dTm 12.5 vs 9.5 C) and also binds directly, but no Kd was measured for it, so 14 is listed as best-supported; both sit at B. Caveat: the PDID construct (aa 287-530) contains the folded BD2 as well as the disordered NPS, though the phosphorylation dependence localises compound binding to the disordered NPS. The second supplied paper (molcel 2026.07.004) is a review and adds no new primary binding data."
+}

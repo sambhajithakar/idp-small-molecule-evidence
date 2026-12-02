@@ -1,0 +1,13 @@
+{
+  "unit": "U35",
+  "tier": "C",
+  "best_compound": "homotaurine (HT); scyllo-inositol (SI) equally supported",
+  "decisive_quote": "In this communication, we aim at studying how HT and SI act as inhibitors for preventing Aβ42 self-aggregation using atomistic MD simulation.",
+  "residue_map": false,
+  "confirmation": "none",
+  "ph_control": "not applicable",
+  "covalent": false,
+  "reactivity_matched_control": "not applicable",
+  "confidence": "medium",
+  "notes": "The only named small molecules in the supplied text are homotaurine and scyllo-inositol, and the sole evidence for their interaction with the Abeta42 monomer is replica-exchange MD: per-residue contact probabilities described as 'transient and no long-lived' and a 'non-specific binding mechanism', which Step 3.3 bars from supporting a map; their anti-aggregation/clinical activity is only cited from prior literature. No ITC, SPR, NMR titration or other biophysical binding measurement for either compound appears in either paper. The second supplied paper (bpc 2020 106531) is an NMR chemical-denaturation study of the Abeta1-42 monomer using urea and short reference pentapeptides; urea is a denaturant, not a drug-like ligand, so it adds no gradeable compound. Ambiguity: the unit's 'multiple small molecules' is read here as HT and SI."
+}

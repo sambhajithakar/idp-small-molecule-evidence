@@ -1,0 +1,14 @@
+{
+ "unit": "U32",
+ "tier": "B",
+ "blocking_criterion": "mutagenesis_readout_is_not_binding",
+ "decisive_quote": "NMR CSP mapping showed that Arg371, Arg373 and Val375 in α9′ and residues Leu299, His310, Ile311, Val334 and Ser393, were most affected by MSI-1436 binding",
+ "confidence": "",
+ "trace": [
+  "ligand_class=small-molecule",
+  "direct_binding=True",
+  "residue_map=True",
+  "confirmation=mutagenesis-other-readout"
+ ],
+ "notes": "[CRAG] blocking criterion: mutagenesis_readout_is_not_binding"
+}
