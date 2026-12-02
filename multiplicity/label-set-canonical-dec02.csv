@@ -1,0 +1,21 @@
+name,uniprot,start,end,length,tier,mechanism,coordinate_provenance
+mdm2-lid,Q00987,12,25,14,A,pocket-like,verified: V14/T16/Q18/I19/E23 all match
+p27-kid,P46527,58,105,48,A,pocket-like/oligomer,verified: W60 N61 E75 W76 Q77 Y88 Y89
+ar-tau5,P10275,332,450,119,B,oligomer-stabilising,CORRECTED +2 from lit. 330-448; RDYY/AWAAAAAQ/WHTLF anchored
+asyn-full,P37840,1,140,140,B,remodelling,full length
+myc-c203,P01106,193,213,21,A,covalent capture,verified: E202 C203 D205 match; this paper uses canonical-454 numbering
+p53-tad1,P04637,1,44,44,B,unresolved,verified: W23 K24 F54 T55
+nupr1,O60356,1,82,82,B,unresolved,full length
+abeta42,P05067,672,713,42,B,remodelling,verified: D672 A673 E674 F675
+tau-full,P10636,1,758,758,B,unresolved,full length
+trex1,Q91XB0,167,178,12,A,pocket-like,"UNVERIFIED: both boundaries Ser, no anchor residue available"
+hiapp,P10997,34,70,37,B,remodelling,verified: K34 C35 Y70
+myc-c171,P01106,176,196,21,B,covalent capture,CORRECTED +15 from lit. 161-181; EN4 Cys171 = canonical C186
+ar-c129,P10275,121,141,21,B,covalent capture,CORRECTED +2 from lit. 119-139; Cys129 = canonical C131
+myc-site1,P01106,417,424,8,B,pocket-like,CORRECTED +15 from lit. 402-409; YILSVQAE anchored at 417-424
+myc-site2,P01106,381,390,10,B,pocket-like,CORRECTED +15 from lit. 366-375; RRNELKRSFF anchored at 381-390
+myc-site3,P01106,390,400,11,B,pocket-like,CORRECTED +15 from lit. 375-385; FALRDQIPELE anchored at 390-400
+asyn-cterm,P37840,119,137,19,B,remodelling,verified: A124 Y125 E126 Y133 Y136
+asyn-nterm,P37840,1,40,40,B,unresolved,"N-terminal 40, PcTS R2 enhancement"
+prnp-or,P04156,60,67,8,B,remodelling,verified: P60 W65 Q67
+ptp1b-a9,P18031,367,394,28,B,pocket-like,verified: V370 S372 R373
