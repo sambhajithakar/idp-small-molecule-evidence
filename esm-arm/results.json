@@ -1,0 +1,37 @@
+[
+ {
+  "arm": "ESM-2 embedding, 32-d (primary, mean-difference projection)",
+  "auroc": 0.9083798882681564,
+  "lo": 0.849969011245584,
+  "hi": 0.9480966180987072,
+  "p": 0.009900990099009901
+ },
+ {
+  "arm": "aromatic fraction, 1 parameter (same procedure)",
+  "auroc": 0.5597765363128492,
+  "lo": 0.4078828244659933,
+  "hi": 0.7198033914055945,
+  "p": 0.3465346534653465
+ },
+ {
+  "arm": "region length, 1 parameter \u2014 the known confound (same procedure)",
+  "auroc": 0.16815642458100558,
+  "lo": 0.09655737979982718,
+  "hi": 0.2663168826852774,
+  "p": 0.9900990099009901
+ },
+ {
+  "arm": "ESM-2 embedding, 32-d, centroid cosine (secondary)",
+  "auroc": 0.7994413407821229,
+  "lo": 0.7178365606910501,
+  "hi": 0.8823697873063712,
+  "p": 0.009900990099009901
+ },
+ {
+  "arm": "ESM-2 embedding, 32-d, L2 logistic (secondary)",
+  "auroc": 0.8578212290502794,
+  "lo": 0.709235947435354,
+  "hi": 0.933815896371186,
+  "p": null
+ }
+]
