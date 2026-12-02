@@ -1,0 +1,6 @@
+results.json
+results*.json
+*.json.manifest.json
+.venv/
+__pycache__/
+embeddings-*.csv
