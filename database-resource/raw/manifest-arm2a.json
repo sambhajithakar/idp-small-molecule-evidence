@@ -1,0 +1,316 @@
+[
+ {
+  "protein": "PGC-1 alpha (PPARGC1A)",
+  "symbol": "PPARGC1A",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL6116",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Peroxisome proliferator-activated receptor gamma coactivator 1-alpha",
+    "uniprot_accession": "Q9UBK2"
+   }
+  ],
+  "total_activities": 32,
+  "returned_activities": 32,
+  "kd_count": 1,
+  "ki_count": 0,
+  "notes": "per-target: CHEMBL6116 unfiltered total=32 rows=32, Kd 1, Ki 0 retries recorded verbatim in the per-protein file; all attempts (including upstream 500s and timeouts) are preserved as calls"
+ },
+ {
+  "protein": "TDP-43 (TARDBP)",
+  "symbol": "TARDBP",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL2362981",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "TAR DNA-binding protein 43",
+    "uniprot_accession": "Q13148"
+   },
+   {
+    "target_chembl_id": "CHEMBL5465339",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "TAR DNA-binding protein 43",
+    "uniprot_accession": "Q921F2"
+   }
+  ],
+  "total_activities": 40126,
+  "returned_activities": 1001,
+  "kd_count": 3,
+  "ki_count": 0,
+  "notes": "per-target: CHEMBL2362981 unfiltered total=40125 rows=1000, Kd 3, Ki 0 | CHEMBL5465339 unfiltered total=1 rows=1, Kd 0, Ki 0 responses with >200 rows trimmed to the agreed row schema; count/total/summary kept verbatim retries recorded verbatim in the per-protein file; all attempts (including upstream 500s and timeouts) are preserved as calls"
+ },
+ {
+  "protein": "HNRNPA1",
+  "symbol": "HNRNPA1",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL1955709",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Heterogeneous nuclear ribonucleoprotein A1",
+    "uniprot_accession": "P09651"
+   }
+  ],
+  "total_activities": 8,
+  "returned_activities": 8,
+  "kd_count": 1,
+  "ki_count": 0,
+  "notes": "per-target: CHEMBL1955709 unfiltered total=8 rows=8, Kd 1, Ki 0 retries recorded verbatim in the per-protein file; all attempts (including upstream 500s and timeouts) are preserved as calls"
+ },
+ {
+  "protein": "FUS",
+  "symbol": "FUS",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL5724679",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "RNA-binding protein FUS",
+    "uniprot_accession": "P35637"
+   }
+  ],
+  "total_activities": 10,
+  "returned_activities": 10,
+  "kd_count": 2,
+  "ki_count": 0,
+  "notes": "per-target: CHEMBL5724679 unfiltered total=10 rows=10, Kd 2, Ki 0 retries recorded verbatim in the per-protein file; all attempts (including upstream 500s and timeouts) are preserved as calls"
+ },
+ {
+  "protein": "huntingtin (HTT)",
+  "symbol": "HTT",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL228",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Sodium-dependent serotonin transporter",
+    "uniprot_accession": "P31645"
+   },
+   {
+    "target_chembl_id": "CHEMBL5514",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Huntingtin",
+    "uniprot_accession": "P42858"
+   },
+   {
+    "target_chembl_id": "CHEMBL2095201",
+    "target_type": "SELECTIVITY GROUP",
+    "pref_name": "Monoamine transporters; serotonin & dopamine",
+    "uniprot_accession": [
+     "P31645",
+     "Q01959"
+    ]
+   },
+   {
+    "target_chembl_id": "CHEMBL2111346",
+    "target_type": "SELECTIVITY GROUP",
+    "pref_name": "Serotonin and norepinephrine transporters (SERT/NET)",
+    "uniprot_accession": [
+     "P31645",
+     "P23975"
+    ]
+   },
+   {
+    "target_chembl_id": "CHEMBL2363064",
+    "target_type": "PROTEIN FAMILY",
+    "pref_name": "Monoamine transporter",
+    "uniprot_accession": [
+     "P31645",
+     "Q01959",
+     "P23975"
+    ]
+   },
+   {
+    "target_chembl_id": "CHEMBL4296121",
+    "target_type": "PROTEIN-PROTEIN INTERACTION",
+    "pref_name": "Baculoviral IAP repeat-containing protein 3/Huntingtin",
+    "uniprot_accession": [
+     "Q13489",
+     "P42858"
+    ]
+   },
+   {
+    "target_chembl_id": "CHEMBL6193806",
+    "target_type": "PROTEIN-PROTEIN INTERACTION",
+    "pref_name": "Baculoviral IAP repeat-containing protein 2/Huntingtin",
+    "uniprot_accession": [
+     "Q13490",
+     "P42858"
+    ]
+   }
+  ],
+  "total_activities": 35514,
+  "returned_activities": 2023,
+  "kd_count": 26,
+  "ki_count": 0,
+  "notes": "non-qualifying records listed but not queried: CHEMBL2095201 (SELECTIVITY GROUP); CHEMBL2111346 (SELECTIVITY GROUP); CHEMBL2363064 (PROTEIN FAMILY) per-target: CHEMBL228 unfiltered total=16252 rows=1000, Kd 23, Ki FAILED | CHEMBL5514 unfiltered total=19239 rows=1000, Kd 3, Ki 0 | CHEMBL4296121 unfiltered total=23 rows=23, Kd 0, Ki FAILED | CHEMBL6193806 unfiltered FAILED, Kd FAILED, Ki FAILED failed calls: CHEMBL228 Ki call failed on every attempt; CHEMBL4296121 Ki call failed on every attempt; CHEMBL6193806 unfiltered call failed on every attempt; CHEMBL6193806 Kd call failed on every attempt; CHEMBL6193806 Ki call failed on every attempt responses with >200 rows trimmed to the agreed row schema; count/total/summary kept verbatim retries recorded verbatim in the per-protein file; all attempts (including upstream 500s and timeouts) are preserved as calls"
+ },
+ {
+  "protein": "STAT3",
+  "symbol": "STAT3",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL4026",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Signal transducer and activator of transcription 3",
+    "uniprot_accession": "P40763"
+   },
+   {
+    "target_chembl_id": "CHEMBL4296101",
+    "target_type": "PROTEIN-PROTEIN INTERACTION",
+    "pref_name": "PTPN9/STAT3",
+    "uniprot_accession": [
+     "P40763",
+     "P43378"
+    ]
+   },
+   {
+    "target_chembl_id": "CHEMBL4523691",
+    "target_type": "PROTEIN-PROTEIN INTERACTION",
+    "pref_name": "Protein cereblon/Signal transducer and activator of transcription 3",
+    "uniprot_accession": [
+     "P40763",
+     "Q96SW2"
+    ]
+   },
+   {
+    "target_chembl_id": "CHEMBL5482983",
+    "target_type": "PROTEIN COMPLEX",
+    "pref_name": "JAK2-STAT3",
+    "uniprot_accession": [
+     "O60674",
+     "P40763"
+    ]
+   }
+  ],
+  "total_activities": 5320,
+  "returned_activities": 1204,
+  "kd_count": 83,
+  "ki_count": 130,
+  "notes": "per-target: CHEMBL4026 unfiltered total=5116 rows=1000, Kd 83, Ki 130 | CHEMBL4296101 unfiltered total=12 rows=12, Kd 0, Ki 0 | CHEMBL4523691 unfiltered total=192 rows=192, Kd 0, Ki FAILED | CHEMBL5482983 unfiltered FAILED, Kd FAILED, Ki 0 failed calls: CHEMBL4523691 Ki call failed on every attempt; CHEMBL5482983 unfiltered call failed on every attempt; CHEMBL5482983 Kd call failed on every attempt responses with >200 rows trimmed to the agreed row schema; count/total/summary kept verbatim retries recorded verbatim in the per-protein file; all attempts (including upstream 500s and timeouts) are preserved as calls"
+ },
+ {
+  "protein": "NF-kappa-B p65 (RELA)",
+  "symbol": "RELA",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL5533",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Transcription factor p65",
+    "uniprot_accession": "Q04206"
+   },
+   {
+    "target_chembl_id": "CHEMBL2094258",
+    "target_type": "PROTEIN COMPLEX GROUP",
+    "pref_name": "Nuclear factor NF-kappa-B complex",
+    "uniprot_accession": [
+     "Q00653",
+     "P19838",
+     "Q04206"
+    ]
+   }
+  ],
+  "total_activities": 645,
+  "returned_activities": 645,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "non-qualifying records listed but not queried: CHEMBL2094258 (PROTEIN COMPLEX GROUP) per-target: CHEMBL5533 unfiltered total=645 rows=645, Kd FAILED, Ki FAILED failed calls: CHEMBL5533 Kd call failed on every attempt; CHEMBL5533 Ki call failed on every attempt responses with >200 rows trimmed to the agreed row schema; count/total/summary kept verbatim retries recorded verbatim in the per-protein file; all attempts (including upstream 500s and timeouts) are preserved as calls"
+ },
+ {
+  "protein": "hypoxia-inducible factor 1 alpha (HIF1A)",
+  "symbol": "HIF1A",
+  "target_records": [],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "target_search returned no successful response: every attempt failed with upstream HTTP 500 or 30s server timeout; no target record obtained, so no bioactivity calls were made. retries recorded verbatim in the per-protein file; all attempts (including upstream 500s and timeouts) are preserved as calls"
+ },
+ {
+  "protein": "nucleophosmin (NPM1)",
+  "symbol": "NPM1",
+  "target_records": [],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "target_search returned no successful response: every attempt failed with upstream HTTP 500 or 30s server timeout; no target record obtained, so no bioactivity calls were made. retries recorded verbatim in the per-protein file; all attempts (including upstream 500s and timeouts) are preserved as calls"
+ },
+ {
+  "protein": "SARS-CoV-2 nucleoprotein / nucleocapsid protein",
+  "symbol": "N",
+  "target_records": [],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "target_search returned no successful response: every attempt failed with upstream HTTP 500 or 30s server timeout; no target record obtained, so no bioactivity calls were made. retries recorded verbatim in the per-protein file; all attempts (including upstream 500s and timeouts) are preserved as calls"
+ },
+ {
+  "protein": "measles virus nucleoprotein (NTAIL)",
+  "symbol": "NTAIL",
+  "target_records": [],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "target_search returned no successful response: every attempt failed with upstream HTTP 500 or 30s server timeout; no target record obtained, so no bioactivity calls were made. retries recorded verbatim in the per-protein file; all attempts (including upstream 500s and timeouts) are preserved as calls"
+ },
+ {
+  "protein": "Human papillomavirus type 16 E7",
+  "symbol": "E7",
+  "target_records": [],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "target_search returned no successful response: every attempt failed with upstream HTTP 500 or 30s server timeout; no target record obtained, so no bioactivity calls were made. retries recorded verbatim in the per-protein file; all attempts (including upstream 500s and timeouts) are preserved as calls"
+ },
+ {
+  "protein": "HIV-1 Tat",
+  "symbol": "TAT",
+  "target_records": [],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "target_search returned no successful response: every attempt failed with upstream HTTP 500 or 30s server timeout; no target record obtained, so no bioactivity calls were made. retries recorded verbatim in the per-protein file; all attempts (including upstream 500s and timeouts) are preserved as calls"
+ },
+ {
+  "protein": "osteopontin (SPP1)",
+  "symbol": "SPP1",
+  "target_records": [],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "target_search returned no successful response: every attempt failed with upstream HTTP 500 or 30s server timeout; no target record obtained, so no bioactivity calls were made. retries recorded verbatim in the per-protein file; all attempts (including upstream 500s and timeouts) are preserved as calls"
+ },
+ {
+  "protein": "SOX2",
+  "symbol": "SOX2",
+  "target_records": [],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "target_search returned no successful response: every attempt failed with upstream HTTP 500 or 30s server timeout; no target record obtained, so no bioactivity calls were made. retries recorded verbatim in the per-protein file; all attempts (including upstream 500s and timeouts) are preserved as calls"
+ },
+ {
+  "protein": "OCT4 (POU5F1)",
+  "symbol": "POU5F1",
+  "target_records": [],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "target_search returned no successful response: every attempt failed with upstream HTTP 500 or 30s server timeout; no target record obtained, so no bioactivity calls were made. retries recorded verbatim in the per-protein file; all attempts (including upstream 500s and timeouts) are preserved as calls"
+ },
+ {
+  "protein": "ataxin-1 (ATXN1)",
+  "symbol": "ATXN1",
+  "target_records": [],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "target_search returned no successful response: every attempt failed with upstream HTTP 500 or 30s server timeout; no target record obtained, so no bioactivity calls were made. retries recorded verbatim in the per-protein file; all attempts (including upstream 500s and timeouts) are preserved as calls"
+ }
+]

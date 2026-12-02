@@ -1,0 +1,145 @@
+{
+ "queried": "HIF1A",
+ "access_date": "2026-12-02",
+ "database": "ChEMBL",
+ "calls": [
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "HIF1A",
+    "organism": "Homo sapiens"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 16424311-4124-4360-b72f-37e1dbe14928",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "HIF1A",
+    "organism": "Homo sapiens"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 353468e4-8390-4803-9ef6-89537384bed8",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "HIF1A",
+    "organism": "Homo sapiens"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: db839012-972e-4457-b6e7-c9fb57f9ce10",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "HIF1A",
+    "organism": "Homo sapiens"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 44be6be2-e8cb-41af-9236-173a294b3c1a",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "HIF1A",
+    "organism": "Homo sapiens"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 418c3280-31a8-44d0-8586-9eb29dd55bbc",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "HIF1A"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: a1a4c39e-d567-405b-9f0a-51ad4f3deacf",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "HIF1A"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: d350f422-a843-41da-b34a-9096e2be6938",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "target_name": "hypoxia-inducible factor 1 alpha"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 70b1fe7c-cb72-439b-a91b-4eabdab7aa48",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "target_name": "hypoxia-inducible factor 1 alpha"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: f07f79e7-752f-4b93-8b1f-692bd60efcb4",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "HIF1A",
+    "organism": "Homo sapiens"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 892ad104-255a-4d2c-8360-12e4e871e7ae",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "HIF1A",
+    "organism": "Homo sapiens"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 3734636e-2cc1-4215-9601-fbefae80270f",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "HIF1A",
+    "organism": "Homo sapiens"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: cfdc3667-8528-4e5a-9748-7914bfdd08d0",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "HIF1A",
+    "organism": "Homo sapiens"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 95f7addd-3afa-4a38-9948-2068f6109e5b",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "HIF1A",
+    "organism": "Homo sapiens"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 1e1e03ee-57d0-405b-9a85-de2412836fa1",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "target_name": "hypoxia-inducible factor 1 alpha"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 665a511a-ad64-4953-bc03-cf97ca273ed4",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "target_name": "hypoxia-inducible factor 1 alpha"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: e092225d-7304-43c4-adcb-9489788dbe3c",
+   "call_failed": true
+  }
+ ]
+}

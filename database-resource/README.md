@@ -25,6 +25,8 @@ resource is filled from recall.
 | `out/constants.csv` | one row per constant, on the schema of the protocol's §5 |
 | `out/constants-sub-1uM.csv` | the subset at or below 1 µM — the only rows that could bear on the manuscript's §3.9 claim |
 | `out/coverage.csv` | per call: what the database reported holding, and how many rows the pull actually returned |
+| `out/chembl-arm-state.csv` | one row per declared protein, in one of four states: rows returned, `no_activities`, `NOT READABLE` (the server never answered) or `NOT PULLED` (never asked). The last two are different facts and are never merged |
+| `out/rcsb-structural-coverage.csv` | PDB entries per accession, and how many carry a non-polymer component |
 | `out/counts.json` | every count in `02-results.md`, machine-readable |
 | `02-results.md` | the counts and the honest read |
 | `04-deviations.md` | every departure from the pre-registration, logged as it happened |
@@ -59,6 +61,14 @@ hand-run ChEMBL sweep found in October 2026:
 6. `ligand_not_small_molecule` — peptide, oligonucleotide, antibody, polysaccharide, designed
    binder, PROTAC, molecular glue.
 7. `no_target_record` / `no_activities` — the database holds nothing for that protein.
+8. `target_record_is_not_the_queried_protein` — **added during the build, not pre-registered**
+   (deviation 9). ChEMBL matches a gene symbol against component synonyms, so the query for
+   huntingtin also returned the serotonin transporter, whose 1,004 rows had entered the table
+   under `HTT`. A row is excluded here when its target record carries none of the accessions
+   UniProtKB returns for the queried symbol. It runs before every other class, because a record
+   for a different protein cannot be anything else, and it caught 345 of the 660 sub-micromolar
+   rows. An orthologue of the queried protein lands in this class too; the results file says how
+   many (one).
 
 ## Limits, stated here rather than left for a referee to find
 
@@ -96,6 +106,11 @@ hand-run ChEMBL sweep found in October 2026:
 - **PDBbind could not be queried at all**: both `pdbbind.org.cn` and `pdbbind-plus.org.cn`
   refuse the connection from the container *and* from the browser. That arm is `NOT READABLE`,
   not empty, and no claim is made about its contents.
+- **A gene symbol is not a protein identifier in these databases.** Querying by symbol
+  returned another protein's measurements under ours, and only an accession check caught it.
+  Anyone assembling a training set for disordered-region binding by gene symbol inherits that
+  silently. The check here is mechanical and archived, but it depends on the accession UniProtKB
+  gives for the symbol, and a record carrying no accession at all cannot be checked this way.
 - **The ChEMBL arm was interrupted by an upstream outage.** The connector began returning HTTP
   500 and 30-second timeouts partway through the pull. `out/coverage.csv` lists exactly which
   target records were retrieved, and re-running `build.py` after a later pull extends the

@@ -1,30 +1,34 @@
 {
  "counts": {
-  "raw_files": 16,
+  "raw_files": 30,
+  "manifest_files": 1,
+  "target_identity_check_applied": true,
   "unparsable_files": 0,
-  "constant_rows_total": 4527,
-  "rows_Kd_or_Ki": 749,
-  "rows_Kd_or_Ki_at_or_below_1uM": 593,
+  "constant_rows_total": 6547,
+  "rows_Kd_or_Ki": 965,
+  "rows_Kd_or_Ki_at_or_below_1uM": 660,
   "by_database": {
    "BindingDB": 40,
-   "ChEMBL": 4487
+   "ChEMBL": 6507
   },
   "by_exclusion_reason": {
-   "no_structural_state_recorded": 410,
-   "not_a_binding_constant": 2360,
-   "ligand_not_small_molecule": 10,
-   "cell_based_functional": 392,
-   "aggregate_or_fibril_readout": 1355
+   "no_structural_state_recorded": 290,
+   "not_a_binding_constant": 2484,
+   "ligand_not_small_molecule": 21,
+   "cell_based_functional": 1392,
+   "aggregate_or_fibril_readout": 1355,
+   "target_record_is_not_the_queried_protein": 1005
   },
   "by_exclusion_reason_sub_uM": {
-   "no_structural_state_recorded": 309,
+   "no_structural_state_recorded": 152,
    "aggregate_or_fibril_readout": 159,
-   "cell_based_functional": 125
+   "target_record_is_not_the_queried_protein": 345,
+   "cell_based_functional": 4
   },
-  "rows_with_any_reference_field": 4527,
+  "rows_with_any_reference_field": 6547,
   "rows_with_doi_or_pmid": 40,
-  "rows_with_only_internal_document_id": 4487,
-  "distinct_targets": 24,
+  "rows_with_only_internal_document_id": 6507,
+  "distinct_targets": 28,
   "bindingdb": {
    "accessions": 49,
    "affinity_records": 61219,
@@ -39,8 +43,15 @@
    "accessions_with_no_entry_carrying_a_nonpolymer_component": 6,
    "note": "a non-polymer component includes ions, buffer and cryoprotectant, so the second figure is an upper bound on small-molecule complexes and says nothing about whether the site is disordered"
   },
-  "calls_truncated": 4,
-  "activities_reported_by_database": 88047
+  "chembl_arm_state": {
+   "declared_proteins": 51,
+   "NOT PULLED": 30,
+   "NOT READABLE": 6,
+   "rows returned": 14,
+   "no_activities": 1
+  },
+  "calls_truncated": 5,
+  "activities_reported_by_database": 94012
  },
  "unparsable": [],
  "threshold_nM": 1000.0,

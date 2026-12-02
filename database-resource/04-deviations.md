@@ -62,3 +62,42 @@ therefore reports three counts separately — rows with any reference field, row
 PMID, and rows carrying only an internal document id — rather than presenting an internal
 identifier as a reference. Resolving those ids needs a route to EBI that this session does not
 have, and that is stated in the README as a limit rather than left as an empty column.
+
+## 9. An exclusion class the protocol did not declare, added because the data demanded it — 2 December 2026
+
+**What went wrong.** ChEMBL's `target_search` matches a gene symbol against component
+*synonyms*, not against the gene alone. The query for huntingtin (`HTT`) therefore also
+returned `CHEMBL228`, whose component accession is **P31645 — SLC6A4, the sodium-dependent
+serotonin transporter**. Its 1,004 activity rows had entered the table under the heading HTT,
+next to huntingtin's own 1,026, and would have been released that way.
+
+**The fix.** `build.py` now runs a target-identity check **before every other exclusion
+class**, because a record for a different protein cannot be anything else. A row is excluded as
+`target_record_is_not_the_queried_protein` when its ChEMBL target record carries none of the
+accessions UniProtKB returns for the queried gene symbol. The identity map is archived as
+`raw/uniprot-dec02-accession-identity.json` with its query string, so no name in it is supplied
+from recall, and the exclusion evidence names the protein the record is actually about.
+
+**What it caught.** 1,005 rows, of which **345 are at or below one micromolar — more than half
+of that set.** Had this gone unnoticed, the resource's own sub-micromolar table would have been
+majority serotonin-transporter data presented as disordered-protein measurement.
+
+**One honest qualification about the class name.** 1,004 of the 1,005 are the serotonin
+transporter. The remaining one is `Q921F2`, **mouse Tardbp** — an orthologue of the protein we
+asked for, not a different protein. The class as implemented is therefore slightly broader than
+its name reads. The single row is reported here rather than special-cased, and it carries an
+exclusion on its own assay wording in any case.
+
+**A second defect found in the same pass.** The accession extractor kept only the *last*
+component of a multi-component ChEMBL target record and silently discarded the others. For
+degrader and complex records that hid which protein the record was about. It now records every
+component accession, which is also what makes the identity check correct: seven records carry
+our protein alongside a partner (cereblon, VHL, PTPN9, CRBN) and are correctly kept rather than
+excluded.
+
+## 10. Manifest files in the raw layer — 2 December 2026
+
+The agents running the ChEMBL pull each wrote a manifest of what they had queried, including
+their failed attempts. These are JSON arrays rather than pull objects. They are released with
+the resource because they are the retry history, but they are not pulls and contribute no row;
+`build.py` counts them separately as `manifest_files`.

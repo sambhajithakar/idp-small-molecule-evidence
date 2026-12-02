@@ -1,138 +1,186 @@
 # What the public bioactivity databases hold — results
 
-Build of 2 December 2026. Every figure here is from `out/counts.json`, written by `build.py`
-from the archived pulls in `raw/`. The ChEMBL arm was interrupted by an upstream outage and is
-partial; where that matters it is said so, and re-running `build.py` after a later pull updates
-these numbers without changing anything already archived.
+Build of 2 December 2026. Every figure here comes from `out/counts.json`, written by `build.py`
+from the archived pulls in `raw/`. **The ChEMBL arm is incomplete** — its connector failed
+mid-pull and 30 of the 51 declared proteins have not been queried at all. §7 says exactly what
+that does and does not permit; re-running `build.py` after a later pull updates these numbers
+without altering anything already archived.
 
 ---
 
-## 1. The headline, stated plainly
+## 1. The headline
 
-**Not one constant from either database reached the judged §3.9 screen.** Of 4,527 constant
-rows flattened out of the archived pulls, **4,527 carry a declared exclusion** — the
-unexcluded count is zero, and it is zero at every threshold, including the 593 rows at or below
-one micromolar.
+**Not one constant from either database reaches the judged §3.9 screen.** Of **6,547** constant
+rows flattened out of the archived pulls, **6,547 carry a declared exclusion** — the unexcluded
+count is zero, and it is zero at every threshold, including the **660** rows at or below one
+micromolar.
 
-So Q2 of the protocol answers **zero**, and it answers zero *before any judgement was
-required*. No reader had to decide whether an assay's controls were adequate, because no record
-survived routing to the point where that question arises. That is outcome **C** of the three
-declared in advance, and it comes with the denominator outcome **B** asked for.
+Q2 of the protocol therefore answers **zero**, and it answers zero *before any judgement was
+required*: nothing survived routing to the point where a reader would have to weigh an assay's
+controls. That is outcome **C** of the three declared in advance, with the denominator outcome
+**B** asked for.
 
 ## 2. The denominators
 
-| arm | denominator | what was returned |
+| arm | denominator | returned |
 |---|---|---|
-| BindingDB | 49 UniProt accessions queried | **61,219 affinity records**, of which **6,685** are Kd or Ki at or below 1 µM; **9 accessions return zero records** |
-| ChEMBL | 51 proteins declared; **24 distinct target records retrieved so far** | the database reports **88,047 activities** for the targets pulled; 4,487 constant rows extracted; 4 calls truncated by the 1,000-row limit, both figures recorded per call in `out/coverage.csv` |
-| RCSB PDB (structural coverage, declared in place of the unreachable PDBbind arm) | the same 49 accessions | **3,565 experimental entries**, of which **2,236 contain at least one non-polymer chemical component**; 2 accessions have no entry at all and 6 have no entry carrying a non-polymer component |
+| BindingDB | 49 UniProt accessions, all queried | **61,219 affinity records**, of which **6,685** are Kd or Ki at or below 1 µM; **9 accessions return zero records** |
+| ChEMBL | 51 proteins declared; **14 returned rows, 1 answered and holds none, 6 never answered, 30 not queried** | the database reports **94,012 activities** for the targets pulled; 6,507 constant rows extracted across 28 distinct target records; 5 calls truncated at the 1,000-row limit, both figures recorded per call in `out/coverage.csv` |
+| RCSB PDB (structural coverage, declared in place of the unreachable PDBbind arm) | the same 49 accessions | **3,565 experimental entries**, of which **2,236 contain at least one non-polymer chemical component**; 2 accessions have no entry at all, 6 none carrying a non-polymer component |
 | PDBbind | — | `NOT READABLE`. Both mirrors refuse the connection from the container and from the browser. No claim is made about its contents. |
 
 ## 3. Why every row is excluded, and the pre-registered expectation that failed
 
-The protocol predicted, in §6, that `no_structural_state_recorded` — the database simply not
-saying which part of the protein was measured — "is expected to be the largest class and is the
-point of the resource."
+The protocol predicted in §6 that `no_structural_state_recorded` — the database simply not
+recording which part of the protein was measured — "is expected to be the largest class and is
+the point of the resource."
 
 **That prediction is wrong, and the way it is wrong is the more interesting result.**
 
 | exclusion class | all rows | rows ≤ 1 µM |
 |---|---|---|
-| `not_a_binding_constant` (IC50/EC50/Potency, no Kd or Ki) | 2,360 | 0 |
+| `not_a_binding_constant` (IC50/EC50/Potency, no Kd or Ki) | 2,484 | 0 |
+| `cell_based_functional` | 1,392 | 4 |
 | `aggregate_or_fibril_readout` | 1,355 | 159 |
-| `no_structural_state_recorded` | 410 | 309 |
-| `cell_based_functional` | 392 | 125 |
-| `ligand_not_small_molecule` | 10 | 0 |
+| `target_record_is_not_the_queried_protein` | 1,005 | 345 |
+| `no_structural_state_recorded` | 290 | 152 |
+| `ligand_not_small_molecule` | 21 | 0 |
 | **unexcluded** | **0** | **0** |
 
-Of the 4,487 ChEMBL rows, **4,117 are excluded on what the record itself says** and only 370 on
-the absence of any structural information. The dominant failure is therefore not silence. It is
-that **the databases do record, in their own words, a measurement of something other than
+Of the 6,507 ChEMBL rows, **6,257 are excluded on what the record itself contains** and only
+**250** on the absence of structural information. The dominant failure is therefore not silence.
+It is that **the databases do record, in their own words, a measurement of something other than
 small-molecule binding to a disordered region** — most often aggregation kinetics, a cellular
 readout, or a potency rather than an affinity.
 
-This matters for how the finding should be read. "The databases are silent about disordered
-sites" would be a gap that better annotation could close. What the records actually show is
-that the measurements themselves are overwhelmingly of a different quantity, which no amount of
-metadata would convert into a binding label.
+This changes how the finding should be read. "The databases are silent about disordered sites"
+would be a gap that better annotation could close. What the records actually show is that the
+measurements themselves are overwhelmingly of a different quantity, which no amount of metadata
+would convert into a binding label.
 
-## 4. Where the records concentrate, and the pre-specified comparison
+## 4. One exclusion class the protocol did not declare, and why it matters most
 
-The protocol declared one descriptive comparison in advance: whether the targets with the most
-records are the ones whose records are excluded. Because the exclusion rate is 100% everywhere,
-that comparison cannot discriminate as stated. What the per-target distribution does show is
-*which* exclusion dominates at each target:
+`target_record_is_not_the_queried_protein` is not in the pre-registration. It was added because
+the data forced it, and it is logged as deviation 9.
 
-| target queried | rows | leading exclusion |
+ChEMBL's `target_search` matches a gene symbol against component *synonyms*. The query for
+huntingtin (`HTT`) consequently also returned `CHEMBL228`, whose component accession is
+**P31645 — SLC6A4, the sodium-dependent serotonin transporter**. Its 1,004 rows had entered the
+table under the heading HTT, beside huntingtin's own 1,026.
+
+**345 of those 1,005 rows are at or below one micromolar — more than half of the entire
+sub-micromolar set.** Without this check, the resource's own sub-micromolar table would have
+been majority serotonin-transporter data presented as disordered-protein measurement. The check
+runs before every other class, because a record for a different protein cannot be anything
+else, and its evidence column names the protein the record is actually about, resolved from
+UniProtKB and archived in `raw/uniprot-dec02-accession-identity.json`.
+
+One qualification: 1,004 of the 1,005 are the serotonin transporter; the remaining row is mouse
+`Tardbp`, an orthologue of the protein asked for rather than a different protein. It is reported
+rather than special-cased, and it carries an exclusion on its own assay wording in any case.
+
+A second defect surfaced in the same pass and is fixed: the accession extractor had kept only
+the *last* component of a multi-component target record and silently dropped the rest. Seven
+records name our protein alongside a partner (cereblon, VHL, PTPN9) and are now correctly kept
+rather than mistaken for records of a different protein.
+
+## 5. Where the records concentrate
+
+| target queried | rows | leading exclusions |
 |---|---|---|
-| HTT | 2,030 | `aggregate_or_fibril_readout` 998 (49%) |
-| SNCA | 1,318 | `not_a_binding_constant` 894 (68%) |
+| HTT | 2,030 | wrong protein 1,004 (49%), `aggregate_or_fibril_readout` 998 (49%) |
+| STAT3 | 1,375 | `cell_based_functional` 964 (70%), `not_a_binding_constant` 259 (19%) |
+| SNCA | 1,318 | `not_a_binding_constant` 894 (68%), `aggregate_or_fibril_readout` 318 (24%) |
 | TARDBP | 1,004 | `not_a_binding_constant` 1,000 (100%) |
+| RELA | 645 | `cell_based_functional` 376 (58%), `not_a_binding_constant` 266 (41%) |
 | IAPP | 45 | `aggregate_or_fibril_readout` 39 (87%) |
-| PPARGC1A | 32 | `cell_based_functional` 22 (69%) |
 
-Three proteins — huntingtin, α-synuclein and TDP-43 — supply 4,352 of the 4,487 ChEMBL rows,
-i.e. **97% of the ChEMBL arm comes from three of the 24 targets retrieved**, and at all three
-the leading exclusion is aggregation chemistry or a non-binding readout. The remaining 21
-targets together return 135 rows.
+Five proteins supply 6,372 of the 6,507 ChEMBL rows: **98% of the arm comes from five of the 14
+targets that returned anything**, and at each of them the leading exclusion is a different
+quantity being measured, not a missing annotation. The remaining nine targets return 135 rows
+between them.
 
 The BindingDB arm concentrates the same way and more sharply. The 40 tightest sub-micromolar
-constants across all 49 accessions come from **five accessions only — MDM2, BRD4, NFE2L2, AR
-and APP** — every one of which contains a well-characterised folded domain that is itself a
-conventional drug target. BindingDB cannot say that, because its affinity record carries no
-assay-description field at all (established before the study targets were queried, on EGFR).
+constants across all 49 accessions come from **five accessions only — MDM2, BRD4, NFE2L2, AR and
+APP** — each of which contains a well-characterised folded domain that is itself a conventional
+drug target. BindingDB cannot say so, because its affinity record carries no assay-description
+field at all (established on EGFR before the study targets were queried).
 
-## 5. The nine accessions BindingDB holds nothing for
+## 6. The nine accessions BindingDB holds nothing for
 
-Nine of the 49 return zero affinity records. Two of them, **p27Kip1 (CDKN1B) and NUPR1**, carry
-some of the most sustained small-molecule campaigns in the disordered-protein literature —
-NUPR1's own medicinal-chemistry series is cited in the manuscript. **Their absence from
-BindingDB is a fact about BindingDB, not about the literature**, and it is the cleanest
-available demonstration of the limit stated in the README: a database query's denominator is the
-database's coverage, not the field's.
+Nine of the 49 return zero affinity records. Two, **p27Kip1 (CDKN1B) and NUPR1**, carry some of
+the most sustained small-molecule campaigns in the disordered-protein literature — NUPR1's own
+medicinal-chemistry series is cited in the manuscript. **Their absence from BindingDB is a fact
+about BindingDB, not about the literature**, and it is the cleanest available demonstration of
+the limit stated in the README: a database query's denominator is the database's coverage, not
+the field's.
 
-## 6. The structural-coverage arm
+## 7. What the incomplete ChEMBL arm does and does not permit
+
+`out/chembl-arm-state.csv` gives one row per declared protein in one of four states, kept apart
+deliberately:
+
+| state | n | meaning |
+|---|---|---|
+| rows returned | 14 | queried, answered, constants extracted |
+| `no_activities` | 1 | the database answered and holds nothing |
+| `NOT READABLE` | 6 | every call failed at the server; **this is not absence from ChEMBL** |
+| `NOT PULLED` | 30 | never asked |
+
+**The 30 unqueried proteins include most of the paper's Table 1 targets** — MDM2, AR, BRD4,
+TP53, CDKN1B, NUPR1, PRNP, PTPN1, MAPT, APP, MYC and MAX among them — and those are precisely
+where BindingDB's tightest constants concentrate. So:
+
+- The **count** in §1 is a floor and will rise.
+- The **claim** in §1, that nothing reaches the judged screen, is established for what was
+  pulled and is **open** for what was not. Completing the arm cannot create an unexcluded row at
+  a target already pulled; whether it does so at an unpulled target is an open question until it
+  runs, and it must not be reported as settled before then.
+- No total count may enter the manuscript while this is true.
+
+## 8. The structural-coverage arm
 
 2,236 of 3,565 experimental PDB entries for these 49 proteins contain a non-polymer chemical
-component. That figure is an **upper bound** on small-molecule complexes — a non-polymer
-component includes ions, buffer and cryoprotectant — and it says nothing about whether the
-bound site is disordered when free. It is reported because it bounds the other direction of the
-same question: structural coverage of these proteins is not scarce, and it is concentrated in
-the same places the affinity records are. BRD4 alone accounts for 643 entries, 609 of them with
-a non-polymer component; PTPN1 for 441 and 420. Both are proteins whose disordered regions are
-appendages to a folded domain that the structures resolve.
+component. That is an **upper bound** on small-molecule complexes — a non-polymer component
+includes ions, buffer and cryoprotectant — and it says nothing about whether the bound site is
+disordered when free. It is reported because it bounds the other side of the same question:
+structural coverage of these proteins is not scarce, and it concentrates where the affinity
+records do. BRD4 alone accounts for 643 entries, 609 with a non-polymer component; PTPN1 for 441
+and 420. Both are proteins whose disordered regions are appendages to a folded domain that the
+structures resolve.
 
-## 7. What this does and does not do for the manuscript
+## 9. What this does and does not do for the manuscript
 
 **It does not refute §3.9.** The refuting measurement — one Kd or Ki at or below 1 µM, passing
 all four checks, for a site wholly inside a region with experimental evidence of disorder — is
-not in these databases, and the reason is not that the databases were searched badly. It is
-that the quantity §3.9 asks about is not the quantity these records hold.
+not in what has been pulled, and not because the pull was careless. It is that the quantity
+§3.9 asks about is largely not the quantity these records hold.
 
 **It does not add a graded pair.** Nothing survived to the judged step, so the graded table is
 unchanged at 53 pairs across 17 targets.
 
 **What it adds is a denominator, and a mechanism for a claim the paper currently asserts.** The
-manuscript says the measured record for disordered-region binding is thin. This resource turns
-that from a statement about our own curation into a count over two public databases, with the
-reason distribution attached and every exclusion traceable to the substring it rests on. It also
-documents, with numbers, that the scarcity is not an annotation gap.
+manuscript says the measured record for disordered-region binding is thin. This turns that from
+a statement about our own curation into a count over two public databases, with the reason
+distribution attached and every exclusion traceable to the substring it rests on. It also shows,
+with numbers, that the scarcity is not an annotation gap.
 
-**Honest grade.** This is a resource and a bounded negative, not a new positive finding. It
-strengthens §3.9 and it removes a referee's easiest objection, which is that we looked only at
-papers we had already chosen. It does not move novelty to strong, and under the standing
-submission gate the paper remains a hold on that basis.
+**One finding here is about data hygiene rather than about disorder, and is worth keeping.** A
+gene-symbol query against a curated bioactivity database returned a different protein's 1,004
+measurements, 345 of them sub-micromolar, under our protein's name. Anyone assembling a training
+set for disordered-region binding by gene symbol inherits that silently.
 
-## 8. Status of the arms
+**Honest grade.** A resource and a bounded negative, not a new positive finding. It firms up
+§3.9 and removes a referee's easiest objection — that we looked only at papers we had already
+chosen. It does not move novelty to strong, and under the standing submission gate the paper
+remains a hold on that basis.
+
+## 10. Status of the arms
 
 | arm | status |
 |---|---|
 | BindingDB | complete, 49 of 49 accessions |
 | RCSB structural coverage | complete, 49 of 49 accessions |
-| ChEMBL | **partial** — 24 of 51 declared proteins retrieved. The connector returned HTTP 500 and 30-second timeouts for about thirty minutes mid-pull, and there is no second route to ChEMBL from this environment. `out/coverage.csv` names exactly what was retrieved. A protein absent from it is `NOT PULLED`, which is distinct from both `no_target_record` and `no_activities`. |
+| ChEMBL | **partial** — see §7. The connector returned HTTP 500 and 30-second timeouts, then settled at roughly one call in three, and there is no second route to ChEMBL from this environment. Failed attempts are preserved in the raw layer with `call_failed`, so the retry history is auditable. |
 | PDBbind | `NOT READABLE`, both mirrors, from container and browser |
-| ChEMBL → primary reference | blocked. The activity records carry an internal `document_chembl_id` and no DOI or PMID, and the EBI document endpoint is unreachable from here. 40 rows carry a DOI or PMID (all BindingDB); 4,487 carry only an internal id. No reference is filled from recall to cover the gap. |
-
-Completing the ChEMBL arm can only move the numbers in §2 and §3 upward. It cannot create an
-unexcluded row at a target already pulled, and whether it does so at an unpulled target is open
-until it runs.
+| ChEMBL → primary reference | blocked. The activity records carry an internal `document_chembl_id` and no DOI or PMID, and the EBI document endpoint is unreachable from here. 40 rows carry a DOI or PMID (all BindingDB); 6,507 carry only an internal id. No reference is filled from recall to cover the gap. |

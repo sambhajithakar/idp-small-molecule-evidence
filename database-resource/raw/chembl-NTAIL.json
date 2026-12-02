@@ -1,0 +1,23 @@
+{
+ "queried": "measles virus nucleoprotein",
+ "access_date": "2026-12-02",
+ "database": "ChEMBL",
+ "calls": [
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "target_name": "measles virus nucleoprotein"
+   },
+   "response": "Tool 'target_search' exceeded 30.0s server timeout",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "target_name": "measles virus nucleoprotein"
+   },
+   "response": "Tool 'target_search' exceeded 30.0s server timeout",
+   "call_failed": true
+  }
+ ]
+}

@@ -33,6 +33,7 @@ chembl-NCL.json,NCL,CHEMBL4295725,Ki,0,0,no
 chembl-PPARGC1A.json,PPARGC1A,CHEMBL6116,(unfiltered),32,32,no
 chembl-PPARGC1A.json,PPARGC1A,CHEMBL6116,Kd,1,1,no
 chembl-PPARGC1A.json,PPARGC1A,CHEMBL6116,Ki,0,0,no
+chembl-RELA.json,RELA,CHEMBL5533,(unfiltered),645,645,no
 chembl-SNCA.json,SNCA,CHEMBL6152,(unfiltered),12221,1000,yes
 chembl-SNCA.json,SNCA,CHEMBL6152,Kd,141,141,no
 chembl-SNCA.json,SNCA,CHEMBL6152,Ki,145,145,no
@@ -45,6 +46,15 @@ chembl-SNCA.json,SNCA,CHEMBL5465232,Ki,0,0,no
 chembl-SNCA.json,SNCA,CHEMBL5483090,(unfiltered),2,2,no
 chembl-SNCA.json,SNCA,CHEMBL5483090,Kd,0,0,no
 chembl-SNCA.json,SNCA,CHEMBL5483090,Ki,0,0,no
+chembl-STAT3.json,STAT3,CHEMBL4026,(unfiltered),5116,1000,yes
+chembl-STAT3.json,STAT3,CHEMBL4026,Kd,83,83,no
+chembl-STAT3.json,STAT3,CHEMBL4026,Ki,130,130,no
+chembl-STAT3.json,STAT3,CHEMBL4296101,(unfiltered),12,12,no
+chembl-STAT3.json,STAT3,CHEMBL4296101,Kd,0,0,no
+chembl-STAT3.json,STAT3,CHEMBL4296101,Ki,0,0,no
+chembl-STAT3.json,STAT3,CHEMBL4523691,(unfiltered),192,192,no
+chembl-STAT3.json,STAT3,CHEMBL4523691,Kd,0,0,no
+chembl-STAT3.json,STAT3,CHEMBL5482983,Ki,0,0,no
 chembl-TAF15.json,TAF15,CHEMBL6067122,(unfiltered),2,2,no
 chembl-TAF15.json,TAF15,CHEMBL6067122,Kd,1,1,no
 chembl-TAF15.json,TAF15,CHEMBL6067122,Ki,0,0,no

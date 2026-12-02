@@ -1,0 +1,86 @@
+{
+ "database": "UniProtKB REST",
+ "access_date": "2026-12-02",
+ "purpose": "to say which protein each accession is, so that a ChEMBL target record returned under a queried gene symbol can be checked against the protein actually asked for. No name in this file is supplied from recall.",
+ "query_string": "https://rest.uniprot.org/uniprotkb/<ACCESSION>.json?fields=gene_primary,protein_name,organism_name",
+ "declared_symbol_for_each_of_the_49_accessions": {
+  "O60356": "NUPR1",
+  "O60885": "BRD4",
+  "O95997": "PTTG1",
+  "P01106": "MYC",
+  "P03129": "E7",
+  "P04156": "PRNP",
+  "P04637": "TP53",
+  "P05067": "APP",
+  "P05412": "JUN",
+  "P06748": "NPM1",
+  "P09429": "HMGB1",
+  "P09651": "HNRNPA1",
+  "P0DTC9": "N",
+  "P10242": "MYB",
+  "P10275": "AR",
+  "P10451": "SPP1",
+  "P10636": "MAPT",
+  "P10997": "IAPP",
+  "P13569": "CFTR",
+  "P18031": "PTPN1",
+  "P18848": "ATF4",
+  "P19338": "NUCLEOLIN",
+  "P25791": "LMO2",
+  "P35637": "FUS",
+  "P37840": "SNCA",
+  "P38936": "CDKN1A",
+  "P40763": "STAT3",
+  "P42858": "HTT",
+  "P46527": "CDKN1B",
+  "P48431": "SOX2",
+  "P51608": "MECP2",
+  "P54252": "ATXN3",
+  "P54253": "ATXN1",
+  "P60484": "PTEN",
+  "P61244": "MAX",
+  "Q00987": "MDM2",
+  "Q01543": "FLI1",
+  "Q01844": "EWSR1",
+  "Q01860": "POU5F1",
+  "Q04206": "RELA",
+  "Q06787": "FMR1",
+  "Q13148": "TARDBP",
+  "Q13283": "G3BP1",
+  "Q16236": "NFE2L2",
+  "Q16665": "HIF1A",
+  "Q92804": "TAF15",
+  "Q9NSU2": "TREX1",
+  "Q9UBK2": "PPARGC1A",
+  "Q9UHD9": "UBQLN2"
+ },
+ "declared_symbol_note": "the primary gene name UniProtKB returned, verbatim; P19338 came back as NUCLEOLIN rather than a symbol and is left as returned",
+ "accessions_returned_by_chembl_that_are_not_among_the_49": {
+  "P31645": {
+   "gene": "SLC6A4",
+   "protein": "Sodium-dependent serotonin transporter",
+   "organism": "Homo sapiens"
+  },
+  "P40337": {
+   "gene": "VHL",
+   "protein": "von Hippel-Lindau disease tumor suppressor",
+   "organism": "Homo sapiens"
+  },
+  "P43378": {
+   "gene": "PTPN9",
+   "protein": "Tyrosine-protein phosphatase non-receptor type 9",
+   "organism": "Homo sapiens"
+  },
+  "Q921F2": {
+   "gene": "Tardbp",
+   "protein": "TAR DNA-binding protein 43",
+   "organism": "Mus musculus"
+  },
+  "Q96SW2": {
+   "gene": "CRBN",
+   "protein": "Protein cereblon",
+   "organism": "Homo sapiens"
+  }
+ },
+ "what_this_is_used_for": "build.py excludes a row whose ChEMBL target record carries none of the accessions UniProtKB gives for the queried symbol. The class holds three different things and the results file keeps them apart: a gene-symbol collision (SLC6A4 under HTT), a degrader ternary-complex partner (VHL, CRBN), and an orthologue of the queried protein (mouse Tardbp)."
+}

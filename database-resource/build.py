@@ -22,6 +22,7 @@ Usage:
     python3 build.py              # rebuild out/
     (counts are printed on the way out and written to out/counts.json)
 """
+import collections
 import json, os, re, sys, csv, hashlib
 from collections import Counter, defaultdict
 
@@ -108,6 +109,50 @@ def classify(text):
     return None, ""
 
 
+IDENTITY_FILE = "uniprot-dec02-accession-identity.json"
+_IDENT = {"symbol_to_accession": {}, "accession_identity": {}}
+
+
+def load_identity():
+    """Which protein each accession is, from the archived UniProtKB pull.
+
+    Used for one check only: a ChEMBL target record returned under a queried gene symbol
+    must actually carry that protein's accession. A gene symbol is not unique across
+    ChEMBL's component synonyms, and a complex record names its partners too, so without
+    this check records for other proteins enter the table under our protein's name.
+    Nothing here is supplied from recall; if the file is absent the check is skipped and
+    counts.json says so.
+    """
+    path = os.path.join(RAW, IDENTITY_FILE)
+    if not os.path.isfile(path):
+        return False
+    with open(path) as f:
+        d = json.load(f)
+    for acc, sym in (d.get("declared_symbol_for_each_of_the_49_accessions") or {}).items():
+        _IDENT["symbol_to_accession"].setdefault(sym, set()).add(acc)
+    _IDENT["accession_identity"] = d.get(
+        "accessions_returned_by_chembl_that_are_not_among_the_49") or {}
+    return True
+
+
+def wrong_protein(queried_symbol, accession_field):
+    """Does this target record carry the accession of the protein we asked for?"""
+    want = _IDENT["symbol_to_accession"].get((queried_symbol or "").strip())
+    if not want:
+        return None, ""
+    got = [a for a in (accession_field or "").split(";") if a]
+    if not got:
+        return None, ""
+    if set(got) & want:
+        return None, ""
+    ident = _IDENT["accession_identity"].get(got[0], {})
+    who = (("%s, %s (%s)" % (ident.get("gene", "?"), ident.get("protein", "?"),
+                             ident.get("organism", "?"))) if ident else "not resolved")
+    return ("target_record_is_not_the_queried_protein",
+            "target record accession(s) %s = %s; UniProtKB gives %s for the queried symbol %s"
+            % (";".join(got), who, "/".join(sorted(want)), queried_symbol))
+
+
 def row_from_chembl(act, pull_meta, target_meta):
     def g(*names):
         for n in names:
@@ -122,7 +167,12 @@ def row_from_chembl(act, pull_meta, target_meta):
     assay = " ".join(str(g(k) or "") for k in
                      ("assay_description", "assay_type", "bao_label",
                       "assay_category", "activity_comment", "target_pref_name"))
-    excl, evid = classify(assay)
+    # the target-identity check runs before every other class: a record for a different
+    # protein cannot be anything else, and reading it as our protein's data is the error.
+    excl, evid = wrong_protein(pull_meta.get("queried"),
+                               target_meta.get("uniprot_accession"))
+    if excl is None:
+        excl, evid = classify(assay)
     if excl is None:
         if kind.lower() not in AFFINITY_KINDS:
             excl, evid = "not_a_binding_constant", f"standard_type = {kind or 'MISSING'}"
@@ -219,9 +269,15 @@ def walk_chembl(pull):
             continue
         if call.get("tool", "").endswith("target_search"):
             for t in (resp.get("targets") or []):
-                acc = None
+                # every component accession, not just one. The earlier version kept only
+                # the last component of a multi-component record and silently dropped the
+                # rest, which hid which protein a complex record was actually about.
+                accs = []
                 for comp in (t.get("components") or t.get("target_components") or []):
-                    acc = comp.get("accession") or comp.get("uniprot") or acc
+                    a_ = comp.get("accession") or comp.get("uniprot")
+                    if a_ and a_ not in accs:
+                        accs.append(a_)
+                acc = ";".join(accs)
                 pdbe = sorted({x.get("xref_id") for comp in (t.get("components") or [])
                                for x in (comp.get("target_component_xrefs") or [])
                                if x.get("xref_src_db") == "PDBe" and x.get("xref_id")})
@@ -249,7 +305,7 @@ def coverage(pulls):
     """Per call: what the database reported holding vs what the pull returned."""
     rows = []
     for fn, pull in pulls:
-        if "_unparsable" in pull:
+        if not isinstance(pull, dict) or "_unparsable" in pull:
             continue
         for call in pull.get("calls", []):
             resp = call.get("response")
@@ -272,12 +328,19 @@ def coverage(pulls):
 
 def main():
     os.makedirs(OUT, exist_ok=True)
+    identity_loaded = load_identity()
     pulls, files = load_raw()
     rows, seen = [], set()
     unparsable = []
+    manifests = []
     for fn, pull in pulls:
         if "_unparsable" in pull:
             unparsable.append((fn, pull["_unparsable"]))
+            continue
+        if not isinstance(pull, dict):
+            # a manifest file: an agent's own index of what it pulled. It is released with
+            # the resource but it is not itself a pull and contributes no row.
+            manifests.append(fn)
             continue
         db = (pull.get("database") or "").lower()
         if db.startswith("bindingdb"):
@@ -310,7 +373,8 @@ def main():
     affinity_rows = [r for r in rows if r["constant_kind"].lower() in AFFINITY_KINDS]
     sub = [r for r in affinity_rows if (nm(r) is not None and nm(r) <= THRESHOLD_NM)]
     counts = {
-        "raw_files": len(files),
+        "raw_files": len(files), "manifest_files": len(manifests),
+        "target_identity_check_applied": identity_loaded,
         "unparsable_files": len(unparsable),
         "constant_rows_total": len(rows),
         "rows_Kd_or_Ki": len(affinity_rows),
@@ -333,7 +397,7 @@ def main():
     bdb = {"accessions": 0, "affinity_records": 0, "sub_1uM_Kd_or_Ki": 0,
            "accessions_with_zero_records": 0}
     for fn, pull in pulls:
-        if "_unparsable" in pull or not (pull.get("database", "").lower().startswith("bindingdb")):
+        if not isinstance(pull, dict) or "_unparsable" in pull or not (pull.get("database", "").lower().startswith("bindingdb")):
             continue
         for a in pull.get("accessions", []):
             bdb["accessions"] += 1
@@ -348,7 +412,7 @@ def main():
     # constant, so it never enters constants.csv.
     rcsb_rows = []
     for fn, pull in pulls:
-        if "_unparsable" in pull or not (pull.get("database", "")).lower().startswith("rcsb"):
+        if not isinstance(pull, dict) or "_unparsable" in pull or not (pull.get("database", "")).lower().startswith("rcsb"):
             continue
         for a in pull.get("accessions", []):
             rcsb_rows.append({
@@ -377,6 +441,53 @@ def main():
                      "second figure is an upper bound on small-molecule complexes and says "
                      "nothing about whether the site is disordered"),
         }
+
+    # Per declared protein, which of the four states the ChEMBL arm is in. The three
+    # non-row states are kept apart on purpose: "the database holds nothing" and "the
+    # server never answered" are different facts, and neither is "we did not ask".
+    DECLARED = sorted(set((
+        "SNCA MAPT IAPP APP MYC MAX CDKN1B MDM2 AR BRD4 NUPR1 TP53 PRNP PTPN1 TREX1 "
+        "EWSR1 FLI1 EWS-FLI1 NS5A PTEN PPARGC1A TARDBP FUS HNRNPA1 HTT HIF1A NPM1 N "
+        "NTAIL E7 TAT STAT3 RELA SPP1 SOX2 POU5F1 ATXN1 ATXN3 MECP2 G3BP1 NCL TAF15 "
+        "PTTG1 CDKN1A NFE2L2 JUN ATF4 MYB HMGB1 CFTR FMR1").split()))
+    with_rows = {r["target_name_queried"] for r in rows if r["database"].startswith("ChEMBL")}
+    pulled = {}
+    for fn, pull in pulls:
+        if not isinstance(pull, dict) or "_unparsable" in pull:
+            continue
+        if not (pull.get("database") or "").lower().startswith("chembl"):
+            continue
+        sym = pull.get("queried") or fn
+        calls = pull.get("calls") or []
+        pulled[sym] = {
+            "calls_answered": sum(1 for c in calls if not c.get("call_failed")
+                                  and isinstance(c.get("response"), dict)),
+            "calls_failed": sum(1 for c in calls if c.get("call_failed")),
+            "activities_returned": sum(len((c.get("response") or {}).get("activities") or [])
+                                       for c in calls if isinstance(c.get("response"), dict)),
+        }
+    state_rows, state_counts = [], collections.Counter()
+    for sym in DECLARED:
+        p_ = pulled.get(sym)
+        if p_ is None:
+            st = "NOT PULLED"
+        elif sym in with_rows:
+            st = "rows returned"
+        elif p_["calls_answered"] == 0:
+            st = "NOT READABLE - every call failed at the server"
+        else:
+            st = "no_activities - the database answered and holds none"
+        state_counts[st.split(" -")[0]] += 1
+        state_rows.append({"protein_queried": sym, "state": st,
+                           "calls_answered": (p_ or {}).get("calls_answered", 0),
+                           "calls_failed": (p_ or {}).get("calls_failed", 0),
+                           "activities_returned": (p_ or {}).get("activities_returned", 0)})
+    with open(os.path.join(OUT, "chembl-arm-state.csv"), "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(state_rows[0].keys()))
+        w.writeheader()
+        for r in state_rows:
+            w.writerow(r)
+    counts["chembl_arm_state"] = {"declared_proteins": len(DECLARED), **dict(state_counts)}
 
     cov = coverage(pulls)
     counts["calls_truncated"] = sum(1 for c in cov if c["truncated"] == "yes")

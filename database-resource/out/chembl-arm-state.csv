@@ -1,0 +1,52 @@
+protein_queried,state,calls_answered,calls_failed,activities_returned
+APP,NOT PULLED,0,0,0
+AR,NOT PULLED,0,0,0
+ATF4,NOT PULLED,0,0,0
+ATXN1,NOT READABLE - every call failed at the server,0,5,0
+ATXN3,rows returned,7,9,13
+BRD4,NOT PULLED,0,0,0
+CDKN1A,NOT PULLED,0,0,0
+CDKN1B,NOT PULLED,0,0,0
+CFTR,NOT PULLED,0,0,0
+E7,NOT PULLED,0,0,0
+EWS-FLI1,NOT PULLED,0,0,0
+EWSR1,NOT PULLED,0,0,0
+FLI1,NOT PULLED,0,0,0
+FMR1,NOT PULLED,0,0,0
+FUS,rows returned,4,5,12
+G3BP1,rows returned,4,14,3
+HIF1A,NOT READABLE - every call failed at the server,0,16,0
+HMGB1,NOT PULLED,0,0,0
+HNRNPA1,rows returned,4,3,9
+HTT,rows returned,8,50,2049
+IAPP,rows returned,4,0,45
+JUN,NOT PULLED,0,0,0
+MAPT,NOT PULLED,0,0,0
+MAX,NOT PULLED,0,0,0
+MDM2,NOT PULLED,0,0,0
+MECP2,rows returned,4,7,12
+MYB,NOT PULLED,0,0,0
+MYC,NOT PULLED,0,0,0
+N,NOT PULLED,0,0,0
+NCL,rows returned,4,10,13
+NFE2L2,NOT PULLED,0,0,0
+NPM1,NOT READABLE - every call failed at the server,0,12,0
+NS5A,NOT PULLED,0,0,0
+NTAIL,NOT PULLED,0,0,0
+NUPR1,NOT PULLED,0,0,0
+POU5F1,NOT READABLE - every call failed at the server,0,3,0
+PPARGC1A,rows returned,4,9,33
+PRNP,NOT PULLED,0,0,0
+PTEN,NOT PULLED,0,0,0
+PTPN1,NOT PULLED,0,0,0
+PTTG1,no_activities - the database answered and holds none,2,0,0
+RELA,rows returned,2,17,645
+SNCA,rows returned,13,0,1337
+SOX2,NOT READABLE - every call failed at the server,0,3,0
+SPP1,NOT READABLE - every call failed at the server,0,5,0
+STAT3,rows returned,10,23,1417
+TAF15,rows returned,4,1,3
+TARDBP,rows returned,7,5,1004
+TAT,NOT PULLED,0,0,0
+TP53,NOT PULLED,0,0,0
+TREX1,NOT PULLED,0,0,0
