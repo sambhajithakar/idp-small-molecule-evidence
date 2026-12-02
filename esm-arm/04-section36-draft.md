@@ -1,14 +1,19 @@
 # Draft §3.6 text for the ESM-2 arm
 
-**Status, stated first because it governs what may be printed:** the numbers in
-this draft are the Remote Control session's, reported through the coordinator.
-**The frozen scorer in `esm-arm/score.py` has not been run on them**, because no
-embedding file was pushed to any branch of the repository and none has reached
-`/mnt/project-files/`. Until it is, this text is a draft against reported
-figures and not a result this thread has verified. What is needed is
-`embeddings-650M.csv` with the layout `00-protocol-frozen.md` §3 specifies, or
-whatever layout that run produced plus its manifest, and the scorer will be run
-without modification.
+**Status, stated first because it governs what may be printed:** every number in
+this draft is the Remote Control session's, reported through the coordinator.
+**The frozen scorer in `esm-arm/score.py` has not been run on any of them**: no
+embedding file was pushed to any branch and none reached `/mnt/project-files/`,
+and that session has since hit its usage limit, so none is coming today. These
+figures therefore rest on that run's own analysis, not on the pre-registered
+scorer, and §3.6 must say so in as many words unless the embeddings arrive and
+the scorer is run. If they do arrive — `embeddings-650M.csv` in the layout
+`00-protocol-frozen.md` §3 specifies, or whatever layout that run produced plus
+its manifest — the scorer runs unmodified and whatever it returns replaces this.
+
+**The layer-24 p is interim**, computed on 413 of 1,000 permutation draws, with
+the rest unfinished. It is labelled interim wherever it appears here and must be
+in the manuscript too, or be replaced by the completed value.
 
 ---
 
@@ -22,10 +27,16 @@ protein-grouped cross-validation over 1,000 protein-level permutations. The
 pooled embedding reaches an area under the curve of 0.495 raw (p = 0.96), 0.567
 after residualising on region length (p = 0.53) and 0.519 after residualising on
 amino-acid composition (p = 0.85); a prototype-cosine variant gives 0.495 and
-per-protein weighting 0.503 and 0.561. **The bound belongs in the same sentence
+per-protein weighting 0.503 and 0.561. An intermediate layer was then tested on
+the same regions: layer 24 reaches 0.6353 length-matched against a permutation
+null of 0.4927 ± 0.0989 (p = 0.191, **interim**, 413 of 1,000 draws) and 0.6341
+unmatched (p = 0.188). **The bound belongs in the same sentence
 as the null: at twenty labels drawn from thirteen proteins, only an area under
 the curve of 0.698 or above would have reached p < 0.05, so what this arm
-excludes is a strong pooled-embedding signal and not a weak one.** The
+excludes is a strong pooled-embedding signal and not a weak one. The largest
+effect any arm produced, layer 24's 0.635, sits below that floor: these data are
+underpowered rather than flat, and what would settle the question is more graded
+pairs, not a different representation.** The
 residualised figure sitting above the raw one is the length confound reported
 above acting in the direction that labels are shorter, so removing length removes
 a feature that works against the label direction rather than for it.
@@ -62,4 +73,16 @@ is.
   section already today. Print the clustered 0.082 and name the clustering;
   printing both invites the reader to prefer the smaller one.
 - **Any wording that reads as equivalence.** "ESM-2 does not distinguish
-  ligandable IDRs" is not what 0.495 with a 0.698 detection floor supports.
+  ligandable IDRs" is not what 0.495 with a 0.698 detection floor supports, and
+  it is not what layer 24's 0.635 supports either.
+- **Any sentence implying this thread verified the figures.** It did not. Either
+  the text credits the run's own analysis, or the embeddings arrive and the
+  frozen scorer speaks.
+
+## What this closes, and what it does not
+
+It closes the "the descriptors were too crude" objection, which is the strongest
+objection §3.6 faced: the negative now covers a learned representation at two
+depths, with composition and length controls, and with the detection floor
+printed. It does not close the question itself — at thirteen proteins nothing
+here could have.
