@@ -50,7 +50,13 @@ EXCLUSION_TESTS = [
     ("folded_domain_or_complex", [
         r"heterodimer", r"\bcomplex\b", r"bromodomain", r"DNA-binding domain", r"\bDBD\b",
         r"ligand-binding domain", r"\bLBD\b", r"kinase domain", r"catalytic domain",
-        r"RNA recognition motif", r"\bRRM\b", r"coiled.coil", r"Y220C"]),
+        r"RNA recognition motif", r"\bRRM\b", r"coiled.coil", r"Y220C",
+        # named folded domains found in the records themselves. The Keap1 ThermoFluor
+        # construct, for one, states "Kelch domain of human KEAP1 (321-624 aa)" -- a
+        # beta-propeller, not the disordered Neh2 region of Nrf2 that the query was about.
+        r"\bKelch\b", r"\bbeta-propeller\b", r"\bβ-propeller\b", r"\bSH2 domain\b",
+        r"\bSH3 domain\b", r"\bPDZ\b", r"\bWD40\b", r"zinc finger",
+        r"protease domain", r"\bPH domain\b", r"\bbromo\b"]),
     ("ligand_not_small_molecule", [
         r"peptide", r"aptamer", r"oligonucleotide", r"antibody", r"nanobody",
         r"heparin", r"polysaccharide", r"\bsiRNA\b", r"\bPROTAC\b", r"molecular glue"]),

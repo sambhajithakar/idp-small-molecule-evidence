@@ -1,0 +1,416 @@
+[
+ {
+  "protein": "ataxin-3",
+  "symbol": "ATXN3",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL4523240",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Ataxin-3",
+    "uniprot_accession": "P54252"
+   },
+   {
+    "target_chembl_id": "CHEMBL6193783",
+    "target_type": "PROTEIN-PROTEIN INTERACTION",
+    "pref_name": "Baculoviral IAP repeat-containing protein 2/Ataxin-3",
+    "uniprot_accession": [
+     "Q13490",
+     "P54252"
+    ]
+   }
+  ],
+  "total_activities": {
+   "CHEMBL4523240": 9,
+   "CHEMBL6193783": 4
+  },
+  "returned_activities": {
+   "CHEMBL4523240": 9,
+   "CHEMBL6193783": 4
+  },
+  "kd_count": {
+   "CHEMBL4523240": 0,
+   "CHEMBL6193783": 0
+  },
+  "ki_count": {
+   "CHEMBL4523240": 0,
+   "CHEMBL6193783": 0
+  },
+  "notes": "4 target_search attempt(s) failed upstream before a response"
+ },
+ {
+  "protein": "MECP2",
+  "symbol": "MECP2",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL3638346",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Methyl-CpG-binding protein 2",
+    "uniprot_accession": "P51608"
+   }
+  ],
+  "total_activities": 12,
+  "returned_activities": 12,
+  "kd_count": 0,
+  "ki_count": 0,
+  "notes": "1 target_search attempt(s) failed upstream before a response"
+ },
+ {
+  "protein": "G3BP1",
+  "symbol": "G3BP1",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL6067419",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Ras GTPase-activating protein-binding protein 1",
+    "uniprot_accession": "Q13283"
+   }
+  ],
+  "total_activities": 2,
+  "returned_activities": 2,
+  "kd_count": 1,
+  "ki_count": 0,
+  "notes": "complete"
+ },
+ {
+  "protein": "nucleolin",
+  "symbol": "NCL",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL4295725",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Nucleolin",
+    "uniprot_accession": "P19338"
+   }
+  ],
+  "total_activities": 11,
+  "returned_activities": 11,
+  "kd_count": 2,
+  "ki_count": 0,
+  "notes": "10 target_search attempt(s) failed upstream before a response"
+ },
+ {
+  "protein": "TAF15",
+  "symbol": "TAF15",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL6067122",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "TATA-binding protein-associated factor 2N",
+    "uniprot_accession": "Q92804"
+   }
+  ],
+  "total_activities": 2,
+  "returned_activities": 2,
+  "kd_count": 1,
+  "ki_count": 0,
+  "notes": "1 target_search attempt(s) failed upstream before a response"
+ },
+ {
+  "protein": "securin",
+  "symbol": "PTTG1",
+  "target_records": [],
+  "total_activities": 0,
+  "returned_activities": 0,
+  "kd_count": 0,
+  "ki_count": 0,
+  "notes": "target_search returned count 0; protein-name fallback also count 0"
+ },
+ {
+  "protein": "p21",
+  "symbol": "CDKN1A",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL5021",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Cyclin-dependent kinase inhibitor 1",
+    "uniprot_accession": "P38936"
+   },
+   {
+    "target_chembl_id": "CHEMBL3038463",
+    "target_type": "PROTEIN COMPLEX",
+    "pref_name": "AKT/p21CIP1",
+    "uniprot_accession": [
+     "P38936",
+     "P31749"
+    ]
+   }
+  ],
+  "total_activities": {
+   "CHEMBL5021": 93,
+   "CHEMBL3038463": 2
+  },
+  "returned_activities": {
+   "CHEMBL5021": 93,
+   "CHEMBL3038463": 2
+  },
+  "kd_count": {
+   "CHEMBL5021": 0,
+   "CHEMBL3038463": 0
+  },
+  "ki_count": {
+   "CHEMBL5021": 0,
+   "CHEMBL3038463": 0
+  },
+  "notes": "1 target_search attempt(s) failed upstream before a response"
+ },
+ {
+  "protein": "Nrf2",
+  "symbol": "NFE2L2",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL1075094",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Nuclear factor erythroid 2-related factor 2",
+    "uniprot_accession": "Q16236"
+   },
+   {
+    "target_chembl_id": "CHEMBL3038498",
+    "target_type": "PROTEIN-PROTEIN INTERACTION",
+    "pref_name": "Keap1/Nrf2",
+    "uniprot_accession": [
+     "Q16236",
+     "Q14145"
+    ]
+   },
+   {
+    "target_chembl_id": "CHEMBL5483087",
+    "target_type": "PROTEIN COMPLEX",
+    "pref_name": "NRF2-MAFG",
+    "uniprot_accession": [
+     "Q16236",
+     "O15525"
+    ]
+   }
+  ],
+  "total_activities": {
+   "CHEMBL1075094": 96441,
+   "CHEMBL3038498": 4799,
+   "CHEMBL5483087": 2
+  },
+  "returned_activities": {
+   "CHEMBL1075094": 1000,
+   "CHEMBL3038498": 1000,
+   "CHEMBL5483087": 2
+  },
+  "kd_count": {
+   "CHEMBL1075094": 1,
+   "CHEMBL3038498": 733,
+   "CHEMBL5483087": 0
+  },
+  "ki_count": {
+   "CHEMBL1075094": 0,
+   "CHEMBL3038498": 219,
+   "CHEMBL5483087": 0
+  },
+  "notes": "2 target_search attempt(s) failed upstream before a response; rows trimmed to schema fields (>200-row responses)"
+ },
+ {
+  "protein": "c-Jun",
+  "symbol": "JUN",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL4977",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Transcription factor Jun",
+    "uniprot_accession": "P05412"
+   },
+   {
+    "target_chembl_id": "CHEMBL2111421",
+    "target_type": "PROTEIN COMPLEX",
+    "pref_name": "Transcription factor AP1",
+    "uniprot_accession": [
+     "P05412",
+     "P01100"
+    ]
+   }
+  ],
+  "total_activities": {
+   "CHEMBL4977": 435,
+   "CHEMBL2111421": 124
+  },
+  "returned_activities": {
+   "CHEMBL4977": 435,
+   "CHEMBL2111421": 124
+  },
+  "kd_count": {
+   "CHEMBL4977": 1,
+   "CHEMBL2111421": 0
+  },
+  "ki_count": {
+   "CHEMBL4977": 0,
+   "CHEMBL2111421": 0
+  },
+  "notes": "12 target_search attempt(s) failed upstream before a response; rows trimmed to schema fields (>200-row responses)"
+ },
+ {
+  "protein": "ATF4",
+  "symbol": "ATF4",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL6067624",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Cyclic AMP-dependent transcription factor ATF-4",
+    "uniprot_accession": "P18848"
+   }
+  ],
+  "total_activities": 211,
+  "returned_activities": 211,
+  "kd_count": 0,
+  "ki_count": 0,
+  "notes": "1 target_search attempt(s) failed upstream before a response; rows trimmed to schema fields (>200-row responses)"
+ },
+ {
+  "protein": "c-Myb",
+  "symbol": "MYB",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL5169115",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Transcriptional activator Myb",
+    "uniprot_accession": "P10242"
+   }
+  ],
+  "total_activities": 32,
+  "returned_activities": 32,
+  "kd_count": 0,
+  "ki_count": 0,
+  "notes": "complete"
+ },
+ {
+  "protein": "PTEN",
+  "symbol": "PTEN",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL2052032",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Phosphatidylinositol 3,4,5-trisphosphate 3-phosphatase and dual-specificity protein phosphatase PTEN",
+    "uniprot_accession": "P60484"
+   },
+   {
+    "target_chembl_id": "CHEMBL4523606",
+    "target_type": "PROTEIN-PROTEIN INTERACTION",
+    "pref_name": "Speckle-type POZ protein/PTEN",
+    "uniprot_accession": [
+     "P60484",
+     "O43791"
+    ]
+   }
+  ],
+  "total_activities": {
+   "CHEMBL2052032": 5,
+   "CHEMBL4523606": 4
+  },
+  "returned_activities": {
+   "CHEMBL2052032": 5,
+   "CHEMBL4523606": 4
+  },
+  "kd_count": {
+   "CHEMBL2052032": 0,
+   "CHEMBL4523606": 0
+  },
+  "ki_count": {
+   "CHEMBL2052032": 0,
+   "CHEMBL4523606": 0
+  },
+  "notes": "7 target_search attempt(s) failed upstream before a response"
+ },
+ {
+  "protein": "HMGB1",
+  "symbol": "HMGB1",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL2311236",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "High mobility group protein B1",
+    "uniprot_accession": "P09429"
+   }
+  ],
+  "total_activities": 108,
+  "returned_activities": 108,
+  "kd_count": 41,
+  "ki_count": 0,
+  "notes": "complete"
+ },
+ {
+  "protein": "CFTR",
+  "symbol": "CFTR",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL4051",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Cystic fibrosis transmembrane conductance regulator",
+    "uniprot_accession": "P13569"
+   },
+   {
+    "target_chembl_id": "CHEMBL3885559",
+    "target_type": "PROTEIN-PROTEIN INTERACTION",
+    "pref_name": "Cystic fibrosis transmembrane conductance regulator/Golgi-associated PDZ and coiled-coil motif-containing protein",
+    "uniprot_accession": [
+     "P13569",
+     "Q9HD26"
+    ]
+   }
+  ],
+  "total_activities": {
+   "CHEMBL4051": 3728,
+   "CHEMBL3885559": 34
+  },
+  "returned_activities": {
+   "CHEMBL4051": 1000,
+   "CHEMBL3885559": 34
+  },
+  "kd_count": {
+   "CHEMBL4051": 19,
+   "CHEMBL3885559": 0
+  },
+  "ki_count": {
+   "CHEMBL4051": 3,
+   "CHEMBL3885559": 0
+  },
+  "notes": "rows trimmed to schema fields (>200-row responses)"
+ },
+ {
+  "protein": "FMRP",
+  "symbol": "FMR1",
+  "target_records": [],
+  "total_activities": 0,
+  "returned_activities": 0,
+  "kd_count": 0,
+  "ki_count": 0,
+  "notes": "target_search returned count 0; protein-name fallback also count 0"
+ },
+ {
+  "protein": "ubiquilin-2",
+  "symbol": "UBQLN2",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL6067354",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Ubiquilin-2",
+    "uniprot_accession": "Q9UHD9"
+   }
+  ],
+  "total_activities": 2,
+  "returned_activities": 2,
+  "kd_count": 1,
+  "ki_count": 0,
+  "notes": "complete"
+ },
+ {
+  "protein": "LMO2",
+  "symbol": "LMO2",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL3217402",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Rhombotin-2",
+    "uniprot_accession": "P25791"
+   }
+  ],
+  "total_activities": 1,
+  "returned_activities": 1,
+  "kd_count": 1,
+  "ki_count": 0,
+  "notes": "complete"
+ }
+]

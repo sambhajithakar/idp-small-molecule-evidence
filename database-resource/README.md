@@ -54,7 +54,10 @@ hand-run ChEMBL sweep found in October 2026:
    homogenate, autoradiography on tissue.
 2. `cell_based_functional` — the readout is cellular or transcriptional activity, not binding.
 3. `folded_domain_or_complex` — the measured species is a folded domain, a folded complex or a
-   heterodimer rather than a disordered region.
+   heterodimer rather than a disordered region. Matched on names the records use themselves,
+   including the KEAP1 **Kelch** construct that supplies most of the sub-micromolar set and the
+   STAT3 **SH2** domain (deviation 12). **This is the largest sub-micromolar class**, which is
+   the resource's most informative single number: see `02-results.md` §4.
 4. `no_structural_state_recorded` — the record gives no information about which part of the
    protein was measured. **This is the class the resource exists to measure.**
 5. `not_a_binding_constant` — an IC50, EC50 or Potency where no Kd or Ki is reported.
@@ -66,15 +69,15 @@ hand-run ChEMBL sweep found in October 2026:
    huntingtin also returned the serotonin transporter, whose 1,004 rows had entered the table
    under `HTT`. A row is excluded here when its target record carries none of the accessions
    UniProtKB returns for the queried symbol. It runs before every other class, because a record
-   for a different protein cannot be anything else, and it caught 345 of the 949 sub-micromolar
-   rows. An orthologue of the queried protein lands in this class too; the results file says how
+   for a different protein cannot be anything else, and it caught 345 of the 1,604
+   sub-micromolar rows. An orthologue of the queried protein lands in this class too; the results file says how
    many (one).
 
 ## Limits, stated here rather than left for a referee to find
 
 - **A database query's denominator is the database's coverage, not the field's.** Absence from
   BindingDB or ChEMBL is not absence of a measurement. Nine of the 49 accessions queried in
-  BindingDB return zero affinity records, and two of them — p27Kip1 and NUPR1 — carry some of
+  BindingDB return zero affinity records, and two proteins return no ChEMBL record at all, and two of them — p27Kip1 and NUPR1 — carry some of
   the best-characterised small-molecule constants in the disordered-protein literature. The
   database's silence about them says nothing about the literature.
 - **These databases index by target protein, not by the structural state of the measured

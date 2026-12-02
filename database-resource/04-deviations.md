@@ -139,3 +139,46 @@ every ChEMBL path.
 The lesson for this resource is the one it already applies to the literature: *could not read*
 and *is not there* are different findings, and I had quietly merged "the service is down" into
 "the host is blocked". The distinction is kept in the files from here on.
+
+### Outage timeline, appended as it was measured
+
+| checked (UTC, 2 Dec 2026) | route | result |
+|---|---|---|
+| ~18:10 | ChEMBL connector, `target_search(MDM2)` | HTTP 500 from upstream |
+| ~18:15 | browser, `/chembl/api/data/status.json` | **500**; same host `/proteins/api/` **200** |
+| 19:59 | ChEMBL connector, `target_search(MDM2)` | HTTP 500 from upstream |
+
+Recorded so that the length of the outage is in the resource rather than only in a chat. The
+28 unqueried proteins are waiting on this and on nothing else.
+
+## 12. Named folded domains added to exclusion class 3 — 2 December 2026
+
+**What was wrong.** When the Nrf2 pull landed, 610 of the 842 sub-micromolar rows in
+`no_structural_state_recorded` were KEAP1 records, and 556 of them contain the word *Kelch*.
+The largest block states its construct outright in the assay description: "Kelch domain of
+human KEAP1 (321-624 aa) was used in the assay." Those are not records that fail to say what
+was measured. They say it plainly, and my pattern list for class 3 did not know the names.
+
+**The fix.** Added to `folded_domain_or_complex`, each a name that occurs in these records or a
+standard folded-domain name: Kelch, β-propeller, SH2 domain, SH3 domain, PDZ, WD40, zinc
+finger, protease domain, PH domain, bromo.
+
+**What it moved.** `folded_domain_or_complex` went from 121 rows to 1,034, and from 6
+sub-micromolar rows to **585**, which makes it the largest sub-micromolar class. The
+corresponding drop in `no_structural_state_recorded` is from 1,302 to 597 overall and from 842
+to 263 sub-micromolar. **The headline is unchanged** — still not one unexcluded row at any
+threshold — so this change alters only the reason distribution, which is the resource's main
+output and was wrong.
+
+**Direction of the change, stated because it flatters us.** It moves rows *towards* the
+manuscript's own argument: the tightest measurements for these disordered proteins turn out to
+be on named folded domains. A reader should check the patterns rather than take that on trust,
+which is why each pattern is a literal name and every exclusion keeps the substring it fired on
+in `exclusion_evidence`.
+
+**What is deliberately left in the silent class.** 21 sub-micromolar rows read "Inhibition of
+Keap1-Nrf2 protein-protein interaction … assessed as inhibition constant by TR-FRET" and name
+no construct. Disrupting a complex is not a measurement of binding to an isolated disordered
+region, but the record does not say which species carries the site, so those stay in
+`no_structural_state_recorded` rather than being routed on an inference. 54 Nrf2 rows remain
+there for that reason.

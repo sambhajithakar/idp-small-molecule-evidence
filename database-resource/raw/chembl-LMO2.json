@@ -1,0 +1,383 @@
+{
+ "queried": "LMO2",
+ "access_date": "2026-12-02",
+ "database": "ChEMBL",
+ "calls": [
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "LMO2",
+    "organism": "Homo sapiens"
+   },
+   "response": {
+    "count": 1,
+    "total": 1,
+    "targets": [
+     {
+      "target_chembl_id": "CHEMBL3217402",
+      "pref_name": "Rhombotin-2",
+      "target_type": "SINGLE PROTEIN",
+      "organism": "Homo sapiens",
+      "tax_id": 9606,
+      "components": [
+       {
+        "component_id": 8504,
+        "component_type": "PROTEIN",
+        "accession": "P25791",
+        "component_description": "Rhombotin-2",
+        "gene_symbol": "LMO2",
+        "relationship": "SINGLE PROTEIN",
+        "target_component_xrefs": [
+         {
+          "xref_id": "P25791",
+          "xref_name": null,
+          "xref_src_db": "AlphaFoldDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005634",
+          "xref_name": "nucleus",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005654",
+          "xref_name": "nucleoplasm",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005667",
+          "xref_name": "transcription regulator complex",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0001221",
+          "xref_name": "transcription coregulator binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003713",
+          "xref_name": "transcription coactivator activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005515",
+          "xref_name": "protein binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0043425",
+          "xref_name": "bHLH transcription factor binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0046872",
+          "xref_name": "metal ion binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0061629",
+          "xref_name": "RNA polymerase II-specific DNA-binding transcription factor binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0140297",
+          "xref_name": "DNA-binding transcription factor binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0045944",
+          "xref_name": "positive regulation of transcription by RNA polymerase II",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "HGNC:6642",
+          "xref_name": "LMO2",
+          "xref_src_db": "HGNC",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P25791",
+          "xref_name": null,
+          "xref_src_db": "IntAct",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR001781",
+          "xref_name": "Znf_LIM",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR050945",
+          "xref_name": "LMO_RBTN_TF",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PTHR45787",
+          "xref_name": "LD11652P",
+          "xref_src_db": "PANTHER",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PTHR45787:SF3",
+          "xref_name": "RHOMBOTIN-2",
+          "xref_src_db": "PANTHER",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2XJY",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2XJZ",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2YPA",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4KFZ",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2XJY",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2XJZ",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2YPA",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4KFZ",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PF00412",
+          "xref_name": "LIM",
+          "xref_src_db": "Pfam",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PA30408",
+          "xref_name": "LIM domain only 2",
+          "xref_src_db": "PharmGKB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P25791",
+          "xref_name": null,
+          "xref_src_db": "Pharos",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-8939236",
+          "xref_name": "RUNX1 regulates transcription of genes involved in differentiation of HSCs",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P25791",
+          "xref_name": "Rhombotin-2",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q9HD58",
+          "xref_name": "Rhombotin-2",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         }
+        ]
+       }
+      ],
+      "species_group_flag": false,
+      "cross_references": null,
+      "score": null
+     }
+    ]
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL3217402",
+    "limit": 1000
+   },
+   "response": {
+    "count": 1,
+    "total": 1,
+    "activities": [
+     {
+      "activity_id": 14541974,
+      "molecule_chembl_id": "CHEMBL3220079",
+      "target_chembl_id": "CHEMBL3217402",
+      "target_pref_name": "Rhombotin-2",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Kd",
+      "standard_relation": "=",
+      "standard_value": 29,
+      "standard_units": "nM",
+      "pchembl_value": 7.54,
+      "assay_chembl_id": "CHEMBL3223526",
+      "assay_description": "Binding affinity to GST-tagged LMO2 (unknown origin) by surface plasmon resonance analysis",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000034",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "CC[C@H](C)[C@H](NC(=O)[C@@H](NC(=O)[C@H](Cc1cnc[nH]1)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CO)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@@H](N)CO)[C@@H](C)O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CS)C(=O)N[C@@H](Cc1cnc[nH]1)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CS)C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](CO)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CO)C(=O)N[C@@H](CC(C)C)C(=O)O)[C@@H](C)O)C(C)C",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL3217455",
+      "document_journal": "Medchemcomm",
+      "document_year": 2013,
+      "ligand_efficiency": {
+       "bei": 3.31,
+       "le": null,
+       "lle": null,
+       "sei": null
+      },
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL3220079",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 2075071,
+      "src_id": 1,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "Kd",
+      "units": "nM",
+      "upper_value": null,
+      "value": 29,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     }
+    ],
+    "summary": "Most potent activities: Rhombotin-2: Kd=29.0nM (pChEMBL=7.54)"
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL3217402",
+    "activity_type": "Kd",
+    "limit": 1000
+   },
+   "response": {
+    "count": 1,
+    "total": 1,
+    "activities": [
+     {
+      "activity_id": 14541974,
+      "molecule_chembl_id": "CHEMBL3220079",
+      "target_chembl_id": "CHEMBL3217402",
+      "target_pref_name": "Rhombotin-2",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Kd",
+      "standard_relation": "=",
+      "standard_value": 29,
+      "standard_units": "nM",
+      "pchembl_value": 7.54,
+      "assay_chembl_id": "CHEMBL3223526",
+      "assay_description": "Binding affinity to GST-tagged LMO2 (unknown origin) by surface plasmon resonance analysis",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000034",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "CC[C@H](C)[C@H](NC(=O)[C@@H](NC(=O)[C@H](Cc1cnc[nH]1)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CO)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@@H](N)CO)[C@@H](C)O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CS)C(=O)N[C@@H](Cc1cnc[nH]1)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CS)C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](CO)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CO)C(=O)N[C@@H](CC(C)C)C(=O)O)[C@@H](C)O)C(C)C",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL3217455",
+      "document_journal": "Medchemcomm",
+      "document_year": 2013,
+      "ligand_efficiency": {
+       "bei": 3.31,
+       "le": null,
+       "lle": null,
+       "sei": null
+      },
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL3220079",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 2075071,
+      "src_id": 1,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "Kd",
+      "units": "nM",
+      "upper_value": null,
+      "value": 29,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     }
+    ],
+    "summary": "Most potent activities: Rhombotin-2: Kd=29.0nM (pChEMBL=7.54)"
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL3217402",
+    "activity_type": "Ki",
+    "limit": 1000
+   },
+   "response": {
+    "count": 0,
+    "total": 0,
+    "activities": [],
+    "summary": null
+   }
+  }
+ ]
+}

@@ -1,35 +1,37 @@
 {
  "counts": {
-  "raw_files": 33,
-  "manifest_files": 2,
+  "raw_files": 45,
+  "manifest_files": 3,
   "target_identity_check_applied": true,
   "unparsable_files": 0,
-  "constant_rows_total": 7946,
-  "rows_Kd_or_Ki": 1336,
-  "rows_Kd_or_Ki_at_or_below_1uM": 949,
+  "constant_rows_total": 12903,
+  "rows_Kd_or_Ki": 2355,
+  "rows_Kd_or_Ki_at_or_below_1uM": 1604,
   "by_database": {
    "BindingDB": 40,
-   "ChEMBL": 7906
+   "ChEMBL": 12863
   },
   "by_exclusion_reason": {
-   "no_structural_state_recorded": 380,
+   "no_structural_state_recorded": 597,
    "aggregate_or_fibril_readout": 2643,
-   "cell_based_functional": 1411,
-   "not_a_binding_constant": 2484,
-   "ligand_not_small_molecule": 23,
+   "cell_based_functional": 3904,
+   "not_a_binding_constant": 3681,
+   "ligand_not_small_molecule": 39,
+   "folded_domain_or_complex": 1034,
    "target_record_is_not_the_queried_protein": 1005
   },
   "by_exclusion_reason_sub_uM": {
-   "no_structural_state_recorded": 214,
+   "no_structural_state_recorded": 263,
    "aggregate_or_fibril_readout": 384,
+   "cell_based_functional": 13,
    "target_record_is_not_the_queried_protein": 345,
-   "ligand_not_small_molecule": 2,
-   "cell_based_functional": 4
+   "ligand_not_small_molecule": 14,
+   "folded_domain_or_complex": 585
   },
-  "rows_with_any_reference_field": 7946,
+  "rows_with_any_reference_field": 12903,
   "rows_with_doi_or_pmid": 40,
-  "rows_with_only_internal_document_id": 7906,
-  "distinct_targets": 34,
+  "rows_with_only_internal_document_id": 12863,
+  "distinct_targets": 50,
   "bindingdb": {
    "accessions": 49,
    "affinity_records": 61219,
@@ -46,13 +48,13 @@
   },
   "chembl_arm_state": {
    "declared_proteins": 51,
-   "rows returned": 16,
-   "NOT PULLED": 28,
+   "rows returned": 24,
+   "NOT PULLED": 19,
    "NOT READABLE": 6,
-   "no_activities": 1
+   "no_activities": 2
   },
-  "calls_truncated": 6,
-  "activities_reported_by_database": 190363
+  "calls_truncated": 9,
+  "activities_reported_by_database": 296384
  },
  "unparsable": [],
  "threshold_nM": 1000.0,

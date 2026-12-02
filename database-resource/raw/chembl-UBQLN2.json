@@ -1,0 +1,578 @@
+{
+ "queried": "UBQLN2",
+ "access_date": "2026-12-02",
+ "database": "ChEMBL",
+ "calls": [
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "UBQLN2",
+    "organism": "Homo sapiens"
+   },
+   "response": {
+    "count": 1,
+    "total": 1,
+    "targets": [
+     {
+      "target_chembl_id": "CHEMBL6067354",
+      "pref_name": "Ubiquilin-2",
+      "target_type": "SINGLE PROTEIN",
+      "organism": "Homo sapiens",
+      "tax_id": 9606,
+      "components": [
+       {
+        "component_id": 24211,
+        "component_type": "PROTEIN",
+        "accession": "Q9UHD9",
+        "component_description": "Ubiquilin-2",
+        "gene_symbol": "UBQLN2",
+        "relationship": "SINGLE PROTEIN",
+        "target_component_xrefs": [
+         {
+          "xref_id": "Q9UHD9",
+          "xref_name": null,
+          "xref_src_db": "AlphaFoldDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005634",
+          "xref_name": "nucleus",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005737",
+          "xref_name": "cytoplasm",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005776",
+          "xref_name": "autophagosome",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005829",
+          "xref_name": "cytosol",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005886",
+          "xref_name": "plasma membrane",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0016020",
+          "xref_name": "membrane",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0031410",
+          "xref_name": "cytoplasmic vesicle",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005515",
+          "xref_name": "protein binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0031593",
+          "xref_name": "polyubiquitin modification-dependent protein binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0042802",
+          "xref_name": "identical protein binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0140693",
+          "xref_name": "molecular condensate scaffold activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0000045",
+          "xref_name": "autophagosome assembly",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0006511",
+          "xref_name": "ubiquitin-dependent protein catabolic process",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0006914",
+          "xref_name": "autophagy",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0016241",
+          "xref_name": "regulation of macroautophagy",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0036503",
+          "xref_name": "ERAD pathway",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0051051",
+          "xref_name": "negative regulation of transport",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1900186",
+          "xref_name": "negative regulation of clathrin-dependent endocytosis",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1904021",
+          "xref_name": "negative regulation of G protein-coupled receptor internalization",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1904294",
+          "xref_name": "positive regulation of ERAD pathway",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:2000785",
+          "xref_name": "regulation of autophagosome assembly",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "HGNC:12509",
+          "xref_name": "UBQLN2",
+          "xref_src_db": "HGNC",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q9UHD9",
+          "xref_name": null,
+          "xref_src_db": "IntAct",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR000626",
+          "xref_name": "Ubiquitin-like_dom",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR006636",
+          "xref_name": "STI1_HS-bd",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR009060",
+          "xref_name": "UBA-like_sf",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR015496",
+          "xref_name": "Ubiquilin",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR015940",
+          "xref_name": "UBA",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR016024",
+          "xref_name": "ARM-type_fold",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR029071",
+          "xref_name": "Ubiquitin-like_domsf",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PTHR10677",
+          "xref_name": "UBIQUILIN",
+          "xref_src_db": "PANTHER",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PTHR10677:SF5",
+          "xref_name": "UBIQUILIN-2",
+          "xref_src_db": "PANTHER",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1J8C",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2NBV",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6MUN",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "7F7X",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PF00240",
+          "xref_name": "ubiquitin",
+          "xref_src_db": "Pfam",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PF00627",
+          "xref_name": "UBA",
+          "xref_src_db": "Pfam",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PF23195",
+          "xref_name": "UBQLN1",
+          "xref_src_db": "Pfam",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PA37156",
+          "xref_name": "ubiquilin 2",
+          "xref_src_db": "PharmGKB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q9UHD9",
+          "xref_name": null,
+          "xref_src_db": "Pharos",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-8856825",
+          "xref_name": "Cargo recognition for clathrin-mediated endocytosis",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "O94798",
+          "xref_name": "Ubiquilin-2",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q5D027",
+          "xref_name": "Ubiquilin-2",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q9H3W6",
+          "xref_name": "Ubiquilin-2",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q9HAZ4",
+          "xref_name": "Ubiquilin-2",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q9UHD9",
+          "xref_name": "Ubiquilin-2",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         }
+        ]
+       }
+      ],
+      "species_group_flag": false,
+      "cross_references": null,
+      "score": null
+     }
+    ]
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL6067354",
+    "limit": 1000
+   },
+   "response": {
+    "count": 2,
+    "total": 2,
+    "activities": [
+     {
+      "activity_id": 26223156,
+      "molecule_chembl_id": "CHEMBL5653589",
+      "target_chembl_id": "CHEMBL6067354",
+      "target_pref_name": "Ubiquilin-2",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Kd",
+      "standard_relation": "=",
+      "standard_value": 27314.9,
+      "standard_units": "nM",
+      "pchembl_value": 4.56,
+      "assay_chembl_id": "CHEMBL5652759",
+      "assay_description": "Binding affinity to human UBQLN2 incubated for 45 mins by Kinobead based pull down assay",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 0.75,
+        "text_value": null,
+        "type": "TIME",
+        "units": "min"
+       }
+      ],
+      "action_type": {
+       "action_type": "BINDING AGENT",
+       "description": "Binds to a substance such as a cell surface antigen, targeting a drug to that location, but not necessarily affecting the functioning of the substance itself",
+       "parent_type": "OTHER"
+      },
+      "bao_endpoint": "BAO_0000034",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "Cc1ccc(C(=O)Nc2cccc(C(F)(F)F)c2)cc1Nc1nc(-c2cccnc2)nc2nn(C)cc12",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5649169",
+      "document_journal": "ChemMedChem",
+      "document_year": 2018,
+      "ligand_efficiency": {
+       "bei": 9.06,
+       "le": 0.17,
+       "lle": -1.19,
+       "sei": 4.67
+      },
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL5653589",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 4136306,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "Kd(app)",
+      "units": "nM",
+      "upper_value": null,
+      "value": 27314.899,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 26223157,
+      "molecule_chembl_id": "CHEMBL5653589",
+      "target_chembl_id": "CHEMBL6067354",
+      "target_pref_name": "Ubiquilin-2",
+      "target_organism": "Homo sapiens",
+      "standard_type": "ED50",
+      "standard_relation": "=",
+      "standard_value": 36948.71,
+      "standard_units": "nM",
+      "pchembl_value": 4.43,
+      "assay_chembl_id": "CHEMBL5652759",
+      "assay_description": "Binding affinity to human UBQLN2 incubated for 45 mins by Kinobead based pull down assay",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 0.75,
+        "text_value": null,
+        "type": "TIME",
+        "units": "min"
+       }
+      ],
+      "action_type": {
+       "action_type": "BINDING AGENT",
+       "description": "Binds to a substance such as a cell surface antigen, targeting a drug to that location, but not necessarily affecting the functioning of the substance itself",
+       "parent_type": "OTHER"
+      },
+      "bao_endpoint": "BAO_0003036",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "Cc1ccc(C(=O)Nc2cccc(C(F)(F)F)c2)cc1Nc1nc(-c2cccnc2)nc2nn(C)cc12",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5649169",
+      "document_journal": "ChemMedChem",
+      "document_year": 2018,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL5653589",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 4136306,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "ED50",
+      "units": "nM",
+      "upper_value": null,
+      "value": 36948.708,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     }
+    ],
+    "summary": "Most potent activities: Ubiquilin-2: Kd=27314.9nM (pChEMBL=4.56); Ubiquilin-2: ED50=36948.71nM (pChEMBL=4.43)"
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL6067354",
+    "activity_type": "Kd",
+    "limit": 1000
+   },
+   "response": {
+    "count": 1,
+    "total": 1,
+    "activities": [
+     {
+      "activity_id": 26223156,
+      "molecule_chembl_id": "CHEMBL5653589",
+      "target_chembl_id": "CHEMBL6067354",
+      "target_pref_name": "Ubiquilin-2",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Kd",
+      "standard_relation": "=",
+      "standard_value": 27314.9,
+      "standard_units": "nM",
+      "pchembl_value": 4.56,
+      "assay_chembl_id": "CHEMBL5652759",
+      "assay_description": "Binding affinity to human UBQLN2 incubated for 45 mins by Kinobead based pull down assay",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 0.75,
+        "text_value": null,
+        "type": "TIME",
+        "units": "min"
+       }
+      ],
+      "action_type": {
+       "action_type": "BINDING AGENT",
+       "description": "Binds to a substance such as a cell surface antigen, targeting a drug to that location, but not necessarily affecting the functioning of the substance itself",
+       "parent_type": "OTHER"
+      },
+      "bao_endpoint": "BAO_0000034",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "Cc1ccc(C(=O)Nc2cccc(C(F)(F)F)c2)cc1Nc1nc(-c2cccnc2)nc2nn(C)cc12",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5649169",
+      "document_journal": "ChemMedChem",
+      "document_year": 2018,
+      "ligand_efficiency": {
+       "bei": 9.06,
+       "le": 0.17,
+       "lle": -1.19,
+       "sei": 4.67
+      },
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL5653589",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 4136306,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "Kd(app)",
+      "units": "nM",
+      "upper_value": null,
+      "value": 27314.899,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     }
+    ],
+    "summary": "Most potent activities: Ubiquilin-2: Kd=27314.9nM (pChEMBL=4.56)"
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL6067354",
+    "activity_type": "Ki",
+    "limit": 1000
+   },
+   "response": {
+    "count": 0,
+    "total": 0,
+    "activities": [],
+    "summary": null
+   }
+  }
+ ]
+}
