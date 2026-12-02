@@ -1,0 +1,329 @@
+{
+ "database": "BindingDB",
+ "access_date": "2026-12-02",
+ "what": "the 40 tightest sub-1uM Kd/Ki records across all 49 queried accessions, in ascending order",
+ "query_string": "https://www.bindingdb.org/rest/getLigandsByUniprots?uniprot=<ACCESSION>&cutoff=10000000&code=0&response=application/json",
+ "screen_note": "No A1-A4 flag and no site assignment is recorded here. BindingDB carries no assay description, so for every row the structural state of the measured species must be judged on the primary reference named in the row.",
+ "rows": [
+  {
+   "uniprot": "Q00987",
+   "bindingdb_monomerid": "50605126",
+   "affinity_type": "Ki",
+   "value_nM": 0.002,
+   "pmid": "35420431",
+   "doi": "10.7270/Q2V69PP3"
+  },
+  {
+   "uniprot": "O60885",
+   "bindingdb_monomerid": "205431",
+   "affinity_type": "Ki",
+   "value_nM": 0.0043,
+   "pmid": "27775715",
+   "doi": "10.1038/nchembio.2209"
+  },
+  {
+   "uniprot": "O60885",
+   "bindingdb_monomerid": "205431",
+   "affinity_type": "Kd",
+   "value_nM": 0.0047,
+   "pmid": "27775715",
+   "doi": "10.1038/nchembio.2209"
+  },
+  {
+   "uniprot": "Q16236",
+   "bindingdb_monomerid": "486655",
+   "affinity_type": "Kd",
+   "value_nM": 0.005,
+   "pmid": "MISSING",
+   "doi": "10.7270/Q2Q52SQJ"
+  },
+  {
+   "uniprot": "O60885",
+   "bindingdb_monomerid": "205435",
+   "affinity_type": "Kd",
+   "value_nM": 0.0059,
+   "pmid": "27775715",
+   "doi": "10.1038/nchembio.2209"
+  },
+  {
+   "uniprot": "O60885",
+   "bindingdb_monomerid": "205434",
+   "affinity_type": "Kd",
+   "value_nM": 0.0066,
+   "pmid": "27775715",
+   "doi": "10.1038/nchembio.2209"
+  },
+  {
+   "uniprot": "O60885",
+   "bindingdb_monomerid": "205433",
+   "affinity_type": "Kd",
+   "value_nM": 0.0075,
+   "pmid": "27775715",
+   "doi": "10.1038/nchembio.2209"
+  },
+  {
+   "uniprot": "O60885",
+   "bindingdb_monomerid": "205431",
+   "affinity_type": "Ki",
+   "value_nM": 0.0078,
+   "pmid": "27775715",
+   "doi": "10.1038/nchembio.2209"
+  },
+  {
+   "uniprot": "O60885",
+   "bindingdb_monomerid": "205432",
+   "affinity_type": "Kd",
+   "value_nM": 0.0091,
+   "pmid": "27775715",
+   "doi": "10.1038/nchembio.2209"
+  },
+  {
+   "uniprot": "P10275",
+   "bindingdb_monomerid": "50157823",
+   "affinity_type": "Ki",
+   "value_nM": 0.01,
+   "pmid": "15603938",
+   "doi": "10.1016/j.bmcl.2004.10.085"
+  },
+  {
+   "uniprot": "O60885",
+   "bindingdb_monomerid": "205431",
+   "affinity_type": "Kd",
+   "value_nM": 0.01,
+   "pmid": "27775715",
+   "doi": "10.1038/nchembio.2209"
+  },
+  {
+   "uniprot": "Q16236",
+   "bindingdb_monomerid": "486654",
+   "affinity_type": "Kd",
+   "value_nM": 0.01,
+   "pmid": "MISSING",
+   "doi": "10.7270/Q2Q52SQJ"
+  },
+  {
+   "uniprot": "O60885",
+   "bindingdb_monomerid": "205431",
+   "affinity_type": "Ki",
+   "value_nM": 0.012,
+   "pmid": "27775715",
+   "doi": "10.1038/nchembio.2209"
+  },
+  {
+   "uniprot": "O60885",
+   "bindingdb_monomerid": "205431",
+   "affinity_type": "Kd",
+   "value_nM": 0.013,
+   "pmid": "27775715",
+   "doi": "10.1038/nchembio.2209"
+  },
+  {
+   "uniprot": "O60885",
+   "bindingdb_monomerid": "205432",
+   "affinity_type": "Kd",
+   "value_nM": 0.014,
+   "pmid": "27775715",
+   "doi": "10.1038/nchembio.2209"
+  },
+  {
+   "uniprot": "O60885",
+   "bindingdb_monomerid": "205434",
+   "affinity_type": "Kd",
+   "value_nM": 0.023,
+   "pmid": "27775715",
+   "doi": "10.1038/nchembio.2209"
+  },
+  {
+   "uniprot": "O60885",
+   "bindingdb_monomerid": "205431",
+   "affinity_type": "Kd",
+   "value_nM": 0.024,
+   "pmid": "27775715",
+   "doi": "10.1038/nchembio.2209"
+  },
+  {
+   "uniprot": "Q16236",
+   "bindingdb_monomerid": "486580",
+   "affinity_type": "Kd",
+   "value_nM": 0.024,
+   "pmid": "MISSING",
+   "doi": "10.7270/Q2Q52SQJ"
+  },
+  {
+   "uniprot": "O60885",
+   "bindingdb_monomerid": "205435",
+   "affinity_type": "Kd",
+   "value_nM": 0.026,
+   "pmid": "27775715",
+   "doi": "10.1038/nchembio.2209"
+  },
+  {
+   "uniprot": "O60885",
+   "bindingdb_monomerid": "205433",
+   "affinity_type": "Kd",
+   "value_nM": 0.029,
+   "pmid": "27775715",
+   "doi": "10.1038/nchembio.2209"
+  },
+  {
+   "uniprot": "O60885",
+   "bindingdb_monomerid": "205430",
+   "affinity_type": "Kd",
+   "value_nM": 0.034,
+   "pmid": "27775715",
+   "doi": "10.1038/nchembio.2209"
+  },
+  {
+   "uniprot": "Q00987",
+   "bindingdb_monomerid": "50448936",
+   "affinity_type": "Kd",
+   "value_nM": 0.036,
+   "pmid": "24548297",
+   "doi": "10.1021/jm401767k"
+  },
+  {
+   "uniprot": "Q00987",
+   "bindingdb_monomerid": "50448947",
+   "affinity_type": "Kd",
+   "value_nM": 0.038,
+   "pmid": "25384157",
+   "doi": "10.1021/jm501550p"
+  },
+  {
+   "uniprot": "Q16236",
+   "bindingdb_monomerid": "486569",
+   "affinity_type": "Kd",
+   "value_nM": 0.041,
+   "pmid": "MISSING",
+   "doi": "10.7270/Q2Q52SQJ"
+  },
+  {
+   "uniprot": "Q16236",
+   "bindingdb_monomerid": "486567",
+   "affinity_type": "Kd",
+   "value_nM": 0.042,
+   "pmid": "MISSING",
+   "doi": "10.7270/Q2Q52SQJ"
+  },
+  {
+   "uniprot": "Q00987",
+   "bindingdb_monomerid": "50513202",
+   "affinity_type": "Ki",
+   "value_nM": 0.045,
+   "pmid": "31100649",
+   "doi": "10.1016/j.ejmech.2019.05.018"
+  },
+  {
+   "uniprot": "Q00987",
+   "bindingdb_monomerid": "50448947",
+   "affinity_type": "Kd",
+   "value_nM": 0.045,
+   "pmid": "25384157",
+   "doi": "10.1021/jm501550p"
+  },
+  {
+   "uniprot": "Q00987",
+   "bindingdb_monomerid": "50448947",
+   "affinity_type": "Kd",
+   "value_nM": 0.045,
+   "pmid": "24456472",
+   "doi": "10.1021/jm401753e"
+  },
+  {
+   "uniprot": "O60885",
+   "bindingdb_monomerid": "205430",
+   "affinity_type": "Kd",
+   "value_nM": 0.047,
+   "pmid": "27775715",
+   "doi": "10.1038/nchembio.2209"
+  },
+  {
+   "uniprot": "O60885",
+   "bindingdb_monomerid": "205453",
+   "affinity_type": "Ki",
+   "value_nM": 0.053,
+   "pmid": "27775715",
+   "doi": "10.1038/nchembio.2209"
+  },
+  {
+   "uniprot": "O60885",
+   "bindingdb_monomerid": "205453",
+   "affinity_type": "Ki",
+   "value_nM": 0.062,
+   "pmid": "27775715",
+   "doi": "10.1038/nchembio.2209"
+  },
+  {
+   "uniprot": "O60885",
+   "bindingdb_monomerid": "205438",
+   "affinity_type": "Kd",
+   "value_nM": 0.062,
+   "pmid": "27775715",
+   "doi": "10.1038/nchembio.2209"
+  },
+  {
+   "uniprot": "P05067",
+   "bindingdb_monomerid": "50195684",
+   "affinity_type": "Ki",
+   "value_nM": 0.07,
+   "pmid": "17004725",
+   "doi": "10.1021/jm0607193"
+  },
+  {
+   "uniprot": "Q16236",
+   "bindingdb_monomerid": "486582",
+   "affinity_type": "Kd",
+   "value_nM": 0.079,
+   "pmid": "MISSING",
+   "doi": "10.7270/Q2Q52SQJ"
+  },
+  {
+   "uniprot": "Q16236",
+   "bindingdb_monomerid": "486587",
+   "affinity_type": "Kd",
+   "value_nM": 0.081,
+   "pmid": "MISSING",
+   "doi": "10.7270/Q2Q52SQJ"
+  },
+  {
+   "uniprot": "Q16236",
+   "bindingdb_monomerid": "486589",
+   "affinity_type": "Kd",
+   "value_nM": 0.081,
+   "pmid": "MISSING",
+   "doi": "10.7270/Q2Q52SQJ"
+  },
+  {
+   "uniprot": "O60885",
+   "bindingdb_monomerid": "205453",
+   "affinity_type": "Ki",
+   "value_nM": 0.087,
+   "pmid": "27775715",
+   "doi": "10.1038/nchembio.2209"
+  },
+  {
+   "uniprot": "Q16236",
+   "bindingdb_monomerid": "486575",
+   "affinity_type": "Kd",
+   "value_nM": 0.089,
+   "pmid": "MISSING",
+   "doi": "10.7270/Q2Q52SQJ"
+  },
+  {
+   "uniprot": "O60885",
+   "bindingdb_monomerid": "50594436",
+   "affinity_type": "Kd",
+   "value_nM": 0.095,
+   "pmid": "35867655",
+   "doi": "10.7270/Q2MG7THB"
+  },
+  {
+   "uniprot": "O60885",
+   "bindingdb_monomerid": "205453",
+   "affinity_type": "Ki",
+   "value_nM": 0.099,
+   "pmid": "27775715",
+   "doi": "10.1038/nchembio.2209"
+  }
+ ]
+}

@@ -1,0 +1,1426 @@
+{
+ "queried": "NCL",
+ "access_date": "2026-12-02",
+ "database": "ChEMBL",
+ "calls": [
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "NCL",
+    "organism": "Homo sapiens"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: e8ec3aa9-9c01-46df-8f54-6aa34a6c2c5d",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "NCL",
+    "organism": "Homo sapiens"
+   },
+   "response": "Tool 'target_search' exceeded 30.0s server timeout",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "NCL",
+    "organism": "Homo sapiens"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: db8f1292-1cda-4d7f-bd22-b3f0f9075cb2",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "NCL",
+    "organism": "Homo sapiens"
+   },
+   "response": "Tool 'target_search' exceeded 30.0s server timeout",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "NCL",
+    "organism": "Homo sapiens"
+   },
+   "response": "Tool 'target_search' exceeded 30.0s server timeout",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "NCL",
+    "organism": "Homo sapiens"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: f7623596-5e87-4ee0-b337-83b29e25a35f",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "NCL",
+    "organism": "Homo sapiens"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: d5eed2f8-945e-4d9a-af71-1f9fdcd7afe2",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "NCL",
+    "organism": "Homo sapiens"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 4b3dc4ce-e6c8-429e-90d9-3dbe24bd44d4",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "NCL",
+    "organism": "Homo sapiens"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: ba4970e8-a6e5-4234-bb08-cc0ca22eea81",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "target_name": "nucleolin"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 4b068a88-511a-4bbc-9c24-5c6ecc848b31",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "NCL",
+    "organism": "Homo sapiens"
+   },
+   "response": {
+    "count": 1,
+    "total": 1,
+    "targets": [
+     {
+      "target_chembl_id": "CHEMBL4295725",
+      "pref_name": "Nucleolin",
+      "target_type": "SINGLE PROTEIN",
+      "organism": "Homo sapiens",
+      "tax_id": 9606,
+      "components": [
+       {
+        "component_id": 18145,
+        "component_type": "PROTEIN",
+        "accession": "P19338",
+        "component_description": "Nucleolin",
+        "gene_symbol": "NCL",
+        "relationship": "SINGLE PROTEIN",
+        "target_component_xrefs": [
+         {
+          "xref_id": "P19338",
+          "xref_name": null,
+          "xref_src_db": "AlphaFoldDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P19338",
+          "xref_name": null,
+          "xref_src_db": "ExpressionAtlas",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0001533",
+          "xref_name": "cornified envelope",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005634",
+          "xref_name": "nucleus",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005654",
+          "xref_name": "nucleoplasm",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005681",
+          "xref_name": "spliceosomal complex",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005694",
+          "xref_name": "chromosome",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005730",
+          "xref_name": "nucleolus",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005737",
+          "xref_name": "cytoplasm",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005886",
+          "xref_name": "plasma membrane",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005938",
+          "xref_name": "cell cortex",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0016020",
+          "xref_name": "membrane",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0036464",
+          "xref_name": "cytoplasmic ribonucleoprotein granule",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0070062",
+          "xref_name": "extracellular exosome",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0160056",
+          "xref_name": "macropinosome membrane",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1990904",
+          "xref_name": "ribonucleoprotein complex",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003677",
+          "xref_name": "DNA binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003723",
+          "xref_name": "RNA binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005515",
+          "xref_name": "protein binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0042162",
+          "xref_name": "telomeric DNA binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0042731",
+          "xref_name": "PH domain binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0042802",
+          "xref_name": "identical protein binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0043560",
+          "xref_name": "insulin receptor substrate binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0044547",
+          "xref_name": "DNA topoisomerase binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0048027",
+          "xref_name": "mRNA 5'-UTR binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0001525",
+          "xref_name": "angiogenesis",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0017148",
+          "xref_name": "negative regulation of translation",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0045944",
+          "xref_name": "positive regulation of transcription by RNA polymerase II",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0046627",
+          "xref_name": "negative regulation of insulin receptor signaling pathway",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0048026",
+          "xref_name": "positive regulation of mRNA splicing, via spliceosome",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1901838",
+          "xref_name": "positive regulation of transcription of nucleolar large rRNA by RNA polymerase I",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "HGNC:7667",
+          "xref_name": "NCL",
+          "xref_src_db": "HGNC",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P19338",
+          "xref_name": null,
+          "xref_src_db": "IntAct",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR000504",
+          "xref_name": "RRM_dom",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR003954",
+          "xref_name": "RRM_euk-type",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR012677",
+          "xref_name": "Nucleotide-bd_a/b_plait_sf",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR034230",
+          "xref_name": "Nucleolin_RRM1",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR034233",
+          "xref_name": "Nucleolin_RRM2",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR034234",
+          "xref_name": "Nucleolin_RRM3",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR034235",
+          "xref_name": "Nucleolin_RRM4",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR035979",
+          "xref_name": "RBD_domain_sf",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PTHR23236",
+          "xref_name": "EUKARYOTIC TRANSLATION INITIATION FACTOR 4B/4H",
+          "xref_src_db": "PANTHER",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PTHR23236:SF119",
+          "xref_name": "NUCLEAR RNA-BINDING PROTEIN SART-3",
+          "xref_src_db": "PANTHER",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2FC8",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2FC9",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2KRR",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9CB5",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9CB5",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PF00076",
+          "xref_name": "RRM_1",
+          "xref_src_db": "Pfam",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PA31469",
+          "xref_name": "nucleolin",
+          "xref_src_db": "PharmGKB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P19338",
+          "xref_name": null,
+          "xref_src_db": "Pharos",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-6791226",
+          "xref_name": "Major pathway of rRNA processing in the nucleolus and cytosol",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-9820960",
+          "xref_name": "Respiratory syncytial virus (RSV) attachment and entry",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P19338",
+          "xref_name": "Nucleolin",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q53SK1",
+          "xref_name": "Nucleolin",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q8NB06",
+          "xref_name": "Nucleolin",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q9UCF0",
+          "xref_name": "Nucleolin",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q9UDG1",
+          "xref_name": "Nucleolin",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         }
+        ]
+       }
+      ],
+      "species_group_flag": false,
+      "cross_references": null,
+      "score": null
+     }
+    ]
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL4295725",
+    "limit": 1000
+   },
+   "response": {
+    "count": 11,
+    "total": 11,
+    "activities": [
+     {
+      "activity_id": 18276093,
+      "molecule_chembl_id": "CHEMBL4129274",
+      "target_chembl_id": "CHEMBL4295725",
+      "target_pref_name": "Nucleolin",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Activity",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": null,
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL4119053",
+      "assay_description": "Binding affinity to NCL in human NCI-H358 cells at 1 uM by mass spectrometry based pull down assay",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000375",
+      "bao_format": "BAO_0000219",
+      "bao_label": "cell-based format",
+      "canonical_smiles": "C=CC(=O)Nc1ccccc1Nc1nc(Nc2ccc(N3CCN(CCOCCOCCOCCNC(=O)CCCC[C@@H]4SC[C@@H]5NC(=O)N[C@@H]54)CC3)cc2)ncc1Cl",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL4118021",
+      "document_journal": "Bioorg Med Chem",
+      "document_year": 2017,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL4129274",
+      "potential_duplicate": 0,
+      "qudt_units": null,
+      "uo_units": null,
+      "record_id": 3033240,
+      "src_id": 1,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": "Active",
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": "Active",
+      "type": "Activity",
+      "units": null,
+      "upper_value": null,
+      "value": null,
+      "relation": null,
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 26220425,
+      "molecule_chembl_id": "CHEMBL5653589",
+      "target_chembl_id": "CHEMBL4295725",
+      "target_pref_name": "Nucleolin",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Kd",
+      "standard_relation": "=",
+      "standard_value": 30287.89,
+      "standard_units": "nM",
+      "pchembl_value": 4.52,
+      "assay_chembl_id": "CHEMBL5651876",
+      "assay_description": "Binding affinity to human NCL incubated for 45 mins by Kinobead based pull down assay",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 0.75,
+        "text_value": null,
+        "type": "TIME",
+        "units": "min"
+       }
+      ],
+      "action_type": {
+       "action_type": "BINDING AGENT",
+       "description": "Binds to a substance such as a cell surface antigen, targeting a drug to that location, but not necessarily affecting the functioning of the substance itself",
+       "parent_type": "OTHER"
+      },
+      "bao_endpoint": "BAO_0000034",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "Cc1ccc(C(=O)Nc2cccc(C(F)(F)F)c2)cc1Nc1nc(-c2cccnc2)nc2nn(C)cc12",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5649169",
+      "document_journal": "ChemMedChem",
+      "document_year": 2018,
+      "ligand_efficiency": {
+       "bei": 8.97,
+       "le": 0.17,
+       "lle": -1.23,
+       "sei": 4.63
+      },
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL5653589",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 4136306,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "Kd(app)",
+      "units": "nM",
+      "upper_value": null,
+      "value": 30287.89,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 26220426,
+      "molecule_chembl_id": "CHEMBL5653589",
+      "target_chembl_id": "CHEMBL4295725",
+      "target_pref_name": "Nucleolin",
+      "target_organism": "Homo sapiens",
+      "standard_type": "ED50",
+      "standard_relation": "=",
+      "standard_value": 30287.89,
+      "standard_units": "nM",
+      "pchembl_value": 4.52,
+      "assay_chembl_id": "CHEMBL5651876",
+      "assay_description": "Binding affinity to human NCL incubated for 45 mins by Kinobead based pull down assay",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 0.75,
+        "text_value": null,
+        "type": "TIME",
+        "units": "min"
+       }
+      ],
+      "action_type": {
+       "action_type": "BINDING AGENT",
+       "description": "Binds to a substance such as a cell surface antigen, targeting a drug to that location, but not necessarily affecting the functioning of the substance itself",
+       "parent_type": "OTHER"
+      },
+      "bao_endpoint": "BAO_0003036",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "Cc1ccc(C(=O)Nc2cccc(C(F)(F)F)c2)cc1Nc1nc(-c2cccnc2)nc2nn(C)cc12",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5649169",
+      "document_journal": "ChemMedChem",
+      "document_year": 2018,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL5653589",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 4136306,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "ED50",
+      "units": "nM",
+      "upper_value": null,
+      "value": 30287.89,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 26220427,
+      "molecule_chembl_id": "CHEMBL3752910",
+      "target_chembl_id": "CHEMBL4295725",
+      "target_pref_name": "Nucleolin",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Kd",
+      "standard_relation": "=",
+      "standard_value": 2794.83,
+      "standard_units": "nM",
+      "pchembl_value": 5.55,
+      "assay_chembl_id": "CHEMBL5651876",
+      "assay_description": "Binding affinity to human NCL incubated for 45 mins by Kinobead based pull down assay",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 0.75,
+        "text_value": null,
+        "type": "TIME",
+        "units": "min"
+       }
+      ],
+      "action_type": {
+       "action_type": "BINDING AGENT",
+       "description": "Binds to a substance such as a cell surface antigen, targeting a drug to that location, but not necessarily affecting the functioning of the substance itself",
+       "parent_type": "OTHER"
+      },
+      "bao_endpoint": "BAO_0000034",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "Cc1ccc(C(=O)Nc2cccc(C(F)(F)F)c2)cc1Nc1nc(-c2cccnc2)nc2c1cnn2C",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5649169",
+      "document_journal": "ChemMedChem",
+      "document_year": 2018,
+      "ligand_efficiency": {
+       "bei": 11.03,
+       "le": 0.2,
+       "lle": -0.2,
+       "sei": 5.69
+      },
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL3752910",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 4136305,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "Kd(app)",
+      "units": "nM",
+      "upper_value": null,
+      "value": 2794.829,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 26220428,
+      "molecule_chembl_id": "CHEMBL3752910",
+      "target_chembl_id": "CHEMBL4295725",
+      "target_pref_name": "Nucleolin",
+      "target_organism": "Homo sapiens",
+      "standard_type": "ED50",
+      "standard_relation": "=",
+      "standard_value": 2794.83,
+      "standard_units": "nM",
+      "pchembl_value": 5.55,
+      "assay_chembl_id": "CHEMBL5651876",
+      "assay_description": "Binding affinity to human NCL incubated for 45 mins by Kinobead based pull down assay",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 0.75,
+        "text_value": null,
+        "type": "TIME",
+        "units": "min"
+       }
+      ],
+      "action_type": {
+       "action_type": "BINDING AGENT",
+       "description": "Binds to a substance such as a cell surface antigen, targeting a drug to that location, but not necessarily affecting the functioning of the substance itself",
+       "parent_type": "OTHER"
+      },
+      "bao_endpoint": "BAO_0003036",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "Cc1ccc(C(=O)Nc2cccc(C(F)(F)F)c2)cc1Nc1nc(-c2cccnc2)nc2c1cnn2C",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5649169",
+      "document_journal": "ChemMedChem",
+      "document_year": 2018,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL3752910",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 4136305,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "ED50",
+      "units": "nM",
+      "upper_value": null,
+      "value": 2794.829,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 26298376,
+      "molecule_chembl_id": "CHEMBL1232461",
+      "target_chembl_id": "CHEMBL4295725",
+      "target_pref_name": "Nucleolin",
+      "target_organism": "Homo sapiens",
+      "standard_type": "FC",
+      "standard_relation": "=",
+      "standard_value": 0.12,
+      "standard_units": null,
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL5697243",
+      "assay_description": "Inhibition of NCL (unknown origin) assessed as fold change at 10 uM incubated for 1 hr by colloidal coomassie staining based LC-MS/MS analysis",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "microM",
+        "standard_value": 10,
+        "text_value": null,
+        "type": "DOSE",
+        "units": "microM"
+       },
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 1,
+        "text_value": null,
+        "type": "TIME",
+        "units": "hrs"
+       }
+      ],
+      "action_type": {
+       "action_type": "INHIBITOR",
+       "description": "Negatively effects (inhibits) the normal functioning of the protein e.g., prevention of enzymatic reaction or activation of downstream pathway",
+       "parent_type": "NEGATIVE MODULATOR"
+      },
+      "bao_endpoint": "BAO_0000179",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "CCNC(=O)C[C@@H]1N=C(c2ccc(Cl)cc2)c2cc(OC)ccc2-n2c(C)nnc21",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5696440",
+      "document_journal": "Nature",
+      "document_year": 2011,
+      "ligand_efficiency": null,
+      "molecule_pref_name": "MOLIBRESIB",
+      "parent_molecule_chembl_id": "CHEMBL1232461",
+      "potential_duplicate": 0,
+      "qudt_units": null,
+      "uo_units": null,
+      "record_id": 4139758,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "FC",
+      "units": null,
+      "upper_value": null,
+      "value": 0.12,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 26299076,
+      "molecule_chembl_id": "CHEMBL1232461",
+      "target_chembl_id": "CHEMBL4295725",
+      "target_pref_name": "Nucleolin",
+      "target_organism": "Homo sapiens",
+      "standard_type": "FC",
+      "standard_relation": "=",
+      "standard_value": 0.883,
+      "standard_units": null,
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL5697943",
+      "assay_description": "Inhibition of NCL (unknown origin) assessed as fold change at 2 uM incubated for 1 hr by colloidal coomassie staining based LC-MS/MS analysis",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "microM",
+        "standard_value": 2,
+        "text_value": null,
+        "type": "DOSE",
+        "units": "microM"
+       },
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 1,
+        "text_value": null,
+        "type": "TIME",
+        "units": "hrs"
+       }
+      ],
+      "action_type": {
+       "action_type": "INHIBITOR",
+       "description": "Negatively effects (inhibits) the normal functioning of the protein e.g., prevention of enzymatic reaction or activation of downstream pathway",
+       "parent_type": "NEGATIVE MODULATOR"
+      },
+      "bao_endpoint": "BAO_0000179",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "CCNC(=O)C[C@@H]1N=C(c2ccc(Cl)cc2)c2cc(OC)ccc2-n2c(C)nnc21",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5696440",
+      "document_journal": "Nature",
+      "document_year": 2011,
+      "ligand_efficiency": null,
+      "molecule_pref_name": "MOLIBRESIB",
+      "parent_molecule_chembl_id": "CHEMBL1232461",
+      "potential_duplicate": 0,
+      "qudt_units": null,
+      "uo_units": null,
+      "record_id": 4139758,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "FC",
+      "units": null,
+      "upper_value": null,
+      "value": 0.883,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 26299776,
+      "molecule_chembl_id": "CHEMBL1232461",
+      "target_chembl_id": "CHEMBL4295725",
+      "target_pref_name": "Nucleolin",
+      "target_organism": "Homo sapiens",
+      "standard_type": "FC",
+      "standard_relation": "=",
+      "standard_value": 0.351,
+      "standard_units": null,
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL5698643",
+      "assay_description": "Inhibition of NCL (unknown origin) assessed as fold change at 0.4 uM incubated for 1 hr by colloidal coomassie staining based LC-MS/MS analysis",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "microM",
+        "standard_value": 0.4,
+        "text_value": null,
+        "type": "DOSE",
+        "units": "microM"
+       },
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 1,
+        "text_value": null,
+        "type": "TIME",
+        "units": "hrs"
+       }
+      ],
+      "action_type": {
+       "action_type": "INHIBITOR",
+       "description": "Negatively effects (inhibits) the normal functioning of the protein e.g., prevention of enzymatic reaction or activation of downstream pathway",
+       "parent_type": "NEGATIVE MODULATOR"
+      },
+      "bao_endpoint": "BAO_0000179",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "CCNC(=O)C[C@@H]1N=C(c2ccc(Cl)cc2)c2cc(OC)ccc2-n2c(C)nnc21",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5696440",
+      "document_journal": "Nature",
+      "document_year": 2011,
+      "ligand_efficiency": null,
+      "molecule_pref_name": "MOLIBRESIB",
+      "parent_molecule_chembl_id": "CHEMBL1232461",
+      "potential_duplicate": 0,
+      "qudt_units": null,
+      "uo_units": null,
+      "record_id": 4139758,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "FC",
+      "units": null,
+      "upper_value": null,
+      "value": 0.351,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 26300476,
+      "molecule_chembl_id": "CHEMBL1232461",
+      "target_chembl_id": "CHEMBL4295725",
+      "target_pref_name": "Nucleolin",
+      "target_organism": "Homo sapiens",
+      "standard_type": "FC",
+      "standard_relation": "=",
+      "standard_value": 0.395,
+      "standard_units": null,
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL5699343",
+      "assay_description": "Inhibition of NCL (unknown origin) assessed as fold change at 0.08 uM incubated for 1 hr by colloidal coomassie staining based LC-MS/MS analysis",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "microM",
+        "standard_value": 0.08,
+        "text_value": null,
+        "type": "DOSE",
+        "units": "microM"
+       },
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 1,
+        "text_value": null,
+        "type": "TIME",
+        "units": "hrs"
+       }
+      ],
+      "action_type": {
+       "action_type": "INHIBITOR",
+       "description": "Negatively effects (inhibits) the normal functioning of the protein e.g., prevention of enzymatic reaction or activation of downstream pathway",
+       "parent_type": "NEGATIVE MODULATOR"
+      },
+      "bao_endpoint": "BAO_0000179",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "CCNC(=O)C[C@@H]1N=C(c2ccc(Cl)cc2)c2cc(OC)ccc2-n2c(C)nnc21",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5696440",
+      "document_journal": "Nature",
+      "document_year": 2011,
+      "ligand_efficiency": null,
+      "molecule_pref_name": "MOLIBRESIB",
+      "parent_molecule_chembl_id": "CHEMBL1232461",
+      "potential_duplicate": 0,
+      "qudt_units": null,
+      "uo_units": null,
+      "record_id": 4139758,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "FC",
+      "units": null,
+      "upper_value": null,
+      "value": 0.395,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 26301176,
+      "molecule_chembl_id": "CHEMBL1232461",
+      "target_chembl_id": "CHEMBL4295725",
+      "target_pref_name": "Nucleolin",
+      "target_organism": "Homo sapiens",
+      "standard_type": "FC",
+      "standard_relation": "=",
+      "standard_value": 0.211,
+      "standard_units": null,
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL5700043",
+      "assay_description": "Inhibition of NCL (unknown origin) assessed as fold change at 0.016 uM incubated for 1 hr by colloidal coomassie staining based LC-MS/MS analysis",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "microM",
+        "standard_value": 0.016,
+        "text_value": null,
+        "type": "DOSE",
+        "units": "microM"
+       },
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 1,
+        "text_value": null,
+        "type": "TIME",
+        "units": "hrs"
+       }
+      ],
+      "action_type": {
+       "action_type": "INHIBITOR",
+       "description": "Negatively effects (inhibits) the normal functioning of the protein e.g., prevention of enzymatic reaction or activation of downstream pathway",
+       "parent_type": "NEGATIVE MODULATOR"
+      },
+      "bao_endpoint": "BAO_0000179",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "CCNC(=O)C[C@@H]1N=C(c2ccc(Cl)cc2)c2cc(OC)ccc2-n2c(C)nnc21",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5696440",
+      "document_journal": "Nature",
+      "document_year": 2011,
+      "ligand_efficiency": null,
+      "molecule_pref_name": "MOLIBRESIB",
+      "parent_molecule_chembl_id": "CHEMBL1232461",
+      "potential_duplicate": 0,
+      "qudt_units": null,
+      "uo_units": null,
+      "record_id": 4139758,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "FC",
+      "units": null,
+      "upper_value": null,
+      "value": 0.211,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 26301876,
+      "molecule_chembl_id": "CHEMBL1232461",
+      "target_chembl_id": "CHEMBL4295725",
+      "target_pref_name": "Nucleolin",
+      "target_organism": "Homo sapiens",
+      "standard_type": "IC50",
+      "standard_relation": ">=",
+      "standard_value": 10,
+      "standard_units": "nM",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL5700743",
+      "assay_description": "Inhibition of NCL (unknown origin) incubated for 1 hr by colloidal coomassie staining based LC-MS/MS analysis",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 1,
+        "text_value": null,
+        "type": "TIME",
+        "units": "hrs"
+       }
+      ],
+      "action_type": null,
+      "bao_endpoint": "BAO_0000190",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "CCNC(=O)C[C@@H]1N=C(c2ccc(Cl)cc2)c2cc(OC)ccc2-n2c(C)nnc21",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5696440",
+      "document_journal": "Nature",
+      "document_year": 2011,
+      "ligand_efficiency": null,
+      "molecule_pref_name": "MOLIBRESIB",
+      "parent_molecule_chembl_id": "CHEMBL1232461",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 4139758,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "IC50",
+      "units": "uM",
+      "upper_value": null,
+      "value": 0.01,
+      "relation": ">=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     }
+    ],
+    "summary": "Most potent activities: Nucleolin: Kd=2794.83nM (pChEMBL=5.55); Nucleolin: ED50=2794.83nM (pChEMBL=5.55); Nucleolin: Kd=30287.89nM (pChEMBL=4.52); Nucleolin: ED50=30287.89nM (pChEMBL=4.52)"
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL4295725",
+    "activity_type": "Kd",
+    "limit": 1000
+   },
+   "response": {
+    "count": 2,
+    "total": 2,
+    "activities": [
+     {
+      "activity_id": 26220425,
+      "molecule_chembl_id": "CHEMBL5653589",
+      "target_chembl_id": "CHEMBL4295725",
+      "target_pref_name": "Nucleolin",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Kd",
+      "standard_relation": "=",
+      "standard_value": 30287.89,
+      "standard_units": "nM",
+      "pchembl_value": 4.52,
+      "assay_chembl_id": "CHEMBL5651876",
+      "assay_description": "Binding affinity to human NCL incubated for 45 mins by Kinobead based pull down assay",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 0.75,
+        "text_value": null,
+        "type": "TIME",
+        "units": "min"
+       }
+      ],
+      "action_type": {
+       "action_type": "BINDING AGENT",
+       "description": "Binds to a substance such as a cell surface antigen, targeting a drug to that location, but not necessarily affecting the functioning of the substance itself",
+       "parent_type": "OTHER"
+      },
+      "bao_endpoint": "BAO_0000034",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "Cc1ccc(C(=O)Nc2cccc(C(F)(F)F)c2)cc1Nc1nc(-c2cccnc2)nc2nn(C)cc12",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5649169",
+      "document_journal": "ChemMedChem",
+      "document_year": 2018,
+      "ligand_efficiency": {
+       "bei": 8.97,
+       "le": 0.17,
+       "lle": -1.23,
+       "sei": 4.63
+      },
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL5653589",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 4136306,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "Kd(app)",
+      "units": "nM",
+      "upper_value": null,
+      "value": 30287.89,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 26220427,
+      "molecule_chembl_id": "CHEMBL3752910",
+      "target_chembl_id": "CHEMBL4295725",
+      "target_pref_name": "Nucleolin",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Kd",
+      "standard_relation": "=",
+      "standard_value": 2794.83,
+      "standard_units": "nM",
+      "pchembl_value": 5.55,
+      "assay_chembl_id": "CHEMBL5651876",
+      "assay_description": "Binding affinity to human NCL incubated for 45 mins by Kinobead based pull down assay",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 0.75,
+        "text_value": null,
+        "type": "TIME",
+        "units": "min"
+       }
+      ],
+      "action_type": {
+       "action_type": "BINDING AGENT",
+       "description": "Binds to a substance such as a cell surface antigen, targeting a drug to that location, but not necessarily affecting the functioning of the substance itself",
+       "parent_type": "OTHER"
+      },
+      "bao_endpoint": "BAO_0000034",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "Cc1ccc(C(=O)Nc2cccc(C(F)(F)F)c2)cc1Nc1nc(-c2cccnc2)nc2c1cnn2C",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5649169",
+      "document_journal": "ChemMedChem",
+      "document_year": 2018,
+      "ligand_efficiency": {
+       "bei": 11.03,
+       "le": 0.2,
+       "lle": -0.2,
+       "sei": 5.69
+      },
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL3752910",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 4136305,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "Kd(app)",
+      "units": "nM",
+      "upper_value": null,
+      "value": 2794.829,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     }
+    ],
+    "summary": "Most potent activities: Nucleolin: Kd=2794.83nM (pChEMBL=5.55); Nucleolin: Kd=30287.89nM (pChEMBL=4.52)"
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL4295725",
+    "activity_type": "Ki",
+    "limit": 1000
+   },
+   "response": {
+    "count": 0,
+    "total": 0,
+    "activities": [],
+    "summary": null
+   }
+  }
+ ]
+}

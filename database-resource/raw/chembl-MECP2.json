@@ -1,0 +1,1680 @@
+{
+ "queried": "MECP2",
+ "access_date": "2026-12-02",
+ "database": "ChEMBL",
+ "calls": [
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "MECP2",
+    "organism": "Homo sapiens"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 723505bb-7381-4597-9fbb-ffe42c222f97",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "MECP2",
+    "organism": "Homo sapiens"
+   },
+   "response": {
+    "count": 1,
+    "total": 1,
+    "targets": [
+     {
+      "target_chembl_id": "CHEMBL3638346",
+      "pref_name": "Methyl-CpG-binding protein 2",
+      "target_type": "SINGLE PROTEIN",
+      "organism": "Homo sapiens",
+      "tax_id": 9606,
+      "components": [
+       {
+        "component_id": 10123,
+        "component_type": "PROTEIN",
+        "accession": "P51608",
+        "component_description": "Methyl-CpG-binding protein 2",
+        "gene_symbol": "MECP2",
+        "relationship": "SINGLE PROTEIN",
+        "target_component_xrefs": [
+         {
+          "xref_id": "P51608",
+          "xref_name": null,
+          "xref_src_db": "AlphaFoldDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P51608",
+          "xref_name": null,
+          "xref_src_db": "ExpressionAtlas",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0000785",
+          "xref_name": "chromatin",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0000792",
+          "xref_name": "heterochromatin",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005615",
+          "xref_name": "extracellular space",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005634",
+          "xref_name": "nucleus",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005654",
+          "xref_name": "nucleoplasm",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005737",
+          "xref_name": "cytoplasm",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005813",
+          "xref_name": "centrosome",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005829",
+          "xref_name": "cytosol",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0032991",
+          "xref_name": "protein-containing complex",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0098794",
+          "xref_name": "postsynapse",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0098978",
+          "xref_name": "glutamatergic synapse",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0000400",
+          "xref_name": "four-way junction DNA binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003676",
+          "xref_name": "nucleic acid binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003677",
+          "xref_name": "DNA binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003682",
+          "xref_name": "chromatin binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003714",
+          "xref_name": "transcription corepressor activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003723",
+          "xref_name": "RNA binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003729",
+          "xref_name": "mRNA binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005515",
+          "xref_name": "protein binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0008327",
+          "xref_name": "methyl-CpG binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0010385",
+          "xref_name": "double-stranded methylated DNA binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0019899",
+          "xref_name": "enzyme binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0019904",
+          "xref_name": "protein domain specific binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0031490",
+          "xref_name": "chromatin DNA binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0035197",
+          "xref_name": "siRNA binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0042802",
+          "xref_name": "identical protein binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0042826",
+          "xref_name": "histone deacetylase binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0045322",
+          "xref_name": "unmethylated CpG binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0140566",
+          "xref_name": "histone reader activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0140693",
+          "xref_name": "molecular condensate scaffold activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1990841",
+          "xref_name": "promoter-specific chromatin binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0000122",
+          "xref_name": "negative regulation of transcription by RNA polymerase II",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0001662",
+          "xref_name": "behavioral fear response",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0001666",
+          "xref_name": "response to hypoxia",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0001964",
+          "xref_name": "startle response",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0001976",
+          "xref_name": "nervous system process involved in regulation of systemic arterial blood pressure",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0002087",
+          "xref_name": "regulation of respiratory gaseous exchange by nervous system process",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003229",
+          "xref_name": "ventricular cardiac muscle tissue development",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0006020",
+          "xref_name": "inositol metabolic process",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0006541",
+          "xref_name": "glutamine metabolic process",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0006576",
+          "xref_name": "biogenic amine metabolic process",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0007219",
+          "xref_name": "Notch signaling pathway",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0007268",
+          "xref_name": "chemical synaptic transmission",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0007416",
+          "xref_name": "synapse assembly",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0007420",
+          "xref_name": "brain development",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0007585",
+          "xref_name": "respiratory gaseous exchange by respiratory system",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0007612",
+          "xref_name": "learning",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0007613",
+          "xref_name": "memory",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0007616",
+          "xref_name": "long-term memory",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0008104",
+          "xref_name": "protein localization",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0008211",
+          "xref_name": "glucocorticoid metabolic process",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0008283",
+          "xref_name": "cell population proliferation",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0008306",
+          "xref_name": "associative learning",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0008344",
+          "xref_name": "adult locomotory behavior",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0008542",
+          "xref_name": "visual learning",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0010628",
+          "xref_name": "positive regulation of gene expression",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0010629",
+          "xref_name": "negative regulation of gene expression",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0014003",
+          "xref_name": "oligodendrocyte development",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0014009",
+          "xref_name": "glial cell proliferation",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0016358",
+          "xref_name": "dendrite development",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0016525",
+          "xref_name": "negative regulation of angiogenesis",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0019230",
+          "xref_name": "proprioception",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0019233",
+          "xref_name": "sensory perception of pain",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0021510",
+          "xref_name": "spinal cord development",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0021549",
+          "xref_name": "cerebellum development",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0021591",
+          "xref_name": "ventricular system development",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0021740",
+          "xref_name": "principal sensory nucleus of trigeminal nerve development",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0021756",
+          "xref_name": "striatum development",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0021766",
+          "xref_name": "hippocampus development",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0021772",
+          "xref_name": "olfactory bulb development",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0021794",
+          "xref_name": "thalamus development",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0021987",
+          "xref_name": "cerebral cortex development",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0030182",
+          "xref_name": "neuron differentiation",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0031507",
+          "xref_name": "heterochromatin formation",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0031915",
+          "xref_name": "positive regulation of synaptic plasticity",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0033555",
+          "xref_name": "multicellular organismal response to stress",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0035176",
+          "xref_name": "social behavior",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0035865",
+          "xref_name": "cellular response to potassium ion",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0042551",
+          "xref_name": "neuron maturation",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0043524",
+          "xref_name": "negative regulation of neuron apoptotic process",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0043537",
+          "xref_name": "negative regulation of blood vessel endothelial cell migration",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0044027",
+          "xref_name": "negative regulation of gene expression via chromosomal CpG island methylation",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0045892",
+          "xref_name": "negative regulation of DNA-templated transcription",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0045893",
+          "xref_name": "positive regulation of DNA-templated transcription",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0045944",
+          "xref_name": "positive regulation of transcription by RNA polymerase II",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0048167",
+          "xref_name": "regulation of synaptic plasticity",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0048286",
+          "xref_name": "lung alveolus development",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0048709",
+          "xref_name": "oligodendrocyte differentiation",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0048712",
+          "xref_name": "negative regulation of astrocyte differentiation",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0050432",
+          "xref_name": "catecholamine secretion",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0050807",
+          "xref_name": "regulation of synapse organization",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0050884",
+          "xref_name": "neuromuscular process controlling posture",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0050905",
+          "xref_name": "neuromuscular process",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0051151",
+          "xref_name": "negative regulation of smooth muscle cell differentiation",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0060079",
+          "xref_name": "excitatory postsynaptic potential",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0060252",
+          "xref_name": "positive regulation of glial cell proliferation",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0060291",
+          "xref_name": "long-term synaptic potentiation",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0060999",
+          "xref_name": "positive regulation of dendritic spine development",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0061000",
+          "xref_name": "negative regulation of dendritic spine development",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0071317",
+          "xref_name": "cellular response to isoquinoline alkaloid",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0090063",
+          "xref_name": "positive regulation of microtubule nucleation",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0090327",
+          "xref_name": "negative regulation of locomotion involved in locomotory behavior",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0099191",
+          "xref_name": "trans-synaptic signaling by BDNF",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0099611",
+          "xref_name": "regulation of action potential firing threshold",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1901953",
+          "xref_name": "positive regulation of anterograde dense core granule transport",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1901956",
+          "xref_name": "positive regulation of retrograde dense core granule transport",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1903860",
+          "xref_name": "negative regulation of dendrite extension",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1903861",
+          "xref_name": "positive regulation of dendrite extension",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1903941",
+          "xref_name": "negative regulation of respiratory gaseous exchange",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1905492",
+          "xref_name": "positive regulation of branching morphogenesis of a nerve",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:2000635",
+          "xref_name": "negative regulation of primary miRNA processing",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "HGNC:6990",
+          "xref_name": "MECP2",
+          "xref_src_db": "HGNC",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P51608",
+          "xref_name": null,
+          "xref_src_db": "IntAct",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR001739",
+          "xref_name": "Methyl_CpG_DNA-bd",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR016177",
+          "xref_name": "DNA-bd_dom_sf",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR017353",
+          "xref_name": "Me_CpG-bd_MeCP2",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR045138",
+          "xref_name": "MeCP2/MBD4",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PTHR15074",
+          "xref_name": "METHYL-CPG-BINDING PROTEIN",
+          "xref_src_db": "PANTHER",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PTHR15074:SF6",
+          "xref_name": "METHYL-CPG-BINDING PROTEIN 2",
+          "xref_src_db": "PANTHER",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1QK9",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "3C2I",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "5BT2",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6C1Y",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6OGJ",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6OGK",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6YWW",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "8AJR",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "8ALQ",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "3C2I",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "5BT2",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6C1Y",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6OGJ",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6OGK",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6YWW",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PF01429",
+          "xref_name": "MBD",
+          "xref_src_db": "Pfam",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PA30729",
+          "xref_name": "methyl-CpG binding protein 2",
+          "xref_src_db": "PharmGKB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P51608",
+          "xref_name": null,
+          "xref_src_db": "Pharos",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-8986944",
+          "xref_name": "Transcriptional Regulation by MECP2",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-9022534",
+          "xref_name": "Loss of MECP2 binding ability to 5hmC-DNA",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-9022535",
+          "xref_name": "Loss of phosphorylation of MECP2 at T308",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-9022537",
+          "xref_name": "Loss of MECP2 binding ability to the NCoR/SMRT complex",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-9022538",
+          "xref_name": "Loss of MECP2 binding ability to 5mC-DNA",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-9022692",
+          "xref_name": "Regulation of MECP2 expression and activity",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-9022699",
+          "xref_name": "MECP2 regulates neuronal receptors and channels",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-9022702",
+          "xref_name": "MECP2 regulates transcription of neuronal ligands",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-9022707",
+          "xref_name": "MECP2 regulates transcription factors",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-9022927",
+          "xref_name": "MECP2 regulates transcription of genes involved in GABA signaling",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-9725371",
+          "xref_name": "Nuclear events stimulated by ALK signaling in cancer",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "O15233",
+          "xref_name": "Methyl-CpG-binding protein 2",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P51608",
+          "xref_name": "Methyl-CpG-binding protein 2",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q6QHH9",
+          "xref_name": "Methyl-CpG-binding protein 2",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q7Z384",
+          "xref_name": "Methyl-CpG-binding protein 2",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         }
+        ]
+       }
+      ],
+      "species_group_flag": false,
+      "cross_references": null,
+      "score": null
+     }
+    ]
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL3638346",
+    "limit": 1000
+   },
+   "response": "Tool 'get_bioactivity' exceeded 30.0s server timeout",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL3638346",
+    "limit": 1000
+   },
+   "response": "Internal error: Error calling tool 'get_bioactivity': HTTP error in tool get_bioactivity: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: a9a76ebc-3a91-4c0e-90bc-65ba5bf5e572",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL3638346",
+    "limit": 1000
+   },
+   "response": "Internal error: Error calling tool 'get_bioactivity': HTTP error in tool get_bioactivity: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 60f90a16-c248-4569-af91-cd68942d1df7",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL3638346",
+    "limit": 1000
+   },
+   "response": {
+    "count": 12,
+    "total": 12,
+    "activities": [
+     {
+      "activity_id": 16262613,
+      "molecule_chembl_id": "CHEMBL489770",
+      "target_chembl_id": "CHEMBL3638346",
+      "target_pref_name": "Methyl-CpG-binding protein 2",
+      "target_organism": "Homo sapiens",
+      "standard_type": "IC50",
+      "standard_relation": "=",
+      "standard_value": 10460,
+      "standard_units": "nM",
+      "pchembl_value": 4.98,
+      "assay_chembl_id": "CHEMBL3705985",
+      "assay_description": "Binding Assay: DNA binding assays using recombinant MBDs. To produce recombinant His6-tagged MBD polypeptides from human MBD2 (MBD2-MBD), MBD2-MBD cDNA was amplified from clone MGC-45084 (American Type Culture Collection), using PCR primers containing BamHI and EcoRI recognition sites (5'-GGATCCATGGAGAGCGGGAAGAGGATGGA-3' (SEQ ID NO:1) and 5'-GAATTCCATCTTTCCAGTTCTGAAGT-3' (SEQ ID NO:2)), and then introduced into pFBC6H, a modified pFastBac-1 baculovirus expression vector (Invitrogen), that had been linearized via cutting with EcoRI and XbaI. This pFB6H-MBD2 expression construct was used to transform DH10BacE. coli competent cells (Invitrogen) to form an MBD2 expression bacmid via site-specific transposition. The MBD2 expression bacmid was then transfected into Sf9 insect cells for production of recombinant MBD2 baculovirus particles, which were used to infect Sf9 cells (1 MOI, 48 hours) to generate recombinant MBD2 protein.",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": "198876",
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000190",
+      "bao_format": "BAO_0000219",
+      "bao_label": "cell-based format",
+      "canonical_smiles": "c1ccc(Nc2nc(-c3ccccn3)cs2)nc1",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL3638645",
+      "document_journal": null,
+      "document_year": 2015,
+      "ligand_efficiency": {
+       "bei": 19.58,
+       "le": 0.38,
+       "lle": 1.64,
+       "sei": 9.82
+      },
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL489770",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 2564328,
+      "src_id": 37,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "IC50",
+      "units": "nM",
+      "upper_value": null,
+      "value": 10460,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 16275571,
+      "molecule_chembl_id": "CHEMBL3687967",
+      "target_chembl_id": "CHEMBL3638346",
+      "target_pref_name": "Methyl-CpG-binding protein 2",
+      "target_organism": "Homo sapiens",
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": 200000,
+      "standard_units": "nM",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL3705985",
+      "assay_description": "Binding Assay: DNA binding assays using recombinant MBDs. To produce recombinant His6-tagged MBD polypeptides from human MBD2 (MBD2-MBD), MBD2-MBD cDNA was amplified from clone MGC-45084 (American Type Culture Collection), using PCR primers containing BamHI and EcoRI recognition sites (5'-GGATCCATGGAGAGCGGGAAGAGGATGGA-3' (SEQ ID NO:1) and 5'-GAATTCCATCTTTCCAGTTCTGAAGT-3' (SEQ ID NO:2)), and then introduced into pFBC6H, a modified pFastBac-1 baculovirus expression vector (Invitrogen), that had been linearized via cutting with EcoRI and XbaI. This pFB6H-MBD2 expression construct was used to transform DH10BacE. coli competent cells (Invitrogen) to form an MBD2 expression bacmid via site-specific transposition. The MBD2 expression bacmid was then transfected into Sf9 insect cells for production of recombinant MBD2 baculovirus particles, which were used to infect Sf9 cells (1 MOI, 48 hours) to generate recombinant MBD2 protein.",
+      "assay_type": "B",
+      "data_validity_comment": "Outside typical range",
+      "activity_comment": "198879",
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000190",
+      "bao_format": "BAO_0000219",
+      "bao_label": "cell-based format",
+      "canonical_smiles": "COc1ccccc1-c1nc(-c2cccc([N+](=O)[O-])c2)no1",
+      "data_validity_description": "Values for this activity type are unusually large/small, so may not be accurate",
+      "document_chembl_id": "CHEMBL3638645",
+      "document_journal": null,
+      "document_year": 2015,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL3687967",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 2564324,
+      "src_id": 37,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "IC50",
+      "units": "nM",
+      "upper_value": null,
+      "value": 200000,
+      "relation": ">",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 16282625,
+      "molecule_chembl_id": "CHEMBL3687961",
+      "target_chembl_id": "CHEMBL3638346",
+      "target_pref_name": "Methyl-CpG-binding protein 2",
+      "target_organism": "Homo sapiens",
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": 200000,
+      "standard_units": "nM",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL3705985",
+      "assay_description": "Binding Assay: DNA binding assays using recombinant MBDs. To produce recombinant His6-tagged MBD polypeptides from human MBD2 (MBD2-MBD), MBD2-MBD cDNA was amplified from clone MGC-45084 (American Type Culture Collection), using PCR primers containing BamHI and EcoRI recognition sites (5'-GGATCCATGGAGAGCGGGAAGAGGATGGA-3' (SEQ ID NO:1) and 5'-GAATTCCATCTTTCCAGTTCTGAAGT-3' (SEQ ID NO:2)), and then introduced into pFBC6H, a modified pFastBac-1 baculovirus expression vector (Invitrogen), that had been linearized via cutting with EcoRI and XbaI. This pFB6H-MBD2 expression construct was used to transform DH10BacE. coli competent cells (Invitrogen) to form an MBD2 expression bacmid via site-specific transposition. The MBD2 expression bacmid was then transfected into Sf9 insect cells for production of recombinant MBD2 baculovirus particles, which were used to infect Sf9 cells (1 MOI, 48 hours) to generate recombinant MBD2 protein.",
+      "assay_type": "B",
+      "data_validity_comment": "Outside typical range",
+      "activity_comment": "198875",
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000190",
+      "bao_format": "BAO_0000219",
+      "bao_label": "cell-based format",
+      "canonical_smiles": "Oc1cccc(Nc2nc(-c3ccccn3)cs2)c1",
+      "data_validity_description": "Values for this activity type are unusually large/small, so may not be accurate",
+      "document_chembl_id": "CHEMBL3638645",
+      "document_journal": null,
+      "document_year": 2015,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL3687961",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 2564317,
+      "src_id": 37,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "IC50",
+      "units": "nM",
+      "upper_value": null,
+      "value": 200000,
+      "relation": ">",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 16285901,
+      "molecule_chembl_id": "CHEMBL3687969",
+      "target_chembl_id": "CHEMBL3638346",
+      "target_pref_name": "Methyl-CpG-binding protein 2",
+      "target_organism": "Homo sapiens",
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": 200000,
+      "standard_units": "nM",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL3705985",
+      "assay_description": "Binding Assay: DNA binding assays using recombinant MBDs. To produce recombinant His6-tagged MBD polypeptides from human MBD2 (MBD2-MBD), MBD2-MBD cDNA was amplified from clone MGC-45084 (American Type Culture Collection), using PCR primers containing BamHI and EcoRI recognition sites (5'-GGATCCATGGAGAGCGGGAAGAGGATGGA-3' (SEQ ID NO:1) and 5'-GAATTCCATCTTTCCAGTTCTGAAGT-3' (SEQ ID NO:2)), and then introduced into pFBC6H, a modified pFastBac-1 baculovirus expression vector (Invitrogen), that had been linearized via cutting with EcoRI and XbaI. This pFB6H-MBD2 expression construct was used to transform DH10BacE. coli competent cells (Invitrogen) to form an MBD2 expression bacmid via site-specific transposition. The MBD2 expression bacmid was then transfected into Sf9 insect cells for production of recombinant MBD2 baculovirus particles, which were used to infect Sf9 cells (1 MOI, 48 hours) to generate recombinant MBD2 protein.",
+      "assay_type": "B",
+      "data_validity_comment": "Outside typical range",
+      "activity_comment": "198882",
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000190",
+      "bao_format": "BAO_0000219",
+      "bao_label": "cell-based format",
+      "canonical_smiles": "CCOc1ccc(Nc2nc(-c3ccccn3)cs2)cc1",
+      "data_validity_description": "Values for this activity type are unusually large/small, so may not be accurate",
+      "document_chembl_id": "CHEMBL3638645",
+      "document_journal": null,
+      "document_year": 2015,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL3687969",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 2564327,
+      "src_id": 37,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "IC50",
+      "units": "nM",
+      "upper_value": null,
+      "value": 200000,
+      "relation": ">",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 16302576,
+      "molecule_chembl_id": "CHEMBL3687968",
+      "target_chembl_id": "CHEMBL3638346",
+      "target_pref_name": "Methyl-CpG-binding protein 2",
+      "target_organism": "Homo sapiens",
+      "standard_type": "IC50",
+      "standard_relation": "=",
+      "standard_value": 8590,
+      "standard_units": "nM",
+      "pchembl_value": 5.07,
+      "assay_chembl_id": "CHEMBL3705985",
+      "assay_description": "Binding Assay: DNA binding assays using recombinant MBDs. To produce recombinant His6-tagged MBD polypeptides from human MBD2 (MBD2-MBD), MBD2-MBD cDNA was amplified from clone MGC-45084 (American Type Culture Collection), using PCR primers containing BamHI and EcoRI recognition sites (5'-GGATCCATGGAGAGCGGGAAGAGGATGGA-3' (SEQ ID NO:1) and 5'-GAATTCCATCTTTCCAGTTCTGAAGT-3' (SEQ ID NO:2)), and then introduced into pFBC6H, a modified pFastBac-1 baculovirus expression vector (Invitrogen), that had been linearized via cutting with EcoRI and XbaI. This pFB6H-MBD2 expression construct was used to transform DH10BacE. coli competent cells (Invitrogen) to form an MBD2 expression bacmid via site-specific transposition. The MBD2 expression bacmid was then transfected into Sf9 insect cells for production of recombinant MBD2 baculovirus particles, which were used to infect Sf9 cells (1 MOI, 48 hours) to generate recombinant MBD2 protein.",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": "198880",
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000190",
+      "bao_format": "BAO_0000219",
+      "bao_label": "cell-based format",
+      "canonical_smiles": "Nc1cccc(-c2nnc(-c3ccccc3)o2)c1",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL3638645",
+      "document_journal": null,
+      "document_year": 2015,
+      "ligand_efficiency": {
+       "bei": 21.35,
+       "le": 0.38,
+       "lle": 2.08,
+       "sei": 7.8
+      },
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL3687968",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 2564325,
+      "src_id": 37,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "IC50",
+      "units": "nM",
+      "upper_value": null,
+      "value": 8590,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 16311284,
+      "molecule_chembl_id": "CHEMBL1371175",
+      "target_chembl_id": "CHEMBL3638346",
+      "target_pref_name": "Methyl-CpG-binding protein 2",
+      "target_organism": "Homo sapiens",
+      "standard_type": "IC50",
+      "standard_relation": "=",
+      "standard_value": 2810,
+      "standard_units": "nM",
+      "pchembl_value": 5.55,
+      "assay_chembl_id": "CHEMBL3705985",
+      "assay_description": "Binding Assay: DNA binding assays using recombinant MBDs. To produce recombinant His6-tagged MBD polypeptides from human MBD2 (MBD2-MBD), MBD2-MBD cDNA was amplified from clone MGC-45084 (American Type Culture Collection), using PCR primers containing BamHI and EcoRI recognition sites (5'-GGATCCATGGAGAGCGGGAAGAGGATGGA-3' (SEQ ID NO:1) and 5'-GAATTCCATCTTTCCAGTTCTGAAGT-3' (SEQ ID NO:2)), and then introduced into pFBC6H, a modified pFastBac-1 baculovirus expression vector (Invitrogen), that had been linearized via cutting with EcoRI and XbaI. This pFB6H-MBD2 expression construct was used to transform DH10BacE. coli competent cells (Invitrogen) to form an MBD2 expression bacmid via site-specific transposition. The MBD2 expression bacmid was then transfected into Sf9 insect cells for production of recombinant MBD2 baculovirus particles, which were used to infect Sf9 cells (1 MOI, 48 hours) to generate recombinant MBD2 protein.",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": "198881",
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000190",
+      "bao_format": "BAO_0000219",
+      "bao_label": "cell-based format",
+      "canonical_smiles": "COc1ccc(NC(=O)Nc2cccc3cccnc23)cc1",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL3638645",
+      "document_journal": null,
+      "document_year": 2015,
+      "ligand_efficiency": {
+       "bei": 18.93,
+       "le": 0.34,
+       "lle": 1.66,
+       "sei": 8.78
+      },
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL1371175",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 2564326,
+      "src_id": 37,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "IC50",
+      "units": "nM",
+      "upper_value": null,
+      "value": 2810,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 16312083,
+      "molecule_chembl_id": "CHEMBL3687965",
+      "target_chembl_id": "CHEMBL3638346",
+      "target_pref_name": "Methyl-CpG-binding protein 2",
+      "target_organism": "Homo sapiens",
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": 200000,
+      "standard_units": "nM",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL3705985",
+      "assay_description": "Binding Assay: DNA binding assays using recombinant MBDs. To produce recombinant His6-tagged MBD polypeptides from human MBD2 (MBD2-MBD), MBD2-MBD cDNA was amplified from clone MGC-45084 (American Type Culture Collection), using PCR primers containing BamHI and EcoRI recognition sites (5'-GGATCCATGGAGAGCGGGAAGAGGATGGA-3' (SEQ ID NO:1) and 5'-GAATTCCATCTTTCCAGTTCTGAAGT-3' (SEQ ID NO:2)), and then introduced into pFBC6H, a modified pFastBac-1 baculovirus expression vector (Invitrogen), that had been linearized via cutting with EcoRI and XbaI. This pFB6H-MBD2 expression construct was used to transform DH10BacE. coli competent cells (Invitrogen) to form an MBD2 expression bacmid via site-specific transposition. The MBD2 expression bacmid was then transfected into Sf9 insect cells for production of recombinant MBD2 baculovirus particles, which were used to infect Sf9 cells (1 MOI, 48 hours) to generate recombinant MBD2 protein.",
+      "assay_type": "B",
+      "data_validity_comment": "Outside typical range",
+      "activity_comment": "198873",
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000190",
+      "bao_format": "BAO_0000219",
+      "bao_label": "cell-based format",
+      "canonical_smiles": "OC1(C(F)(F)F)CC(c2ccccc2)=NN1C(=S)c1ccccc1",
+      "data_validity_description": "Values for this activity type are unusually large/small, so may not be accurate",
+      "document_chembl_id": "CHEMBL3638645",
+      "document_journal": null,
+      "document_year": 2015,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL3687965",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 2564321,
+      "src_id": 37,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "IC50",
+      "units": "nM",
+      "upper_value": null,
+      "value": 200000,
+      "relation": ">",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 16314172,
+      "molecule_chembl_id": "CHEMBL3687966",
+      "target_chembl_id": "CHEMBL3638346",
+      "target_pref_name": "Methyl-CpG-binding protein 2",
+      "target_organism": "Homo sapiens",
+      "standard_type": "IC50",
+      "standard_relation": "=",
+      "standard_value": 33900,
+      "standard_units": "nM",
+      "pchembl_value": 4.47,
+      "assay_chembl_id": "CHEMBL3705985",
+      "assay_description": "Binding Assay: DNA binding assays using recombinant MBDs. To produce recombinant His6-tagged MBD polypeptides from human MBD2 (MBD2-MBD), MBD2-MBD cDNA was amplified from clone MGC-45084 (American Type Culture Collection), using PCR primers containing BamHI and EcoRI recognition sites (5'-GGATCCATGGAGAGCGGGAAGAGGATGGA-3' (SEQ ID NO:1) and 5'-GAATTCCATCTTTCCAGTTCTGAAGT-3' (SEQ ID NO:2)), and then introduced into pFBC6H, a modified pFastBac-1 baculovirus expression vector (Invitrogen), that had been linearized via cutting with EcoRI and XbaI. This pFB6H-MBD2 expression construct was used to transform DH10BacE. coli competent cells (Invitrogen) to form an MBD2 expression bacmid via site-specific transposition. The MBD2 expression bacmid was then transfected into Sf9 insect cells for production of recombinant MBD2 baculovirus particles, which were used to infect Sf9 cells (1 MOI, 48 hours) to generate recombinant MBD2 protein.",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": "198872",
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000190",
+      "bao_format": "BAO_0000219",
+      "bao_label": "cell-based format",
+      "canonical_smiles": "Clc1ccc(C2NN=C(c3ccccc3)S2)cc1",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL3638645",
+      "document_journal": null,
+      "document_year": 2015,
+      "ligand_efficiency": {
+       "bei": 16.27,
+       "le": 0.34,
+       "lle": 0.43,
+       "sei": 18.33
+      },
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL3687966",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 2564322,
+      "src_id": 37,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "IC50",
+      "units": "nM",
+      "upper_value": null,
+      "value": 33900,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 16321811,
+      "molecule_chembl_id": "CHEMBL3687962",
+      "target_chembl_id": "CHEMBL3638346",
+      "target_pref_name": "Methyl-CpG-binding protein 2",
+      "target_organism": "Homo sapiens",
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": 200000,
+      "standard_units": "nM",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL3705985",
+      "assay_description": "Binding Assay: DNA binding assays using recombinant MBDs. To produce recombinant His6-tagged MBD polypeptides from human MBD2 (MBD2-MBD), MBD2-MBD cDNA was amplified from clone MGC-45084 (American Type Culture Collection), using PCR primers containing BamHI and EcoRI recognition sites (5'-GGATCCATGGAGAGCGGGAAGAGGATGGA-3' (SEQ ID NO:1) and 5'-GAATTCCATCTTTCCAGTTCTGAAGT-3' (SEQ ID NO:2)), and then introduced into pFBC6H, a modified pFastBac-1 baculovirus expression vector (Invitrogen), that had been linearized via cutting with EcoRI and XbaI. This pFB6H-MBD2 expression construct was used to transform DH10BacE. coli competent cells (Invitrogen) to form an MBD2 expression bacmid via site-specific transposition. The MBD2 expression bacmid was then transfected into Sf9 insect cells for production of recombinant MBD2 baculovirus particles, which were used to infect Sf9 cells (1 MOI, 48 hours) to generate recombinant MBD2 protein.",
+      "assay_type": "B",
+      "data_validity_comment": "Outside typical range",
+      "activity_comment": "198877",
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000190",
+      "bao_format": "BAO_0000219",
+      "bao_label": "cell-based format",
+      "canonical_smiles": "Cn1c2ccccc2n2cc(-c3ccc([N+](=O)[O-])cc3)nc12",
+      "data_validity_description": "Values for this activity type are unusually large/small, so may not be accurate",
+      "document_chembl_id": "CHEMBL3638645",
+      "document_journal": null,
+      "document_year": 2015,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL3687962",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 2564318,
+      "src_id": 37,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "IC50",
+      "units": "nM",
+      "upper_value": null,
+      "value": 200000,
+      "relation": ">",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 16326534,
+      "molecule_chembl_id": "CHEMBL3687964",
+      "target_chembl_id": "CHEMBL3638346",
+      "target_pref_name": "Methyl-CpG-binding protein 2",
+      "target_organism": "Homo sapiens",
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": 200000,
+      "standard_units": "nM",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL3705985",
+      "assay_description": "Binding Assay: DNA binding assays using recombinant MBDs. To produce recombinant His6-tagged MBD polypeptides from human MBD2 (MBD2-MBD), MBD2-MBD cDNA was amplified from clone MGC-45084 (American Type Culture Collection), using PCR primers containing BamHI and EcoRI recognition sites (5'-GGATCCATGGAGAGCGGGAAGAGGATGGA-3' (SEQ ID NO:1) and 5'-GAATTCCATCTTTCCAGTTCTGAAGT-3' (SEQ ID NO:2)), and then introduced into pFBC6H, a modified pFastBac-1 baculovirus expression vector (Invitrogen), that had been linearized via cutting with EcoRI and XbaI. This pFB6H-MBD2 expression construct was used to transform DH10BacE. coli competent cells (Invitrogen) to form an MBD2 expression bacmid via site-specific transposition. The MBD2 expression bacmid was then transfected into Sf9 insect cells for production of recombinant MBD2 baculovirus particles, which were used to infect Sf9 cells (1 MOI, 48 hours) to generate recombinant MBD2 protein.",
+      "assay_type": "B",
+      "data_validity_comment": "Outside typical range",
+      "activity_comment": "198878",
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000190",
+      "bao_format": "BAO_0000219",
+      "bao_label": "cell-based format",
+      "canonical_smiles": "COc1cc(O)cc(Br)c1/C=N/Nc1nc2ccccc2s1",
+      "data_validity_description": "Values for this activity type are unusually large/small, so may not be accurate",
+      "document_chembl_id": "CHEMBL3638645",
+      "document_journal": null,
+      "document_year": 2015,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL3687964",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 2564320,
+      "src_id": 37,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "IC50",
+      "units": "nM",
+      "upper_value": null,
+      "value": 200000,
+      "relation": ">",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 16353335,
+      "molecule_chembl_id": "CHEMBL3687963",
+      "target_chembl_id": "CHEMBL3638346",
+      "target_pref_name": "Methyl-CpG-binding protein 2",
+      "target_organism": "Homo sapiens",
+      "standard_type": "IC50",
+      "standard_relation": "=",
+      "standard_value": 16900,
+      "standard_units": "nM",
+      "pchembl_value": 4.77,
+      "assay_chembl_id": "CHEMBL3705985",
+      "assay_description": "Binding Assay: DNA binding assays using recombinant MBDs. To produce recombinant His6-tagged MBD polypeptides from human MBD2 (MBD2-MBD), MBD2-MBD cDNA was amplified from clone MGC-45084 (American Type Culture Collection), using PCR primers containing BamHI and EcoRI recognition sites (5'-GGATCCATGGAGAGCGGGAAGAGGATGGA-3' (SEQ ID NO:1) and 5'-GAATTCCATCTTTCCAGTTCTGAAGT-3' (SEQ ID NO:2)), and then introduced into pFBC6H, a modified pFastBac-1 baculovirus expression vector (Invitrogen), that had been linearized via cutting with EcoRI and XbaI. This pFB6H-MBD2 expression construct was used to transform DH10BacE. coli competent cells (Invitrogen) to form an MBD2 expression bacmid via site-specific transposition. The MBD2 expression bacmid was then transfected into Sf9 insect cells for production of recombinant MBD2 baculovirus particles, which were used to infect Sf9 cells (1 MOI, 48 hours) to generate recombinant MBD2 protein.",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": "198871",
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000190",
+      "bao_format": "BAO_0000219",
+      "bao_label": "cell-based format",
+      "canonical_smiles": "Oc1ccc(C2NN=C(c3ccccc3)S2)cc1",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL3638645",
+      "document_journal": null,
+      "document_year": 2015,
+      "ligand_efficiency": {
+       "bei": 18.62,
+       "le": 0.36,
+       "lle": 1.68,
+       "sei": 10.7
+      },
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL3687963",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 2564319,
+      "src_id": 37,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "IC50",
+      "units": "nM",
+      "upper_value": null,
+      "value": 16900,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 16357043,
+      "molecule_chembl_id": "CHEMBL520851",
+      "target_chembl_id": "CHEMBL3638346",
+      "target_pref_name": "Methyl-CpG-binding protein 2",
+      "target_organism": "Homo sapiens",
+      "standard_type": "IC50",
+      "standard_relation": "=",
+      "standard_value": 610,
+      "standard_units": "nM",
+      "pchembl_value": 6.21,
+      "assay_chembl_id": "CHEMBL3705985",
+      "assay_description": "Binding Assay: DNA binding assays using recombinant MBDs. To produce recombinant His6-tagged MBD polypeptides from human MBD2 (MBD2-MBD), MBD2-MBD cDNA was amplified from clone MGC-45084 (American Type Culture Collection), using PCR primers containing BamHI and EcoRI recognition sites (5'-GGATCCATGGAGAGCGGGAAGAGGATGGA-3' (SEQ ID NO:1) and 5'-GAATTCCATCTTTCCAGTTCTGAAGT-3' (SEQ ID NO:2)), and then introduced into pFBC6H, a modified pFastBac-1 baculovirus expression vector (Invitrogen), that had been linearized via cutting with EcoRI and XbaI. This pFB6H-MBD2 expression construct was used to transform DH10BacE. coli competent cells (Invitrogen) to form an MBD2 expression bacmid via site-specific transposition. The MBD2 expression bacmid was then transfected into Sf9 insect cells for production of recombinant MBD2 baculovirus particles, which were used to infect Sf9 cells (1 MOI, 48 hours) to generate recombinant MBD2 protein.",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": "198874",
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000190",
+      "bao_format": "BAO_0000219",
+      "bao_label": "cell-based format",
+      "canonical_smiles": "Oc1ccc2ccccc2c1C1NN=C(c2ccccc2)S1",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL3638645",
+      "document_journal": null,
+      "document_year": 2015,
+      "ligand_efficiency": {
+       "bei": 20.28,
+       "le": 0.39,
+       "lle": 1.97,
+       "sei": 13.93
+      },
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL520851",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 2564323,
+      "src_id": 37,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "IC50",
+      "units": "nM",
+      "upper_value": null,
+      "value": 610,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     }
+    ],
+    "summary": "Most potent activities: Methyl-CpG-binding protein 2: IC50=610.0nM (pChEMBL=6.21); Methyl-CpG-binding protein 2: IC50=2810.0nM (pChEMBL=5.55); Methyl-CpG-binding protein 2: IC50=8590.0nM (pChEMBL=5.07); Methyl-CpG-binding protein 2: IC50=10460.0nM (pChEMBL=4.98); Methyl-CpG-binding protein 2: IC50=16900.0nM (pChEMBL=4.77)"
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL3638346",
+    "activity_type": "Kd",
+    "limit": 1000
+   },
+   "response": {
+    "count": 0,
+    "total": 0,
+    "activities": [],
+    "summary": null
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL3638346",
+    "activity_type": "Ki",
+    "limit": 1000
+   },
+   "response": "Internal error: Error calling tool 'get_bioactivity': HTTP error in tool get_bioactivity: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 2599583f-08ea-4d91-b206-1c55c8165d7f",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL3638346",
+    "activity_type": "Ki",
+    "limit": 1000
+   },
+   "response": "Tool 'get_bioactivity' exceeded 30.0s server timeout",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL3638346",
+    "activity_type": "Ki",
+    "limit": 1000
+   },
+   "response": "Tool 'get_bioactivity' exceeded 30.0s server timeout",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL3638346",
+    "activity_type": "Ki",
+    "limit": 1000
+   },
+   "response": {
+    "count": 0,
+    "total": 0,
+    "activities": [],
+    "summary": null
+   }
+  }
+ ]
+}

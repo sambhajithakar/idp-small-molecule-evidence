@@ -1,0 +1,2773 @@
+{
+ "queried": "ATXN3",
+ "access_date": "2026-12-02",
+ "database": "ChEMBL",
+ "calls": [
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "ATXN3",
+    "organism": "Homo sapiens"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 0858f0d3-a374-494a-b47e-83e644887ac3",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "ATXN3",
+    "organism": "Homo sapiens"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 3dfbb04b-f15f-4208-ba48-8b37356340cb",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "ATXN3"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 8775c992-853a-47d8-8a2a-7d3df2baae7a",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "target_name": "ataxin-3"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: da4c048d-9235-47ce-a3dc-ec3819328e08",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "ATXN3",
+    "organism": "Homo sapiens"
+   },
+   "response": {
+    "count": 2,
+    "total": 2,
+    "targets": [
+     {
+      "target_chembl_id": "CHEMBL4523240",
+      "pref_name": "Ataxin-3",
+      "target_type": "SINGLE PROTEIN",
+      "organism": "Homo sapiens",
+      "tax_id": 9606,
+      "components": [
+       {
+        "component_id": 18741,
+        "component_type": "PROTEIN",
+        "accession": "P54252",
+        "component_description": "Ataxin-3",
+        "gene_symbol": "ATXN3",
+        "relationship": "SINGLE PROTEIN",
+        "target_component_xrefs": [
+         {
+          "xref_id": "P54252",
+          "xref_name": null,
+          "xref_src_db": "AlphaFoldDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P54252",
+          "xref_name": null,
+          "xref_src_db": "ExpressionAtlas",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005634",
+          "xref_name": "nucleus",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005654",
+          "xref_name": "nucleoplasm",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005730",
+          "xref_name": "nucleolus",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005737",
+          "xref_name": "cytoplasm",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005764",
+          "xref_name": "lysosome",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005765",
+          "xref_name": "lysosomal membrane",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005789",
+          "xref_name": "endoplasmic reticulum membrane",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005829",
+          "xref_name": "cytosol",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005886",
+          "xref_name": "plasma membrane",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0016020",
+          "xref_name": "membrane",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0016363",
+          "xref_name": "nuclear matrix",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0031966",
+          "xref_name": "mitochondrial membrane",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0042405",
+          "xref_name": "nuclear inclusion body",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0045202",
+          "xref_name": "synapse",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0004843",
+          "xref_name": "cysteine-type deubiquitinase activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005515",
+          "xref_name": "protein binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0008234",
+          "xref_name": "cysteine-type peptidase activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0031625",
+          "xref_name": "ubiquitin protein ligase binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0051117",
+          "xref_name": "ATPase binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0061578",
+          "xref_name": "K63-linked deubiquitinase activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1990380",
+          "xref_name": "K48-linked deubiquitinase activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0000226",
+          "xref_name": "microtubule cytoskeleton organization",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0006289",
+          "xref_name": "nucleotide-excision repair",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0006508",
+          "xref_name": "proteolysis",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0006511",
+          "xref_name": "ubiquitin-dependent protein catabolic process",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0006515",
+          "xref_name": "protein quality control for misfolded or incompletely synthesized proteins",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0007268",
+          "xref_name": "chemical synaptic transmission",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0007399",
+          "xref_name": "nervous system development",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0010810",
+          "xref_name": "regulation of cell-substrate adhesion",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0030036",
+          "xref_name": "actin cytoskeleton organization",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0034198",
+          "xref_name": "cellular response to amino acid starvation",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0034605",
+          "xref_name": "cellular response to heat",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0043161",
+          "xref_name": "proteasome-mediated ubiquitin-dependent protein catabolic process",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0045104",
+          "xref_name": "intermediate filament cytoskeleton organization",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0071218",
+          "xref_name": "cellular response to misfolded protein",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1904262",
+          "xref_name": "negative regulation of TORC1 signaling",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1904294",
+          "xref_name": "positive regulation of ERAD pathway",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1904327",
+          "xref_name": "protein localization to cytosolic proteasome complex",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:2000060",
+          "xref_name": "positive regulation of ubiquitin-dependent protein catabolic process",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "HGNC:7106",
+          "xref_name": "ATXN3",
+          "xref_src_db": "HGNC",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P54252",
+          "xref_name": null,
+          "xref_src_db": "IntAct",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR003903",
+          "xref_name": "UIM_dom",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR006155",
+          "xref_name": "Josephin",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR033865",
+          "xref_name": "Ataxin-3",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PTHR14159",
+          "xref_name": "ATAXIN-3-RELATED",
+          "xref_src_db": "PANTHER",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PTHR14159:SF0",
+          "xref_name": "ATAXIN-3-RELATED",
+          "xref_src_db": "PANTHER",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1YZB",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2AGA",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2DOS",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2JRI",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2KLZ",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4WTH",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4YS9",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4WTH",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4YS9",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PF02099",
+          "xref_name": "Josephin",
+          "xref_src_db": "Pfam",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PF02809",
+          "xref_name": "UIM",
+          "xref_src_db": "Pfam",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PF16619",
+          "xref_name": "SUIM_assoc",
+          "xref_src_db": "Pfam",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PA134971833",
+          "xref_name": "ataxin 3",
+          "xref_src_db": "PharmGKB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P54252",
+          "xref_name": null,
+          "xref_src_db": "Pharos",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-5689877",
+          "xref_name": "Josephin domain DUBs",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-9615017",
+          "xref_name": "FOXO-mediated transcription of oxidative stress, metabolic and neuronal genes",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "A7LFZ5",
+          "xref_name": "Ataxin-3",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "D6RDL9",
+          "xref_name": "Ataxin-3",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "E9PB63",
+          "xref_name": "Ataxin-3",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "O15284",
+          "xref_name": "Ataxin-3",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "O15285",
+          "xref_name": "Ataxin-3",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "O15286",
+          "xref_name": "Ataxin-3",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P54252",
+          "xref_name": "Ataxin-3",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q8N189",
+          "xref_name": "Ataxin-3",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q96TC3",
+          "xref_name": "Ataxin-3",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q96TC4",
+          "xref_name": "Ataxin-3",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q9H3N0",
+          "xref_name": "Ataxin-3",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         }
+        ]
+       }
+      ],
+      "species_group_flag": false,
+      "cross_references": null,
+      "score": null
+     },
+     {
+      "target_chembl_id": "CHEMBL6193783",
+      "pref_name": "Baculoviral IAP repeat-containing protein 2/Ataxin-3",
+      "target_type": "PROTEIN-PROTEIN INTERACTION",
+      "organism": "Homo sapiens",
+      "tax_id": 9606,
+      "components": [
+       {
+        "component_id": 3754,
+        "component_type": "PROTEIN",
+        "accession": "Q13490",
+        "component_description": "Baculoviral IAP repeat-containing protein 2",
+        "gene_symbol": "BIRC2",
+        "relationship": "INTERACTING PROTEIN",
+        "target_component_xrefs": [
+         {
+          "xref_id": "Q13490",
+          "xref_name": null,
+          "xref_src_db": "AlphaFoldDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q13490",
+          "xref_name": null,
+          "xref_src_db": "ExpressionAtlas",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0001741",
+          "xref_name": "XY body",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005634",
+          "xref_name": "nucleus",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005737",
+          "xref_name": "cytoplasm",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005829",
+          "xref_name": "cytosol",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0009898",
+          "xref_name": "cytoplasmic side of plasma membrane",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0032991",
+          "xref_name": "protein-containing complex",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0035631",
+          "xref_name": "CD40 receptor complex",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003713",
+          "xref_name": "transcription coactivator activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0004842",
+          "xref_name": "ubiquitin-protein transferase activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005515",
+          "xref_name": "protein binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0008270",
+          "xref_name": "zinc ion binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0016740",
+          "xref_name": "transferase activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0042802",
+          "xref_name": "identical protein binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0043027",
+          "xref_name": "cysteine-type endopeptidase inhibitor activity involved in apoptotic process",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0043130",
+          "xref_name": "ubiquitin binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0046872",
+          "xref_name": "metal ion binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0051087",
+          "xref_name": "protein-folding chaperone binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0061630",
+          "xref_name": "ubiquitin protein ligase activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0098770",
+          "xref_name": "FBXO family protein binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0001666",
+          "xref_name": "response to hypoxia",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0001890",
+          "xref_name": "placenta development",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0006915",
+          "xref_name": "apoptotic process",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0007166",
+          "xref_name": "cell surface receptor signaling pathway",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0007249",
+          "xref_name": "canonical NF-kappaB signal transduction",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0031398",
+          "xref_name": "positive regulation of protein ubiquitination",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0033209",
+          "xref_name": "tumor necrosis factor-mediated signaling pathway",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0034121",
+          "xref_name": "regulation of toll-like receptor signaling pathway",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0038061",
+          "xref_name": "non-canonical NF-kappaB signal transduction",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0039535",
+          "xref_name": "regulation of RIG-I signaling pathway",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0042127",
+          "xref_name": "regulation of cell population proliferation",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0042981",
+          "xref_name": "regulation of apoptotic process",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0043066",
+          "xref_name": "negative regulation of apoptotic process",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0043123",
+          "xref_name": "positive regulation of canonical NF-kappaB signal transduction",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0043161",
+          "xref_name": "proteasome-mediated ubiquitin-dependent protein catabolic process",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0045088",
+          "xref_name": "regulation of innate immune response",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0045595",
+          "xref_name": "regulation of cell differentiation",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0045893",
+          "xref_name": "positive regulation of DNA-templated transcription",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0050727",
+          "xref_name": "regulation of inflammatory response",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0051726",
+          "xref_name": "regulation of cell cycle",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0060544",
+          "xref_name": "regulation of necroptotic process",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0060546",
+          "xref_name": "negative regulation of necroptotic process",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0070266",
+          "xref_name": "necroptotic process",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0070424",
+          "xref_name": "regulation of nucleotide-binding domain, leucine rich repeat containing receptor signaling pathway",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1901222",
+          "xref_name": "regulation of non-canonical NF-kappaB signal transduction",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1902443",
+          "xref_name": "negative regulation of ripoptosome assembly involved in necroptotic process",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1902523",
+          "xref_name": "positive regulation of protein K63-linked ubiquitination",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1902524",
+          "xref_name": "positive regulation of protein K48-linked ubiquitination",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1902527",
+          "xref_name": "positive regulation of protein monoubiquitination",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1902916",
+          "xref_name": "positive regulation of protein polyubiquitination",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:2000116",
+          "xref_name": "regulation of cysteine-type endopeptidase activity",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "HGNC:590",
+          "xref_name": "BIRC2",
+          "xref_src_db": "HGNC",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q13490",
+          "xref_name": null,
+          "xref_src_db": "IntAct",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR001315",
+          "xref_name": "CARD",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR001370",
+          "xref_name": "BIR_rpt",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR001841",
+          "xref_name": "Znf_RING",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR011029",
+          "xref_name": "DEATH-like_dom_sf",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR041933",
+          "xref_name": "BIRC2/BIRC3_UBA",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR048875",
+          "xref_name": "BIRC2-3-like_UBA",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR050784",
+          "xref_name": "IAP",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PTHR10044",
+          "xref_name": "INHIBITOR OF APOPTOSIS",
+          "xref_src_db": "PANTHER",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PTHR10044:SF79",
+          "xref_name": "BACULOVIRAL IAP REPEAT-CONTAINING PROTEIN 2",
+          "xref_src_db": "PANTHER",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1QBH",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2L9M",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "3D9T",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "3D9U",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "3M1D",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "3MUP",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "3OZ1",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "3T6P",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "3UW4",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4EB9",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4HY4",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4HY5",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4KMN",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4LGE",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4LGU",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4MTI",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4MU7",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "5M6N",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6EXW",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6HPR",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6W74",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6W7O",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6W8I",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "7QGJ",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "7TRL",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "7TRM",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "8DSF",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "8DSO",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "3D9T",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "3D9U",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "3M1D",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "3MUP",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "3OZ1",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "3T6P",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "3UW4",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4EB9",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4HY4",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4HY5",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4KMN",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4LGE",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4LGU",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4MTI",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4MU7",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "5M6N",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6EXW",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6HPR",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6W74",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6W7O",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6W8I",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "7QGJ",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "7TRL",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "7TRM",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "8DSF",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "8DSO",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PF00619",
+          "xref_name": "CARD",
+          "xref_src_db": "Pfam",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PF00653",
+          "xref_name": "BIR",
+          "xref_src_db": "Pfam",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PF13920",
+          "xref_name": "zf-C3HC4_3",
+          "xref_src_db": "Pfam",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PF21290",
+          "xref_name": "UBA_BIRC2-3",
+          "xref_src_db": "Pfam",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PA25359",
+          "xref_name": "baculoviral IAP repeat containing 2",
+          "xref_src_db": "PharmGKB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q13490",
+          "xref_name": null,
+          "xref_src_db": "Pharos",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-111465",
+          "xref_name": "Apoptotic cleavage of cellular proteins",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-168638",
+          "xref_name": "NOD1/2 Signaling Pathway",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-168927",
+          "xref_name": "TICAM1, RIP1-mediated IKK complex recruitment",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-5213460",
+          "xref_name": "RIPK1-mediated regulated necrosis",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-5357786",
+          "xref_name": "TNFR1-induced proapoptotic signaling",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-5357905",
+          "xref_name": "Regulation of TNFR1 signaling",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-5357956",
+          "xref_name": "TNFR1-induced NF-kappa-B signaling pathway",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-5668541",
+          "xref_name": "TNFR2 non-canonical NF-kB pathway",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-5675482",
+          "xref_name": "Regulation of necroptotic cell death",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-5676594",
+          "xref_name": "TNF receptor superfamily (TNFSF) members mediating non-canonical NF-kB pathway",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-5689880",
+          "xref_name": "Ub-specific processing proteases",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-937041",
+          "xref_name": "IKK complex recruitment mediated by RIP1",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "B4E026",
+          "xref_name": "Baculoviral IAP repeat-containing protein 2",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q13490",
+          "xref_name": "Baculoviral IAP repeat-containing protein 2",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q16516",
+          "xref_name": "Baculoviral IAP repeat-containing protein 2",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q4TTG0",
+          "xref_name": "Baculoviral IAP repeat-containing protein 2",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         }
+        ]
+       },
+       {
+        "component_id": 18741,
+        "component_type": "PROTEIN",
+        "accession": "P54252",
+        "component_description": "Ataxin-3",
+        "gene_symbol": "ATXN3",
+        "relationship": "INTERACTING PROTEIN",
+        "target_component_xrefs": [
+         {
+          "xref_id": "P54252",
+          "xref_name": null,
+          "xref_src_db": "AlphaFoldDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P54252",
+          "xref_name": null,
+          "xref_src_db": "ExpressionAtlas",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005634",
+          "xref_name": "nucleus",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005654",
+          "xref_name": "nucleoplasm",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005730",
+          "xref_name": "nucleolus",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005737",
+          "xref_name": "cytoplasm",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005764",
+          "xref_name": "lysosome",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005765",
+          "xref_name": "lysosomal membrane",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005789",
+          "xref_name": "endoplasmic reticulum membrane",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005829",
+          "xref_name": "cytosol",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005886",
+          "xref_name": "plasma membrane",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0016020",
+          "xref_name": "membrane",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0016363",
+          "xref_name": "nuclear matrix",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0031966",
+          "xref_name": "mitochondrial membrane",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0042405",
+          "xref_name": "nuclear inclusion body",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0045202",
+          "xref_name": "synapse",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0004843",
+          "xref_name": "cysteine-type deubiquitinase activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005515",
+          "xref_name": "protein binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0008234",
+          "xref_name": "cysteine-type peptidase activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0031625",
+          "xref_name": "ubiquitin protein ligase binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0051117",
+          "xref_name": "ATPase binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0061578",
+          "xref_name": "K63-linked deubiquitinase activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1990380",
+          "xref_name": "K48-linked deubiquitinase activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0000226",
+          "xref_name": "microtubule cytoskeleton organization",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0006289",
+          "xref_name": "nucleotide-excision repair",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0006508",
+          "xref_name": "proteolysis",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0006511",
+          "xref_name": "ubiquitin-dependent protein catabolic process",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0006515",
+          "xref_name": "protein quality control for misfolded or incompletely synthesized proteins",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0007268",
+          "xref_name": "chemical synaptic transmission",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0007399",
+          "xref_name": "nervous system development",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0010810",
+          "xref_name": "regulation of cell-substrate adhesion",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0030036",
+          "xref_name": "actin cytoskeleton organization",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0034198",
+          "xref_name": "cellular response to amino acid starvation",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0034605",
+          "xref_name": "cellular response to heat",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0043161",
+          "xref_name": "proteasome-mediated ubiquitin-dependent protein catabolic process",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0045104",
+          "xref_name": "intermediate filament cytoskeleton organization",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0071218",
+          "xref_name": "cellular response to misfolded protein",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1904262",
+          "xref_name": "negative regulation of TORC1 signaling",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1904294",
+          "xref_name": "positive regulation of ERAD pathway",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1904327",
+          "xref_name": "protein localization to cytosolic proteasome complex",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:2000060",
+          "xref_name": "positive regulation of ubiquitin-dependent protein catabolic process",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "HGNC:7106",
+          "xref_name": "ATXN3",
+          "xref_src_db": "HGNC",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P54252",
+          "xref_name": null,
+          "xref_src_db": "IntAct",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR003903",
+          "xref_name": "UIM_dom",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR006155",
+          "xref_name": "Josephin",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR033865",
+          "xref_name": "Ataxin-3",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PTHR14159",
+          "xref_name": "ATAXIN-3-RELATED",
+          "xref_src_db": "PANTHER",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PTHR14159:SF0",
+          "xref_name": "ATAXIN-3-RELATED",
+          "xref_src_db": "PANTHER",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1YZB",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2AGA",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2DOS",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2JRI",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2KLZ",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4WTH",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4YS9",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4WTH",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4YS9",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PF02099",
+          "xref_name": "Josephin",
+          "xref_src_db": "Pfam",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PF02809",
+          "xref_name": "UIM",
+          "xref_src_db": "Pfam",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PF16619",
+          "xref_name": "SUIM_assoc",
+          "xref_src_db": "Pfam",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PA134971833",
+          "xref_name": "ataxin 3",
+          "xref_src_db": "PharmGKB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P54252",
+          "xref_name": null,
+          "xref_src_db": "Pharos",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-5689877",
+          "xref_name": "Josephin domain DUBs",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-9615017",
+          "xref_name": "FOXO-mediated transcription of oxidative stress, metabolic and neuronal genes",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "A7LFZ5",
+          "xref_name": "Ataxin-3",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "D6RDL9",
+          "xref_name": "Ataxin-3",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "E9PB63",
+          "xref_name": "Ataxin-3",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "O15284",
+          "xref_name": "Ataxin-3",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "O15285",
+          "xref_name": "Ataxin-3",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "O15286",
+          "xref_name": "Ataxin-3",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P54252",
+          "xref_name": "Ataxin-3",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q8N189",
+          "xref_name": "Ataxin-3",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q96TC3",
+          "xref_name": "Ataxin-3",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q96TC4",
+          "xref_name": "Ataxin-3",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q9H3N0",
+          "xref_name": "Ataxin-3",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         }
+        ]
+       }
+      ],
+      "species_group_flag": false,
+      "cross_references": null,
+      "score": null
+     }
+    ]
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL4523240",
+    "limit": 1000
+   },
+   "response": "Tool 'get_bioactivity' exceeded 30.0s server timeout",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL4523240",
+    "limit": 1000
+   },
+   "response": {
+    "count": 9,
+    "total": 9,
+    "activities": [
+     {
+      "activity_id": 19061850,
+      "molecule_chembl_id": "CHEMBL158037",
+      "target_chembl_id": "CHEMBL4523240",
+      "target_pref_name": "Ataxin-3",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Inhibition",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": "%",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL4358862",
+      "assay_description": "Inhibition of human recombinant Ataxin-3 assessed as reduction in cleavage of luminescent substrate Ub-AML at 100 uM",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000201",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "C=CC(=O)N1C/C(=C\\c2ccc([N+](=O)[O-])cc2)C(=O)/C(=C/c2ccc([N+](=O)[O-])cc2)C1",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL4354861",
+      "document_journal": "J Med Chem",
+      "document_year": 2020,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL158037",
+      "potential_duplicate": 0,
+      "qudt_units": "http://qudt.org/vocab/unit#Percent",
+      "uo_units": "UO_0000187",
+      "record_id": 3180299,
+      "src_id": 1,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": "Active",
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": "Active",
+      "type": "INH",
+      "units": null,
+      "upper_value": null,
+      "value": null,
+      "relation": null,
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 20610051,
+      "molecule_chembl_id": "CHEMBL4635160",
+      "target_chembl_id": "CHEMBL4523240",
+      "target_pref_name": "Ataxin-3",
+      "target_organism": "Homo sapiens",
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": 10000,
+      "standard_units": "nM",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL4606004",
+      "assay_description": "Inhibition of human GST-tagged Ataxin-3 expressed in Escherichia coli assessed as cleavage of Ubiquitin-Rhodamine110-glycine to Ubiquitin and Rhodamine110-glycine using Ubiquitin-Rhodamine110-glycine as substrate by fluorescence based analysis",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000190",
+      "bao_format": "BAO_0000019",
+      "bao_label": "assay format",
+      "canonical_smiles": "Cc1cc(Cl)cc(-c2ccnc3cc(CN4C(=O)C5C(C4=O)C5(C)C)sc23)c1O[C@@H]1CCNC[C@@H]1C",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL4602719",
+      "document_journal": "J Med Chem",
+      "document_year": 2020,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL4635160",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 3467155,
+      "src_id": 1,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "IC50",
+      "units": "uM",
+      "upper_value": null,
+      "value": 10,
+      "relation": ">",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 24720095,
+      "molecule_chembl_id": "CHEMBL5172138",
+      "target_chembl_id": "CHEMBL4523240",
+      "target_pref_name": "Ataxin-3",
+      "target_organism": "Homo sapiens",
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": 10000,
+      "standard_units": "nM",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL5112531",
+      "assay_description": "Inhibition of Ataxin-3 (unknown origin) using Ub-Rho measured after 0.5 to 3 hrs",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hrs",
+        "standard_value": 0.5,
+        "text_value": null,
+        "type": "Time_Lower",
+        "units": "hrs"
+       },
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hrs",
+        "standard_value": 3,
+        "text_value": null,
+        "type": "Time_Upper",
+        "units": "hrs"
+       }
+      ],
+      "action_type": null,
+      "bao_endpoint": "BAO_0000190",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "O=C1c2ccccc2C(=O)c2oc(-c3cccnc3)nc21",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5108067",
+      "document_journal": "J Med Chem",
+      "document_year": 2022,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL5172138",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 3855440,
+      "src_id": 1,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "IC50",
+      "units": "nM",
+      "upper_value": null,
+      "value": 10000,
+      "relation": ">",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 24720096,
+      "molecule_chembl_id": "CHEMBL5196686",
+      "target_chembl_id": "CHEMBL4523240",
+      "target_pref_name": "Ataxin-3",
+      "target_organism": "Homo sapiens",
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": 10000,
+      "standard_units": "nM",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL5112531",
+      "assay_description": "Inhibition of Ataxin-3 (unknown origin) using Ub-Rho measured after 0.5 to 3 hrs",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hrs",
+        "standard_value": 0.5,
+        "text_value": null,
+        "type": "Time_Lower",
+        "units": "hrs"
+       },
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hrs",
+        "standard_value": 3,
+        "text_value": null,
+        "type": "Time_Upper",
+        "units": "hrs"
+       }
+      ],
+      "action_type": null,
+      "bao_endpoint": "BAO_0000190",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "CN1CC[C@@H](Oc2ccc(Cl)c(-c3nc4c(o3)C(=O)c3ccccc3C4=O)c2)C1",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5108067",
+      "document_journal": "J Med Chem",
+      "document_year": 2022,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL5196686",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 3855404,
+      "src_id": 1,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "IC50",
+      "units": "nM",
+      "upper_value": null,
+      "value": 10000,
+      "relation": ">",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 24720097,
+      "molecule_chembl_id": "CHEMBL5173239",
+      "target_chembl_id": "CHEMBL4523240",
+      "target_pref_name": "Ataxin-3",
+      "target_organism": "Homo sapiens",
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": 10000,
+      "standard_units": "nM",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL5112531",
+      "assay_description": "Inhibition of Ataxin-3 (unknown origin) using Ub-Rho measured after 0.5 to 3 hrs",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hrs",
+        "standard_value": 0.5,
+        "text_value": null,
+        "type": "Time_Lower",
+        "units": "hrs"
+       },
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hrs",
+        "standard_value": 3,
+        "text_value": null,
+        "type": "Time_Upper",
+        "units": "hrs"
+       }
+      ],
+      "action_type": null,
+      "bao_endpoint": "BAO_0000190",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "CN1CC[C@@H](Oc2ccc(Cl)c(-c3nc4c(o3)C(=O)c3ccccc3C4=O)c2F)C1",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5108067",
+      "document_journal": "J Med Chem",
+      "document_year": 2022,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL5173239",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 3855429,
+      "src_id": 1,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "IC50",
+      "units": "nM",
+      "upper_value": null,
+      "value": 10000,
+      "relation": ">",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 24720098,
+      "molecule_chembl_id": "CHEMBL5185273",
+      "target_chembl_id": "CHEMBL4523240",
+      "target_pref_name": "Ataxin-3",
+      "target_organism": "Homo sapiens",
+      "standard_type": "IC50",
+      "standard_relation": ">",
+      "standard_value": 10000,
+      "standard_units": "nM",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL5112531",
+      "assay_description": "Inhibition of Ataxin-3 (unknown origin) using Ub-Rho measured after 0.5 to 3 hrs",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hrs",
+        "standard_value": 0.5,
+        "text_value": null,
+        "type": "Time_Lower",
+        "units": "hrs"
+       },
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hrs",
+        "standard_value": 3,
+        "text_value": null,
+        "type": "Time_Upper",
+        "units": "hrs"
+       }
+      ],
+      "action_type": null,
+      "bao_endpoint": "BAO_0000190",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "CN1CC[C@@H](Oc2ccc(F)c(-c3nc4c(o3)C(=O)c3ccccc3C4=O)c2Cl)C1",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5108067",
+      "document_journal": "J Med Chem",
+      "document_year": 2022,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL5185273",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 3855430,
+      "src_id": 1,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "IC50",
+      "units": "nM",
+      "upper_value": null,
+      "value": 10000,
+      "relation": ">",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 25063296,
+      "molecule_chembl_id": "CHEMBL5273043",
+      "target_chembl_id": "CHEMBL4523240",
+      "target_pref_name": "Ataxin-3",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Activity",
+      "standard_relation": "<",
+      "standard_value": 50,
+      "standard_units": "%",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL5251114",
+      "assay_description": "Inhibition of human Ataxin-3 (1 to 370 residues) expressed in Escherichia coli BL21 (DE3) using ubiquitin rhodamine 110 as substrate assessed as remaining enzyme activity at 10 to 50 uM by fluorometric assay",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "microM",
+        "standard_value": 10,
+        "text_value": null,
+        "type": "DOSE_Lower",
+        "units": "microM"
+       },
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "microM",
+        "standard_value": 50,
+        "text_value": null,
+        "type": "DOSE_Upper",
+        "units": "microM"
+       }
+      ],
+      "action_type": null,
+      "bao_endpoint": "BAO_0001103",
+      "bao_format": "BAO_0000019",
+      "bao_label": "assay format",
+      "canonical_smiles": "CC(NC(=O)C1CCCC1)C(=O)Nc1nnc(Cc2ccc([N+](=O)[O-])cc2)s1",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5247643",
+      "document_journal": "J Med Chem",
+      "document_year": 2023,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL5273043",
+      "potential_duplicate": 0,
+      "qudt_units": "http://qudt.org/vocab/unit#Percent",
+      "uo_units": "UO_0000187",
+      "record_id": 3928476,
+      "src_id": 1,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "Activity",
+      "units": "%",
+      "upper_value": null,
+      "value": 50,
+      "relation": "<",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 25063487,
+      "molecule_chembl_id": "CHEMBL5279102",
+      "target_chembl_id": "CHEMBL4523240",
+      "target_pref_name": "Ataxin-3",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Inhibition",
+      "standard_relation": "<",
+      "standard_value": 15,
+      "standard_units": "%",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL5251185",
+      "assay_description": "Inhibition of Ataxin-3 (unknown origin) using ubiquitin rhodamine 110 as substrate at 1 to 10 uM by DUBprofiler fluorometric assay",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "microM",
+        "standard_value": 1,
+        "text_value": null,
+        "type": "DOSE_Lower",
+        "units": "microM"
+       },
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "microM",
+        "standard_value": 10,
+        "text_value": null,
+        "type": "DOSE_Upper",
+        "units": "microM"
+       }
+      ],
+      "action_type": null,
+      "bao_endpoint": "BAO_0000201",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "CC(C)C[C@@H](NC(=O)C1(C(F)(F)F)CCCCC1)C(=O)Nc1nnc(Cc2ccc(C#N)cc2)s1",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5247643",
+      "document_journal": "J Med Chem",
+      "document_year": 2023,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL5279102",
+      "potential_duplicate": 0,
+      "qudt_units": "http://qudt.org/vocab/unit#Percent",
+      "uo_units": "UO_0000187",
+      "record_id": 3928496,
+      "src_id": 1,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "INH",
+      "units": "%",
+      "upper_value": null,
+      "value": 15,
+      "relation": "<",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 25063488,
+      "molecule_chembl_id": "CHEMBL5285026",
+      "target_chembl_id": "CHEMBL4523240",
+      "target_pref_name": "Ataxin-3",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Inhibition",
+      "standard_relation": "<",
+      "standard_value": 15,
+      "standard_units": "%",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL5251185",
+      "assay_description": "Inhibition of Ataxin-3 (unknown origin) using ubiquitin rhodamine 110 as substrate at 1 to 10 uM by DUBprofiler fluorometric assay",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "microM",
+        "standard_value": 1,
+        "text_value": null,
+        "type": "DOSE_Lower",
+        "units": "microM"
+       },
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "microM",
+        "standard_value": 10,
+        "text_value": null,
+        "type": "DOSE_Upper",
+        "units": "microM"
+       }
+      ],
+      "action_type": null,
+      "bao_endpoint": "BAO_0000201",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "CC(C)C[C@H](NC(=O)C1(C(F)(F)F)CCCCC1)C(=O)Nc1nnc(Cc2ccc(C#N)cc2)s1",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5247643",
+      "document_journal": "J Med Chem",
+      "document_year": 2023,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL5285026",
+      "potential_duplicate": 0,
+      "qudt_units": "http://qudt.org/vocab/unit#Percent",
+      "uo_units": "UO_0000187",
+      "record_id": 3928497,
+      "src_id": 1,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "INH",
+      "units": "%",
+      "upper_value": null,
+      "value": 15,
+      "relation": "<",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     }
+    ],
+    "summary": null
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL4523240",
+    "activity_type": "Kd",
+    "limit": 1000
+   },
+   "response": {
+    "count": 0,
+    "total": 0,
+    "activities": [],
+    "summary": null
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL4523240",
+    "activity_type": "Ki",
+    "limit": 1000
+   },
+   "response": "Internal error: Error calling tool 'get_bioactivity': HTTP error in tool get_bioactivity: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: d7a97a1a-1def-43b5-b118-58c3f90c2eb2",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL4523240",
+    "activity_type": "Ki",
+    "limit": 1000
+   },
+   "response": "Internal error: Error calling tool 'get_bioactivity': HTTP error in tool get_bioactivity: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 124525d4-3ab7-48a8-bfcb-fa1e4b0c6dec",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL4523240",
+    "activity_type": "Ki",
+    "limit": 1000
+   },
+   "response": {
+    "count": 0,
+    "total": 0,
+    "activities": [],
+    "summary": null
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL6193783",
+    "limit": 1000
+   },
+   "response": "Internal error: Error calling tool 'get_bioactivity': HTTP error in tool get_bioactivity: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: da8d7bb4-b40b-4848-a4bc-ab9814d85fac",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL6193783",
+    "limit": 1000
+   },
+   "response": {
+    "count": 4,
+    "total": 4,
+    "activities": [
+     {
+      "activity_id": 20629861,
+      "molecule_chembl_id": "CHEMBL4213125",
+      "target_chembl_id": "CHEMBL6193783",
+      "target_pref_name": "Baculoviral IAP repeat-containing protein 2/Ataxin-3",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Activity",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": null,
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL4610589",
+      "assay_description": "Protac activity at C-IAP1/Ataxin-3 mutant in fibroblasts derived from SCA3 patient assessed as reduction in mutant ataxin-3 expression after 24 to 48 hrs by Western blot analysis",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": "Dose-dependent effect",
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000375",
+      "bao_format": "BAO_0000019",
+      "bao_label": "assay format",
+      "canonical_smiles": "Cc1ccc2nc(-c3ccc(NCCOCCOCCNC(=O)[C@H](CC(C)C)NC(=O)[C@@H](O)[C@H](N)Cc4ccccc4)cc3)sc2c1",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL4609994",
+      "document_journal": "Bioorg Med Chem",
+      "document_year": 2020,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL4213125",
+      "potential_duplicate": 0,
+      "qudt_units": null,
+      "uo_units": null,
+      "record_id": 3471483,
+      "src_id": 1,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "Activity",
+      "units": null,
+      "upper_value": null,
+      "value": null,
+      "relation": null,
+      "assay_variant_accession": null,
+      "assay_variant_mutation": "UNDEFINED MUTATION"
+     },
+     {
+      "activity_id": 20629862,
+      "molecule_chembl_id": "CHEMBL4208207",
+      "target_chembl_id": "CHEMBL6193783",
+      "target_pref_name": "Baculoviral IAP repeat-containing protein 2/Ataxin-3",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Activity",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": null,
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL4610589",
+      "assay_description": "Protac activity at C-IAP1/Ataxin-3 mutant in fibroblasts derived from SCA3 patient assessed as reduction in mutant ataxin-3 expression after 24 to 48 hrs by Western blot analysis",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": "Dose-dependent effect",
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000375",
+      "bao_format": "BAO_0000019",
+      "bao_label": "assay format",
+      "canonical_smiles": "CC(C)C[C@H](NC(=O)[C@@H](O)[C@H](N)Cc1ccccc1)C(=O)NCCOCCOCCOc1ccc2nc(/N=N/c3ccc(N(C)C)cc3)sc2c1",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL4609994",
+      "document_journal": "Bioorg Med Chem",
+      "document_year": 2020,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL4208207",
+      "potential_duplicate": 0,
+      "qudt_units": null,
+      "uo_units": null,
+      "record_id": 3471484,
+      "src_id": 1,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "Activity",
+      "units": null,
+      "upper_value": null,
+      "value": null,
+      "relation": null,
+      "assay_variant_accession": null,
+      "assay_variant_mutation": "UNDEFINED MUTATION"
+     },
+     {
+      "activity_id": 20629867,
+      "molecule_chembl_id": "CHEMBL4213125",
+      "target_chembl_id": "CHEMBL6193783",
+      "target_pref_name": "Baculoviral IAP repeat-containing protein 2/Ataxin-3",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Activity",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": null,
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL4610592",
+      "assay_description": "Protac activity at C-IAP1/ataxin-3 mutant in fibroblasts derived from SCA3 patient assessed as reduction in mutant ataxin-3 expression at 10 uM by Western blot analysis",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": "Tde",
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000375",
+      "bao_format": "BAO_0000019",
+      "bao_label": "assay format",
+      "canonical_smiles": "Cc1ccc2nc(-c3ccc(NCCOCCOCCNC(=O)[C@H](CC(C)C)NC(=O)[C@@H](O)[C@H](N)Cc4ccccc4)cc3)sc2c1",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL4609994",
+      "document_journal": "Bioorg Med Chem",
+      "document_year": 2020,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL4213125",
+      "potential_duplicate": 0,
+      "qudt_units": null,
+      "uo_units": null,
+      "record_id": 3471483,
+      "src_id": 1,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "Activity",
+      "units": null,
+      "upper_value": null,
+      "value": null,
+      "relation": null,
+      "assay_variant_accession": null,
+      "assay_variant_mutation": "UNDEFINED MUTATION"
+     },
+     {
+      "activity_id": 20629868,
+      "molecule_chembl_id": "CHEMBL4208207",
+      "target_chembl_id": "CHEMBL6193783",
+      "target_pref_name": "Baculoviral IAP repeat-containing protein 2/Ataxin-3",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Activity",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": null,
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL4610592",
+      "assay_description": "Protac activity at C-IAP1/ataxin-3 mutant in fibroblasts derived from SCA3 patient assessed as reduction in mutant ataxin-3 expression at 10 uM by Western blot analysis",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": "Tde",
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000375",
+      "bao_format": "BAO_0000019",
+      "bao_label": "assay format",
+      "canonical_smiles": "CC(C)C[C@H](NC(=O)[C@@H](O)[C@H](N)Cc1ccccc1)C(=O)NCCOCCOCCOc1ccc2nc(/N=N/c3ccc(N(C)C)cc3)sc2c1",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL4609994",
+      "document_journal": "Bioorg Med Chem",
+      "document_year": 2020,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL4208207",
+      "potential_duplicate": 0,
+      "qudt_units": null,
+      "uo_units": null,
+      "record_id": 3471484,
+      "src_id": 1,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "Activity",
+      "units": null,
+      "upper_value": null,
+      "value": null,
+      "relation": null,
+      "assay_variant_accession": null,
+      "assay_variant_mutation": "UNDEFINED MUTATION"
+     }
+    ],
+    "summary": null
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL6193783",
+    "activity_type": "Kd",
+    "limit": 1000
+   },
+   "response": "Internal error: Error calling tool 'get_bioactivity': HTTP error in tool get_bioactivity: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: b2679fe2-408f-4424-97af-73be2a67777b",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL6193783",
+    "activity_type": "Kd",
+    "limit": 1000
+   },
+   "response": {
+    "count": 0,
+    "total": 0,
+    "activities": [],
+    "summary": null
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL6193783",
+    "activity_type": "Ki",
+    "limit": 1000
+   },
+   "response": {
+    "count": 0,
+    "total": 0,
+    "activities": [],
+    "summary": null
+   }
+  }
+ ]
+}

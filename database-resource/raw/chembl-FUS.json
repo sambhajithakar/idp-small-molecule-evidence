@@ -1,0 +1,1471 @@
+{
+ "queried": "FUS",
+ "access_date": "2026-12-02",
+ "database": "ChEMBL",
+ "calls": [
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "FUS",
+    "organism": "Homo sapiens"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: d027ee97-439a-4e7e-9dc5-e6b8f1b8e3ec",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "FUS"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: ea29fce2-33b9-440d-b3af-e0171a535165",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "FUS",
+    "organism": "Homo sapiens"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 0819275d-c482-4d99-be07-69224a8d12f2",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "target_name": "FUS"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 6c92d77b-e75c-46d1-bee4-4ae50f12790a",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "FUS",
+    "organism": "Homo sapiens"
+   },
+   "response": {
+    "count": 1,
+    "total": 1,
+    "targets": [
+     {
+      "target_chembl_id": "CHEMBL5724679",
+      "pref_name": "RNA-binding protein FUS",
+      "target_type": "SINGLE PROTEIN",
+      "organism": "Homo sapiens",
+      "tax_id": 9606,
+      "components": [
+       {
+        "component_id": 23070,
+        "component_type": "PROTEIN",
+        "accession": "P35637",
+        "component_description": "RNA-binding protein FUS",
+        "gene_symbol": "FUS",
+        "relationship": "SINGLE PROTEIN",
+        "target_component_xrefs": [
+         {
+          "xref_id": "P35637",
+          "xref_name": null,
+          "xref_src_db": "AlphaFoldDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P35637",
+          "xref_name": null,
+          "xref_src_db": "ExpressionAtlas",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005634",
+          "xref_name": "nucleus",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005654",
+          "xref_name": "nucleoplasm",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005737",
+          "xref_name": "cytoplasm",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0098978",
+          "xref_name": "glutamatergic synapse",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0098982",
+          "xref_name": "GABA-ergic synapse",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0099523",
+          "xref_name": "presynaptic cytosol",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0099524",
+          "xref_name": "postsynaptic cytosol",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003676",
+          "xref_name": "nucleic acid binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003677",
+          "xref_name": "DNA binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003682",
+          "xref_name": "chromatin binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003712",
+          "xref_name": "transcription coregulator activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003713",
+          "xref_name": "transcription coactivator activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003723",
+          "xref_name": "RNA binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003730",
+          "xref_name": "mRNA 3'-UTR binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005515",
+          "xref_name": "protein binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0008270",
+          "xref_name": "zinc ion binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0042802",
+          "xref_name": "identical protein binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0046872",
+          "xref_name": "metal ion binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0140693",
+          "xref_name": "molecular condensate scaffold activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0006355",
+          "xref_name": "regulation of DNA-templated transcription",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0006357",
+          "xref_name": "regulation of transcription by RNA polymerase II",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0008380",
+          "xref_name": "RNA splicing",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0010467",
+          "xref_name": "gene expression",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0043484",
+          "xref_name": "regulation of RNA splicing",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0045893",
+          "xref_name": "positive regulation of DNA-templated transcription",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0048255",
+          "xref_name": "mRNA stabilization",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0051260",
+          "xref_name": "protein homooligomerization",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0140694",
+          "xref_name": "membraneless organelle assembly",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1905168",
+          "xref_name": "positive regulation of double-strand break repair via homologous recombination",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1990000",
+          "xref_name": "amyloid fibril formation",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "HGNC:4010",
+          "xref_name": "FUS",
+          "xref_src_db": "HGNC",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P35637",
+          "xref_name": null,
+          "xref_src_db": "IntAct",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR000504",
+          "xref_name": "RRM_dom",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR001876",
+          "xref_name": "Znf_RanBP2",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR012677",
+          "xref_name": "Nucleotide-bd_a/b_plait_sf",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR034870",
+          "xref_name": "TET_fam",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR035979",
+          "xref_name": "RBD_domain_sf",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR036443",
+          "xref_name": "Znf_RanBP2_sf",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PTHR23238",
+          "xref_name": "RNA BINDING PROTEIN",
+          "xref_src_db": "PANTHER",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2LA6",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2LCW",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4FDD",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4FQ3",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "5W3N",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "5XRR",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "5XSG",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "5YVG",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "5YVH",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "5YVI",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6BWZ",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6BXV",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6BZP",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6G99",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6GBM",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6KJ1",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6KJ2",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6KJ3",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6KJ4",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6SNJ",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6XFM",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "7CYL",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "7VQQ",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4FDD",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4FQ3",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "5XRR",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "5YVG",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "5YVH",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "5YVI",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6BWZ",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6BXV",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "7CYL",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PF00076",
+          "xref_name": "RRM_1",
+          "xref_src_db": "Pfam",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PF00641",
+          "xref_name": "Zn_ribbon_RanBP",
+          "xref_src_db": "Pfam",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PA28425",
+          "xref_name": "FUS RNA binding protein",
+          "xref_src_db": "PharmGKB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P35637",
+          "xref_name": null,
+          "xref_src_db": "Pharos",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-72163",
+          "xref_name": "mRNA Splicing - Major Pathway",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-72203",
+          "xref_name": "Processing of Capped Intron-Containing Pre-mRNA",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P35637",
+          "xref_name": "RNA-binding protein FUS",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q9H4A8",
+          "xref_name": "RNA-binding protein FUS",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         }
+        ]
+       }
+      ],
+      "species_group_flag": false,
+      "cross_references": null,
+      "score": null
+     }
+    ]
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL5724679",
+    "limit": 1000
+   },
+   "response": {
+    "count": 10,
+    "total": 10,
+    "activities": [
+     {
+      "activity_id": 26219034,
+      "molecule_chembl_id": "CHEMBL5653589",
+      "target_chembl_id": "CHEMBL5724679",
+      "target_pref_name": "RNA-binding protein FUS",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Kd",
+      "standard_relation": "=",
+      "standard_value": 36.62,
+      "standard_units": "nM",
+      "pchembl_value": 7.44,
+      "assay_chembl_id": "CHEMBL5651446",
+      "assay_description": "Binding affinity to human FUS incubated for 45 mins by Kinobead based pull down assay",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 0.75,
+        "text_value": null,
+        "type": "TIME",
+        "units": "min"
+       }
+      ],
+      "action_type": {
+       "action_type": "BINDING AGENT",
+       "description": "Binds to a substance such as a cell surface antigen, targeting a drug to that location, but not necessarily affecting the functioning of the substance itself",
+       "parent_type": "OTHER"
+      },
+      "bao_endpoint": "BAO_0000034",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "Cc1ccc(C(=O)Nc2cccc(C(F)(F)F)c2)cc1Nc1nc(-c2cccnc2)nc2nn(C)cc12",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5649169",
+      "document_journal": "ChemMedChem",
+      "document_year": 2018,
+      "ligand_efficiency": {
+       "bei": 14.77,
+       "le": 0.27,
+       "lle": 1.69,
+       "sei": 7.62
+      },
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL5653589",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 4136306,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "Kd(app)",
+      "units": "nM",
+      "upper_value": null,
+      "value": 36.621,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 26219035,
+      "molecule_chembl_id": "CHEMBL5653589",
+      "target_chembl_id": "CHEMBL5724679",
+      "target_pref_name": "RNA-binding protein FUS",
+      "target_organism": "Homo sapiens",
+      "standard_type": "ED50",
+      "standard_relation": "=",
+      "standard_value": 36.62,
+      "standard_units": "nM",
+      "pchembl_value": 7.44,
+      "assay_chembl_id": "CHEMBL5651446",
+      "assay_description": "Binding affinity to human FUS incubated for 45 mins by Kinobead based pull down assay",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 0.75,
+        "text_value": null,
+        "type": "TIME",
+        "units": "min"
+       }
+      ],
+      "action_type": {
+       "action_type": "BINDING AGENT",
+       "description": "Binds to a substance such as a cell surface antigen, targeting a drug to that location, but not necessarily affecting the functioning of the substance itself",
+       "parent_type": "OTHER"
+      },
+      "bao_endpoint": "BAO_0003036",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "Cc1ccc(C(=O)Nc2cccc(C(F)(F)F)c2)cc1Nc1nc(-c2cccnc2)nc2nn(C)cc12",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5649169",
+      "document_journal": "ChemMedChem",
+      "document_year": 2018,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL5653589",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 4136306,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "ED50",
+      "units": "nM",
+      "upper_value": null,
+      "value": 36.621,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 26219036,
+      "molecule_chembl_id": "CHEMBL3752910",
+      "target_chembl_id": "CHEMBL5724679",
+      "target_pref_name": "RNA-binding protein FUS",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Kd",
+      "standard_relation": "=",
+      "standard_value": 17.47,
+      "standard_units": "nM",
+      "pchembl_value": 7.76,
+      "assay_chembl_id": "CHEMBL5651446",
+      "assay_description": "Binding affinity to human FUS incubated for 45 mins by Kinobead based pull down assay",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 0.75,
+        "text_value": null,
+        "type": "TIME",
+        "units": "min"
+       }
+      ],
+      "action_type": {
+       "action_type": "BINDING AGENT",
+       "description": "Binds to a substance such as a cell surface antigen, targeting a drug to that location, but not necessarily affecting the functioning of the substance itself",
+       "parent_type": "OTHER"
+      },
+      "bao_endpoint": "BAO_0000034",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "Cc1ccc(C(=O)Nc2cccc(C(F)(F)F)c2)cc1Nc1nc(-c2cccnc2)nc2c1cnn2C",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5649169",
+      "document_journal": "ChemMedChem",
+      "document_year": 2018,
+      "ligand_efficiency": {
+       "bei": 15.41,
+       "le": 0.29,
+       "lle": 2.01,
+       "sei": 7.95
+      },
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL3752910",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 4136305,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "Kd(app)",
+      "units": "nM",
+      "upper_value": null,
+      "value": 17.47,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 26219037,
+      "molecule_chembl_id": "CHEMBL3752910",
+      "target_chembl_id": "CHEMBL5724679",
+      "target_pref_name": "RNA-binding protein FUS",
+      "target_organism": "Homo sapiens",
+      "standard_type": "ED50",
+      "standard_relation": "=",
+      "standard_value": 17.47,
+      "standard_units": "nM",
+      "pchembl_value": 7.76,
+      "assay_chembl_id": "CHEMBL5651446",
+      "assay_description": "Binding affinity to human FUS incubated for 45 mins by Kinobead based pull down assay",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 0.75,
+        "text_value": null,
+        "type": "TIME",
+        "units": "min"
+       }
+      ],
+      "action_type": {
+       "action_type": "BINDING AGENT",
+       "description": "Binds to a substance such as a cell surface antigen, targeting a drug to that location, but not necessarily affecting the functioning of the substance itself",
+       "parent_type": "OTHER"
+      },
+      "bao_endpoint": "BAO_0003036",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "Cc1ccc(C(=O)Nc2cccc(C(F)(F)F)c2)cc1Nc1nc(-c2cccnc2)nc2c1cnn2C",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5649169",
+      "document_journal": "ChemMedChem",
+      "document_year": 2018,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL3752910",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 4136305,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "ED50",
+      "units": "nM",
+      "upper_value": null,
+      "value": 17.47,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 26298556,
+      "molecule_chembl_id": "CHEMBL1232461",
+      "target_chembl_id": "CHEMBL5724679",
+      "target_pref_name": "RNA-binding protein FUS",
+      "target_organism": "Homo sapiens",
+      "standard_type": "FC",
+      "standard_relation": "=",
+      "standard_value": 0.698,
+      "standard_units": null,
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL5697423",
+      "assay_description": "Inhibition of FUS (unknown origin) assessed as fold change at 10 uM incubated for 1 hr by colloidal coomassie staining based LC-MS/MS analysis",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "microM",
+        "standard_value": 10,
+        "text_value": null,
+        "type": "DOSE",
+        "units": "microM"
+       },
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 1,
+        "text_value": null,
+        "type": "TIME",
+        "units": "hrs"
+       }
+      ],
+      "action_type": {
+       "action_type": "INHIBITOR",
+       "description": "Negatively effects (inhibits) the normal functioning of the protein e.g., prevention of enzymatic reaction or activation of downstream pathway",
+       "parent_type": "NEGATIVE MODULATOR"
+      },
+      "bao_endpoint": "BAO_0000179",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "CCNC(=O)C[C@@H]1N=C(c2ccc(Cl)cc2)c2cc(OC)ccc2-n2c(C)nnc21",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5696440",
+      "document_journal": "Nature",
+      "document_year": 2011,
+      "ligand_efficiency": null,
+      "molecule_pref_name": "MOLIBRESIB",
+      "parent_molecule_chembl_id": "CHEMBL1232461",
+      "potential_duplicate": 0,
+      "qudt_units": null,
+      "uo_units": null,
+      "record_id": 4139758,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "FC",
+      "units": null,
+      "upper_value": null,
+      "value": 0.698,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 26299256,
+      "molecule_chembl_id": "CHEMBL1232461",
+      "target_chembl_id": "CHEMBL5724679",
+      "target_pref_name": "RNA-binding protein FUS",
+      "target_organism": "Homo sapiens",
+      "standard_type": "FC",
+      "standard_relation": "=",
+      "standard_value": 1.017,
+      "standard_units": null,
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL5698123",
+      "assay_description": "Inhibition of FUS (unknown origin) assessed as fold change at 2 uM incubated for 1 hr by colloidal coomassie staining based LC-MS/MS analysis",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "microM",
+        "standard_value": 2,
+        "text_value": null,
+        "type": "DOSE",
+        "units": "microM"
+       },
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 1,
+        "text_value": null,
+        "type": "TIME",
+        "units": "hrs"
+       }
+      ],
+      "action_type": {
+       "action_type": "INHIBITOR",
+       "description": "Negatively effects (inhibits) the normal functioning of the protein e.g., prevention of enzymatic reaction or activation of downstream pathway",
+       "parent_type": "NEGATIVE MODULATOR"
+      },
+      "bao_endpoint": "BAO_0000179",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "CCNC(=O)C[C@@H]1N=C(c2ccc(Cl)cc2)c2cc(OC)ccc2-n2c(C)nnc21",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5696440",
+      "document_journal": "Nature",
+      "document_year": 2011,
+      "ligand_efficiency": null,
+      "molecule_pref_name": "MOLIBRESIB",
+      "parent_molecule_chembl_id": "CHEMBL1232461",
+      "potential_duplicate": 0,
+      "qudt_units": null,
+      "uo_units": null,
+      "record_id": 4139758,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "FC",
+      "units": null,
+      "upper_value": null,
+      "value": 1.017,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 26299956,
+      "molecule_chembl_id": "CHEMBL1232461",
+      "target_chembl_id": "CHEMBL5724679",
+      "target_pref_name": "RNA-binding protein FUS",
+      "target_organism": "Homo sapiens",
+      "standard_type": "FC",
+      "standard_relation": "=",
+      "standard_value": 1.104,
+      "standard_units": null,
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL5698823",
+      "assay_description": "Inhibition of FUS (unknown origin) assessed as fold change at 0.4 uM incubated for 1 hr by colloidal coomassie staining based LC-MS/MS analysis",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "microM",
+        "standard_value": 0.4,
+        "text_value": null,
+        "type": "DOSE",
+        "units": "microM"
+       },
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 1,
+        "text_value": null,
+        "type": "TIME",
+        "units": "hrs"
+       }
+      ],
+      "action_type": {
+       "action_type": "INHIBITOR",
+       "description": "Negatively effects (inhibits) the normal functioning of the protein e.g., prevention of enzymatic reaction or activation of downstream pathway",
+       "parent_type": "NEGATIVE MODULATOR"
+      },
+      "bao_endpoint": "BAO_0000179",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "CCNC(=O)C[C@@H]1N=C(c2ccc(Cl)cc2)c2cc(OC)ccc2-n2c(C)nnc21",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5696440",
+      "document_journal": "Nature",
+      "document_year": 2011,
+      "ligand_efficiency": null,
+      "molecule_pref_name": "MOLIBRESIB",
+      "parent_molecule_chembl_id": "CHEMBL1232461",
+      "potential_duplicate": 0,
+      "qudt_units": null,
+      "uo_units": null,
+      "record_id": 4139758,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "FC",
+      "units": null,
+      "upper_value": null,
+      "value": 1.104,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 26300656,
+      "molecule_chembl_id": "CHEMBL1232461",
+      "target_chembl_id": "CHEMBL5724679",
+      "target_pref_name": "RNA-binding protein FUS",
+      "target_organism": "Homo sapiens",
+      "standard_type": "FC",
+      "standard_relation": "=",
+      "standard_value": 0.842,
+      "standard_units": null,
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL5699523",
+      "assay_description": "Inhibition of FUS (unknown origin) assessed as fold change at 0.08 uM incubated for 1 hr by colloidal coomassie staining based LC-MS/MS analysis",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "microM",
+        "standard_value": 0.08,
+        "text_value": null,
+        "type": "DOSE",
+        "units": "microM"
+       },
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 1,
+        "text_value": null,
+        "type": "TIME",
+        "units": "hrs"
+       }
+      ],
+      "action_type": {
+       "action_type": "INHIBITOR",
+       "description": "Negatively effects (inhibits) the normal functioning of the protein e.g., prevention of enzymatic reaction or activation of downstream pathway",
+       "parent_type": "NEGATIVE MODULATOR"
+      },
+      "bao_endpoint": "BAO_0000179",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "CCNC(=O)C[C@@H]1N=C(c2ccc(Cl)cc2)c2cc(OC)ccc2-n2c(C)nnc21",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5696440",
+      "document_journal": "Nature",
+      "document_year": 2011,
+      "ligand_efficiency": null,
+      "molecule_pref_name": "MOLIBRESIB",
+      "parent_molecule_chembl_id": "CHEMBL1232461",
+      "potential_duplicate": 0,
+      "qudt_units": null,
+      "uo_units": null,
+      "record_id": 4139758,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "FC",
+      "units": null,
+      "upper_value": null,
+      "value": 0.842,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 26301356,
+      "molecule_chembl_id": "CHEMBL1232461",
+      "target_chembl_id": "CHEMBL5724679",
+      "target_pref_name": "RNA-binding protein FUS",
+      "target_organism": "Homo sapiens",
+      "standard_type": "FC",
+      "standard_relation": "=",
+      "standard_value": 1.051,
+      "standard_units": null,
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL5700223",
+      "assay_description": "Inhibition of FUS (unknown origin) assessed as fold change at 0.016 uM incubated for 1 hr by colloidal coomassie staining based LC-MS/MS analysis",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "microM",
+        "standard_value": 0.016,
+        "text_value": null,
+        "type": "DOSE",
+        "units": "microM"
+       },
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 1,
+        "text_value": null,
+        "type": "TIME",
+        "units": "hrs"
+       }
+      ],
+      "action_type": {
+       "action_type": "INHIBITOR",
+       "description": "Negatively effects (inhibits) the normal functioning of the protein e.g., prevention of enzymatic reaction or activation of downstream pathway",
+       "parent_type": "NEGATIVE MODULATOR"
+      },
+      "bao_endpoint": "BAO_0000179",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "CCNC(=O)C[C@@H]1N=C(c2ccc(Cl)cc2)c2cc(OC)ccc2-n2c(C)nnc21",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5696440",
+      "document_journal": "Nature",
+      "document_year": 2011,
+      "ligand_efficiency": null,
+      "molecule_pref_name": "MOLIBRESIB",
+      "parent_molecule_chembl_id": "CHEMBL1232461",
+      "potential_duplicate": 0,
+      "qudt_units": null,
+      "uo_units": null,
+      "record_id": 4139758,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "FC",
+      "units": null,
+      "upper_value": null,
+      "value": 1.051,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 26302056,
+      "molecule_chembl_id": "CHEMBL1232461",
+      "target_chembl_id": "CHEMBL5724679",
+      "target_pref_name": "RNA-binding protein FUS",
+      "target_organism": "Homo sapiens",
+      "standard_type": "IC50",
+      "standard_relation": ">=",
+      "standard_value": 10000,
+      "standard_units": "nM",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL5700923",
+      "assay_description": "Inhibition of FUS (unknown origin) incubated for 1 hr by colloidal coomassie staining based LC-MS/MS analysis",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 1,
+        "text_value": null,
+        "type": "TIME",
+        "units": "hrs"
+       }
+      ],
+      "action_type": null,
+      "bao_endpoint": "BAO_0000190",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "CCNC(=O)C[C@@H]1N=C(c2ccc(Cl)cc2)c2cc(OC)ccc2-n2c(C)nnc21",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5696440",
+      "document_journal": "Nature",
+      "document_year": 2011,
+      "ligand_efficiency": null,
+      "molecule_pref_name": "MOLIBRESIB",
+      "parent_molecule_chembl_id": "CHEMBL1232461",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 4139758,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "IC50",
+      "units": "uM",
+      "upper_value": null,
+      "value": 10,
+      "relation": ">=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     }
+    ],
+    "summary": "Most potent activities: RNA-binding protein FUS: Kd=17.47nM (pChEMBL=7.76); RNA-binding protein FUS: ED50=17.47nM (pChEMBL=7.76); RNA-binding protein FUS: Kd=36.62nM (pChEMBL=7.44); RNA-binding protein FUS: ED50=36.62nM (pChEMBL=7.44)"
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL5724679",
+    "activity_type": "Kd",
+    "limit": 1000
+   },
+   "response": "Tool 'get_bioactivity' exceeded 30.0s server timeout",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL5724679",
+    "activity_type": "Kd",
+    "limit": 1000
+   },
+   "response": {
+    "count": 2,
+    "total": 2,
+    "activities": [
+     {
+      "activity_id": 26219034,
+      "molecule_chembl_id": "CHEMBL5653589",
+      "target_chembl_id": "CHEMBL5724679",
+      "target_pref_name": "RNA-binding protein FUS",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Kd",
+      "standard_relation": "=",
+      "standard_value": 36.62,
+      "standard_units": "nM",
+      "pchembl_value": 7.44,
+      "assay_chembl_id": "CHEMBL5651446",
+      "assay_description": "Binding affinity to human FUS incubated for 45 mins by Kinobead based pull down assay",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 0.75,
+        "text_value": null,
+        "type": "TIME",
+        "units": "min"
+       }
+      ],
+      "action_type": {
+       "action_type": "BINDING AGENT",
+       "description": "Binds to a substance such as a cell surface antigen, targeting a drug to that location, but not necessarily affecting the functioning of the substance itself",
+       "parent_type": "OTHER"
+      },
+      "bao_endpoint": "BAO_0000034",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "Cc1ccc(C(=O)Nc2cccc(C(F)(F)F)c2)cc1Nc1nc(-c2cccnc2)nc2nn(C)cc12",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5649169",
+      "document_journal": "ChemMedChem",
+      "document_year": 2018,
+      "ligand_efficiency": {
+       "bei": 14.77,
+       "le": 0.27,
+       "lle": 1.69,
+       "sei": 7.62
+      },
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL5653589",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 4136306,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "Kd(app)",
+      "units": "nM",
+      "upper_value": null,
+      "value": 36.621,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 26219036,
+      "molecule_chembl_id": "CHEMBL3752910",
+      "target_chembl_id": "CHEMBL5724679",
+      "target_pref_name": "RNA-binding protein FUS",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Kd",
+      "standard_relation": "=",
+      "standard_value": 17.47,
+      "standard_units": "nM",
+      "pchembl_value": 7.76,
+      "assay_chembl_id": "CHEMBL5651446",
+      "assay_description": "Binding affinity to human FUS incubated for 45 mins by Kinobead based pull down assay",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 0.75,
+        "text_value": null,
+        "type": "TIME",
+        "units": "min"
+       }
+      ],
+      "action_type": {
+       "action_type": "BINDING AGENT",
+       "description": "Binds to a substance such as a cell surface antigen, targeting a drug to that location, but not necessarily affecting the functioning of the substance itself",
+       "parent_type": "OTHER"
+      },
+      "bao_endpoint": "BAO_0000034",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "Cc1ccc(C(=O)Nc2cccc(C(F)(F)F)c2)cc1Nc1nc(-c2cccnc2)nc2c1cnn2C",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5649169",
+      "document_journal": "ChemMedChem",
+      "document_year": 2018,
+      "ligand_efficiency": {
+       "bei": 15.41,
+       "le": 0.29,
+       "lle": 2.01,
+       "sei": 7.95
+      },
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL3752910",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 4136305,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "Kd(app)",
+      "units": "nM",
+      "upper_value": null,
+      "value": 17.47,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     }
+    ],
+    "summary": "Most potent activities: RNA-binding protein FUS: Kd=17.47nM (pChEMBL=7.76); RNA-binding protein FUS: Kd=36.62nM (pChEMBL=7.44)"
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL5724679",
+    "activity_type": "Ki",
+    "limit": 1000
+   },
+   "response": {
+    "count": 0,
+    "total": 0,
+    "activities": [],
+    "summary": null
+   }
+  }
+ ]
+}

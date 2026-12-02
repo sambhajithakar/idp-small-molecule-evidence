@@ -1,0 +1,445 @@
+{
+ "database": "BindingDB",
+ "access_date": "2026-12-02",
+ "route": "REST endpoint fetched from the browser on the user's machine; bindingdb.org is refused by this container's egress proxy (HTTP code 000, verified 2 Dec 2026)",
+ "query_string": "https://www.bindingdb.org/rest/getLigandsByUniprots?uniprot=<ACCESSION>&cutoff=10000000&code=0&response=application/json",
+ "accession_source": "UniProtKB REST, query gene_exact:<SYMBOL> AND organism_id:9606 AND reviewed:true, fetched from the browser the same day; the first pass used gene:<SYMBOL> and returned two wrong proteins (HTT and SPP1), which gene_exact corrected. No accession in this file was supplied from recall.",
+ "record_shape": [
+  "query",
+  "monomerid",
+  "smile",
+  "affinity_type",
+  "affinity",
+  "pmid",
+  "doi"
+ ],
+ "record_shape_note": "BindingDB affinity records carry NO assay description field. The structural state of the measured species is therefore not recoverable from this database for any target.",
+ "row_level_data": "Row-level records were not carried out of the browser: the browser transport truncates a returned string at about 1 kB and the sub-1uM set is 5,644 rows. The counts here are exact, and every row is regenerable by re-issuing the archived query_string for the accession, which is a deterministic GET.",
+ "accessions": [
+  {
+   "uniprot": "P37840",
+   "affinity_records_total": 699,
+   "sub_1uM_Kd_or_Ki": 338,
+   "by_affinity_type": {
+    "Ki": 257,
+    "IC50": 191,
+    "Kd": 159,
+    "EC50": 92
+   }
+  },
+  {
+   "uniprot": "P10636",
+   "affinity_records_total": 844,
+   "sub_1uM_Kd_or_Ki": 208,
+   "by_affinity_type": {
+    "Ki": 193,
+    "IC50": 618,
+    "Kd": 27,
+    "EC50": 6
+   }
+  },
+  {
+   "uniprot": "P10997",
+   "affinity_records_total": 19,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {
+    "IC50": 19
+   }
+  },
+  {
+   "uniprot": "P05067",
+   "affinity_records_total": 2707,
+   "sub_1uM_Kd_or_Ki": 597,
+   "by_affinity_type": {
+    "Ki": 651,
+    "IC50": 1678,
+    "Kd": 154,
+    "EC50": 224
+   }
+  },
+  {
+   "uniprot": "P01106",
+   "affinity_records_total": 69,
+   "sub_1uM_Kd_or_Ki": 15,
+   "by_affinity_type": {
+    "IC50": 52,
+    "Kd": 17
+   }
+  },
+  {
+   "uniprot": "P61244",
+   "affinity_records_total": 23,
+   "sub_1uM_Kd_or_Ki": 1,
+   "by_affinity_type": {
+    "IC50": 20,
+    "Kd": 3
+   }
+  },
+  {
+   "uniprot": "P46527",
+   "affinity_records_total": 0,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {}
+  },
+  {
+   "uniprot": "Q00987",
+   "affinity_records_total": 8681,
+   "sub_1uM_Kd_or_Ki": 585,
+   "by_affinity_type": {
+    "Ki": 813,
+    "IC50": 7400,
+    "Kd": 223,
+    "EC50": 245
+   }
+  },
+  {
+   "uniprot": "P10275",
+   "affinity_records_total": 6159,
+   "sub_1uM_Kd_or_Ki": 1041,
+   "by_affinity_type": {
+    "Ki": 1295,
+    "IC50": 4098,
+    "Kd": 56,
+    "EC50": 710
+   }
+  },
+  {
+   "uniprot": "O60885",
+   "affinity_records_total": 24289,
+   "sub_1uM_Kd_or_Ki": 3280,
+   "by_affinity_type": {
+    "Ki": 2993,
+    "IC50": 19992,
+    "Kd": 1158,
+    "EC50": 146
+   }
+  },
+  {
+   "uniprot": "O60356",
+   "affinity_records_total": 0,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {}
+  },
+  {
+   "uniprot": "P04637",
+   "affinity_records_total": 1024,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {
+    "IC50": 984,
+    "Kd": 29,
+    "EC50": 11
+   }
+  },
+  {
+   "uniprot": "P04156",
+   "affinity_records_total": 14,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {
+    "IC50": 4,
+    "EC50": 10
+   }
+  },
+  {
+   "uniprot": "P18031",
+   "affinity_records_total": 6559,
+   "sub_1uM_Kd_or_Ki": 280,
+   "by_affinity_type": {
+    "Ki": 1078,
+    "IC50": 5424,
+    "Kd": 54,
+    "EC50": 3
+   }
+  },
+  {
+   "uniprot": "Q9NSU2",
+   "affinity_records_total": 316,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {
+    "IC50": 316
+   }
+  },
+  {
+   "uniprot": "Q01543",
+   "affinity_records_total": 6,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {
+    "IC50": 5,
+    "Kd": 1
+   }
+  },
+  {
+   "uniprot": "Q01844",
+   "affinity_records_total": 4,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {
+    "IC50": 2,
+    "Kd": 2
+   }
+  },
+  {
+   "uniprot": "Q9UBK2",
+   "affinity_records_total": 1,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {
+    "Kd": 1
+   }
+  },
+  {
+   "uniprot": "Q13148",
+   "affinity_records_total": 51,
+   "sub_1uM_Kd_or_Ki": 4,
+   "by_affinity_type": {
+    "Ki": 20,
+    "IC50": 28,
+    "Kd": 3
+   }
+  },
+  {
+   "uniprot": "P35637",
+   "affinity_records_total": 2,
+   "sub_1uM_Kd_or_Ki": 2,
+   "by_affinity_type": {
+    "Kd": 2
+   }
+  },
+  {
+   "uniprot": "P09651",
+   "affinity_records_total": 3,
+   "sub_1uM_Kd_or_Ki": 1,
+   "by_affinity_type": {
+    "Kd": 3
+   }
+  },
+  {
+   "uniprot": "P42858",
+   "affinity_records_total": 365,
+   "sub_1uM_Kd_or_Ki": 2,
+   "by_affinity_type": {
+    "IC50": 269,
+    "Kd": 3,
+    "EC50": 93
+   }
+  },
+  {
+   "uniprot": "Q16665",
+   "affinity_records_total": 1250,
+   "sub_1uM_Kd_or_Ki": 4,
+   "by_affinity_type": {
+    "Ki": 13,
+    "IC50": 969,
+    "Kd": 64,
+    "EC50": 204
+   }
+  },
+  {
+   "uniprot": "P06748",
+   "affinity_records_total": 79,
+   "sub_1uM_Kd_or_Ki": 1,
+   "by_affinity_type": {
+    "IC50": 75,
+    "Kd": 2,
+    "EC50": 2
+   }
+  },
+  {
+   "uniprot": "P40763",
+   "affinity_records_total": 2133,
+   "sub_1uM_Kd_or_Ki": 65,
+   "by_affinity_type": {
+    "Ki": 122,
+    "IC50": 1655,
+    "Kd": 80,
+    "EC50": 276
+   }
+  },
+  {
+   "uniprot": "Q04206",
+   "affinity_records_total": 1173,
+   "sub_1uM_Kd_or_Ki": 1,
+   "by_affinity_type": {
+    "IC50": 160,
+    "Kd": 3,
+    "EC50": 1010
+   }
+  },
+  {
+   "uniprot": "P10451",
+   "affinity_records_total": 0,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {}
+  },
+  {
+   "uniprot": "P48431",
+   "affinity_records_total": 0,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {}
+  },
+  {
+   "uniprot": "Q01860",
+   "affinity_records_total": 3,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {
+    "IC50": 3
+   }
+  },
+  {
+   "uniprot": "P54253",
+   "affinity_records_total": 0,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {}
+  },
+  {
+   "uniprot": "P54252",
+   "affinity_records_total": 5,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {
+    "IC50": 5
+   }
+  },
+  {
+   "uniprot": "P51608",
+   "affinity_records_total": 12,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {
+    "IC50": 12
+   }
+  },
+  {
+   "uniprot": "Q13283",
+   "affinity_records_total": 1,
+   "sub_1uM_Kd_or_Ki": 1,
+   "by_affinity_type": {
+    "Kd": 1
+   }
+  },
+  {
+   "uniprot": "P19338",
+   "affinity_records_total": 2,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {
+    "Kd": 2
+   }
+  },
+  {
+   "uniprot": "Q92804",
+   "affinity_records_total": 1,
+   "sub_1uM_Kd_or_Ki": 1,
+   "by_affinity_type": {
+    "Kd": 1
+   }
+  },
+  {
+   "uniprot": "O95997",
+   "affinity_records_total": 0,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {}
+  },
+  {
+   "uniprot": "P38936",
+   "affinity_records_total": 60,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {
+    "IC50": 60
+   }
+  },
+  {
+   "uniprot": "Q16236",
+   "affinity_records_total": 2395,
+   "sub_1uM_Kd_or_Ki": 234,
+   "by_affinity_type": {
+    "Ki": 143,
+    "IC50": 681,
+    "Kd": 702,
+    "EC50": 869
+   }
+  },
+  {
+   "uniprot": "P05412",
+   "affinity_records_total": 244,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {
+    "IC50": 238,
+    "Kd": 1,
+    "EC50": 5
+   }
+  },
+  {
+   "uniprot": "P18848",
+   "affinity_records_total": 99,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {
+    "IC50": 99
+   }
+  },
+  {
+   "uniprot": "P10242",
+   "affinity_records_total": 27,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {
+    "IC50": 27
+   }
+  },
+  {
+   "uniprot": "P60484",
+   "affinity_records_total": 3,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {
+    "IC50": 3
+   }
+  },
+  {
+   "uniprot": "P09429",
+   "affinity_records_total": 40,
+   "sub_1uM_Kd_or_Ki": 17,
+   "by_affinity_type": {
+    "IC50": 1,
+    "Kd": 39
+   }
+  },
+  {
+   "uniprot": "P13569",
+   "affinity_records_total": 1841,
+   "sub_1uM_Kd_or_Ki": 5,
+   "by_affinity_type": {
+    "Ki": 3,
+    "IC50": 166,
+    "Kd": 19,
+    "EC50": 1653
+   }
+  },
+  {
+   "uniprot": "Q06787",
+   "affinity_records_total": 0,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {}
+  },
+  {
+   "uniprot": "Q9UHD9",
+   "affinity_records_total": 1,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {
+    "Kd": 1
+   }
+  },
+  {
+   "uniprot": "P25791",
+   "affinity_records_total": 0,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {}
+  },
+  {
+   "uniprot": "P0DTC9",
+   "affinity_records_total": 15,
+   "sub_1uM_Kd_or_Ki": 2,
+   "by_affinity_type": {
+    "Kd": 15
+   }
+  },
+  {
+   "uniprot": "P03129",
+   "affinity_records_total": 0,
+   "sub_1uM_Kd_or_Ki": 0,
+   "by_affinity_type": {}
+  }
+ ]
+}

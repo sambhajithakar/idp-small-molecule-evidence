@@ -1,0 +1,1663 @@
+{
+ "queried": "HNRNPA1",
+ "access_date": "2026-12-02",
+ "database": "ChEMBL",
+ "calls": [
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "HNRNPA1",
+    "organism": "Homo sapiens"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: bb1cd57e-959a-4c31-a4c6-80d2b5fd0864",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "HNRNPA1"
+   },
+   "response": "Internal error: Error calling tool 'target_search': HTTP error in tool target_search: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 0e038185-a503-4b89-a23b-1b2650b61d90",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "HNRNPA1",
+    "limit": 20
+   },
+   "response": {
+    "count": 1,
+    "total": 1,
+    "targets": [
+     {
+      "target_chembl_id": "CHEMBL1955709",
+      "pref_name": "Heterogeneous nuclear ribonucleoprotein A1",
+      "target_type": "SINGLE PROTEIN",
+      "organism": "Homo sapiens",
+      "tax_id": 9606,
+      "components": [
+       {
+        "component_id": 5771,
+        "component_type": "PROTEIN",
+        "accession": "P09651",
+        "component_description": "Heterogeneous nuclear ribonucleoprotein A1",
+        "gene_symbol": "HNRNPA1",
+        "relationship": "SINGLE PROTEIN",
+        "target_component_xrefs": [
+         {
+          "xref_id": "P09651",
+          "xref_name": null,
+          "xref_src_db": "AlphaFoldDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P09651",
+          "xref_name": null,
+          "xref_src_db": "ExpressionAtlas",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005634",
+          "xref_name": "nucleus",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005654",
+          "xref_name": "nucleoplasm",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005681",
+          "xref_name": "spliceosomal complex",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005737",
+          "xref_name": "cytoplasm",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005829",
+          "xref_name": "cytosol",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0016020",
+          "xref_name": "membrane",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0070062",
+          "xref_name": "extracellular exosome",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0071013",
+          "xref_name": "catalytic step 2 spliceosome",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1990904",
+          "xref_name": "ribonucleoprotein complex",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003677",
+          "xref_name": "DNA binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003697",
+          "xref_name": "single-stranded DNA binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003723",
+          "xref_name": "RNA binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003727",
+          "xref_name": "single-stranded RNA binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003730",
+          "xref_name": "mRNA 3'-UTR binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005515",
+          "xref_name": "protein binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0019904",
+          "xref_name": "protein domain specific binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0035198",
+          "xref_name": "miRNA binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0036002",
+          "xref_name": "pre-mRNA binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0061752",
+          "xref_name": "telomeric repeat-containing RNA binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0098505",
+          "xref_name": "G-rich strand telomeric DNA binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0000398",
+          "xref_name": "mRNA splicing, via spliceosome",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0006397",
+          "xref_name": "mRNA processing",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0008380",
+          "xref_name": "RNA splicing",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0032211",
+          "xref_name": "negative regulation of telomere maintenance via telomerase",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0032212",
+          "xref_name": "positive regulation of telomere maintenance via telomerase",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0042149",
+          "xref_name": "cellular response to glucose starvation",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:1903936",
+          "xref_name": "cellular response to sodium arsenite",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "HGNC:5031",
+          "xref_name": "HNRNPA1",
+          "xref_src_db": "HGNC",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P09651",
+          "xref_name": null,
+          "xref_src_db": "IntAct",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR000504",
+          "xref_name": "RRM_dom",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR012677",
+          "xref_name": "Nucleotide-bd_a/b_plait_sf",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR021662",
+          "xref_name": "HnRNPA1/A2_C",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR034516",
+          "xref_name": "hnRNPA1/3_RRM2",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR034845",
+          "xref_name": "hnRNPA1_RRM1",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR035979",
+          "xref_name": "RBD_domain_sf",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PTHR48026",
+          "xref_name": "HOMOLOGOUS TO DROSOPHILA SQD (SQUID) PROTEIN",
+          "xref_src_db": "PANTHER",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PTHR48026:SF2",
+          "xref_name": "HETEROGENEOUS NUCLEAR RIBONUCLEOPROTEIN A1-RELATED",
+          "xref_src_db": "PANTHER",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1HA1",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1L3K",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1PGZ",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1PO6",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1U1K",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1U1L",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1U1M",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1U1N",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1U1O",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1U1P",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1U1Q",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1U1R",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1UP1",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2H4M",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2LYV",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2UP1",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4YOE",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "5MPG",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "5MPL",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "5ZGD",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "5ZGL",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6BXX",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6DCL",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6J60",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "7BX7",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "7ZJ2",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "8IK7",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "8IKB",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "8IKP",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "8IKS",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "8RZV",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "8X0N",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F1S",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4D",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4G",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4H",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4J",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4K",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4L",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4N",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4O",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4P",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4Q",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4R",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4S",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4T",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4U",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4V",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4W",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4X",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4Y",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4Z",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F50",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F51",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F52",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F53",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F54",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F55",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F5C",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F5D",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F5E",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F5F",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F5G",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F5K",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F7F",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F7H",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9GEA",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9GKF",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9GPJ",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9HQ9",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9HQJ",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9HQL",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1HA1",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1L3K",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1PGZ",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1PO6",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1U1K",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1U1L",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1U1M",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1U1N",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1U1O",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1U1P",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1U1Q",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1U1R",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "1UP1",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2H4M",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "2UP1",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4YOE",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "5ZGD",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "5ZGL",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6BXX",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6DCL",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "8RZV",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "8X0N",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F1S",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4D",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4G",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4H",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4J",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4K",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4L",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4N",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4O",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4P",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4Q",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4R",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4S",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4T",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4U",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4V",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4W",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4X",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4Y",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F4Z",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F50",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F51",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F52",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F53",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F54",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F55",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F5C",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F5D",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F5E",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F5F",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F5G",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F5K",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F7F",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9F7H",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9GEA",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9GPJ",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9HQ9",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9HQJ",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9HQL",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PF00076",
+          "xref_name": "RRM_1",
+          "xref_src_db": "Pfam",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PF11627",
+          "xref_name": "HnRNPA1_LC",
+          "xref_src_db": "Pfam",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PA162391113",
+          "xref_name": "heterogeneous nuclear ribonucleoprotein A1",
+          "xref_src_db": "PharmGKB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P09651",
+          "xref_name": null,
+          "xref_src_db": "Pharos",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-6803529",
+          "xref_name": "FGFR2 alternative splicing",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-72163",
+          "xref_name": "mRNA Splicing - Major Pathway",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-72203",
+          "xref_name": "Processing of Capped Intron-Containing Pre-mRNA",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-9692914",
+          "xref_name": "SARS-CoV-1-host interactions",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-9735869",
+          "xref_name": "SARS-CoV-1 modulates host translation machinery",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "A8K4Z8",
+          "xref_name": "Heterogeneous nuclear ribonucleoprotein A1",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "P09651",
+          "xref_name": "Heterogeneous nuclear ribonucleoprotein A1",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q3MIB7",
+          "xref_name": "Heterogeneous nuclear ribonucleoprotein A1",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q6PJZ7",
+          "xref_name": "Heterogeneous nuclear ribonucleoprotein A1",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         }
+        ]
+       }
+      ],
+      "species_group_flag": false,
+      "cross_references": null,
+      "score": null
+     }
+    ]
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL1955709",
+    "limit": 1000
+   },
+   "response": "Tool 'get_bioactivity' exceeded 30.0s server timeout",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL1955709",
+    "limit": 1000
+   },
+   "response": {
+    "count": 8,
+    "total": 8,
+    "activities": [
+     {
+      "activity_id": 8053164,
+      "molecule_chembl_id": "CHEMBL65",
+      "target_chembl_id": "CHEMBL1955709",
+      "target_pref_name": "Heterogeneous nuclear ribonucleoprotein A1",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Kd",
+      "standard_relation": "=",
+      "standard_value": 82.7,
+      "standard_units": "nM",
+      "pchembl_value": 7.08,
+      "assay_chembl_id": "CHEMBL1960739",
+      "assay_description": "Binding affinity to recombinant GST-tagged human hnRNP A1 expressed in Escherichia coli using QCM biosensor by Scatchard plot analysis",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000034",
+      "bao_format": "BAO_0000019",
+      "bao_label": "assay format",
+      "canonical_smiles": "CC[C@@]1(O)C(=O)OCc2c1cc1n(c2=O)Cc2cc3ccccc3nc2-1",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL1955822",
+      "document_journal": "Bioorg Med Chem",
+      "document_year": 2011,
+      "ligand_efficiency": {
+       "bei": 20.33,
+       "le": 0.37,
+       "lle": 5,
+       "sei": 8.7
+      },
+      "molecule_pref_name": "CAMPTOTHECIN",
+      "parent_molecule_chembl_id": "CHEMBL65",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 1580808,
+      "src_id": 1,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "Kd",
+      "units": "nM",
+      "upper_value": null,
+      "value": 82.7,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 8053165,
+      "molecule_chembl_id": "CHEMBL65",
+      "target_chembl_id": "CHEMBL1955709",
+      "target_pref_name": "Heterogeneous nuclear ribonucleoprotein A1",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Bmax",
+      "standard_relation": "=",
+      "standard_value": 67,
+      "standard_units": "pg/mm2",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL1960739",
+      "assay_description": "Binding affinity to recombinant GST-tagged human hnRNP A1 expressed in Escherichia coli using QCM biosensor by Scatchard plot analysis",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000033",
+      "bao_format": "BAO_0000019",
+      "bao_label": "assay format",
+      "canonical_smiles": "CC[C@@]1(O)C(=O)OCc2c1cc1n(c2=O)Cc2cc3ccccc3nc2-1",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL1955822",
+      "document_journal": "Bioorg Med Chem",
+      "document_year": 2011,
+      "ligand_efficiency": null,
+      "molecule_pref_name": "CAMPTOTHECIN",
+      "parent_molecule_chembl_id": "CHEMBL65",
+      "potential_duplicate": 0,
+      "qudt_units": null,
+      "uo_units": null,
+      "record_id": 1580808,
+      "src_id": 1,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "Bmax",
+      "units": "pg/mm2",
+      "upper_value": null,
+      "value": 67,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 8053166,
+      "molecule_chembl_id": "CHEMBL65",
+      "target_chembl_id": "CHEMBL1955709",
+      "target_pref_name": "Heterogeneous nuclear ribonucleoprotein A1",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Inhibition",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": "%",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL1960740",
+      "assay_description": "Inhibition of recombinant GST-tagged human hnRNP A1/his-tagged top1 cap region interaction expressed in Escherichia coli by SPR biosensor analysis",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000201",
+      "bao_format": "BAO_0000019",
+      "bao_label": "assay format",
+      "canonical_smiles": "CC[C@@]1(O)C(=O)OCc2c1cc1n(c2=O)Cc2cc3ccccc3nc2-1",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL1955822",
+      "document_journal": "Bioorg Med Chem",
+      "document_year": 2011,
+      "ligand_efficiency": null,
+      "molecule_pref_name": "CAMPTOTHECIN",
+      "parent_molecule_chembl_id": "CHEMBL65",
+      "potential_duplicate": 0,
+      "qudt_units": "http://qudt.org/vocab/unit#Percent",
+      "uo_units": "UO_0000187",
+      "record_id": 1580808,
+      "src_id": 1,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": "Active",
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": "Active",
+      "type": "INH",
+      "units": null,
+      "upper_value": null,
+      "value": null,
+      "relation": null,
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 8053167,
+      "molecule_chembl_id": "CHEMBL65",
+      "target_chembl_id": "CHEMBL1955709",
+      "target_pref_name": "Heterogeneous nuclear ribonucleoprotein A1",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Inhibition",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": "%",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL1960741",
+      "assay_description": "Noncompetitive inhibition of recombinant GST-tagged human hnRNP A1 binding to recombinant His-tagged top1 cap region by SPR biosensor analysis",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000201",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "CC[C@@]1(O)C(=O)OCc2c1cc1n(c2=O)Cc2cc3ccccc3nc2-1",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL1955822",
+      "document_journal": "Bioorg Med Chem",
+      "document_year": 2011,
+      "ligand_efficiency": null,
+      "molecule_pref_name": "CAMPTOTHECIN",
+      "parent_molecule_chembl_id": "CHEMBL65",
+      "potential_duplicate": 0,
+      "qudt_units": "http://qudt.org/vocab/unit#Percent",
+      "uo_units": "UO_0000187",
+      "record_id": 1580808,
+      "src_id": 1,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": "Active",
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": "Active",
+      "type": "INH",
+      "units": null,
+      "upper_value": null,
+      "value": null,
+      "relation": null,
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 8053172,
+      "molecule_chembl_id": "CHEMBL1956507",
+      "target_chembl_id": "CHEMBL1955709",
+      "target_pref_name": "Heterogeneous nuclear ribonucleoprotein A1",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Activity",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": null,
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL1960737",
+      "assay_description": "Binding affinity to human hnRNP A1 expressed in HeLa cells after 16 hrs by avidin-agarose bead pull down assay",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000375",
+      "bao_format": "BAO_0000219",
+      "bao_label": "cell-based format",
+      "canonical_smiles": "CC[C@@]1(OC(=O)CCCCCNC(=O)CCCC[C@@H]2SC[C@@H]3NC(=O)N[C@@H]32)C(=O)OCc2c1cc1n(c2=O)Cc2cc3ccccc3nc2-1",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL1955822",
+      "document_journal": "Bioorg Med Chem",
+      "document_year": 2011,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL1956507",
+      "potential_duplicate": 0,
+      "qudt_units": null,
+      "uo_units": null,
+      "record_id": 1580809,
+      "src_id": 1,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": "Active",
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": "Active",
+      "type": "Activity",
+      "units": null,
+      "upper_value": null,
+      "value": null,
+      "relation": null,
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 8053173,
+      "molecule_chembl_id": "CHEMBL1956507",
+      "target_chembl_id": "CHEMBL1955709",
+      "target_pref_name": "Heterogeneous nuclear ribonucleoprotein A1",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Activity",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": null,
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL1960738",
+      "assay_description": "Binding affinity to recombinant GST-tagged human hnRNP A1 expressed in Escherichia coli after 16 hrs by avidin-agarose bead pull down assay",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000375",
+      "bao_format": "BAO_0000019",
+      "bao_label": "assay format",
+      "canonical_smiles": "CC[C@@]1(OC(=O)CCCCCNC(=O)CCCC[C@@H]2SC[C@@H]3NC(=O)N[C@@H]32)C(=O)OCc2c1cc1n(c2=O)Cc2cc3ccccc3nc2-1",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL1955822",
+      "document_journal": "Bioorg Med Chem",
+      "document_year": 2011,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL1956507",
+      "potential_duplicate": 0,
+      "qudt_units": null,
+      "uo_units": null,
+      "record_id": 1580809,
+      "src_id": 1,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": "Active",
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": "Active",
+      "type": "Activity",
+      "units": null,
+      "upper_value": null,
+      "value": null,
+      "relation": null,
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 8053175,
+      "molecule_chembl_id": "CHEMBL65",
+      "target_chembl_id": "CHEMBL1955709",
+      "target_pref_name": "Heterogeneous nuclear ribonucleoprotein A1",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Inhibition",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": "%",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL1960747",
+      "assay_description": "Inhibition of recombinant GST-tagged human hnRNP A1/his-tagged top1 cap region interaction expressed in expressed in Escherichia coli assessed as pBR322 DNA relaxation after 30 mins by agarose gel electrophoresis",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000201",
+      "bao_format": "BAO_0000019",
+      "bao_label": "assay format",
+      "canonical_smiles": "CC[C@@]1(O)C(=O)OCc2c1cc1n(c2=O)Cc2cc3ccccc3nc2-1",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL1955822",
+      "document_journal": "Bioorg Med Chem",
+      "document_year": 2011,
+      "ligand_efficiency": null,
+      "molecule_pref_name": "CAMPTOTHECIN",
+      "parent_molecule_chembl_id": "CHEMBL65",
+      "potential_duplicate": 0,
+      "qudt_units": "http://qudt.org/vocab/unit#Percent",
+      "uo_units": "UO_0000187",
+      "record_id": 1580808,
+      "src_id": 1,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": "Active",
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": "Active",
+      "type": "INH",
+      "units": null,
+      "upper_value": null,
+      "value": null,
+      "relation": null,
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 18945687,
+      "molecule_chembl_id": "CHEMBL4439278",
+      "target_chembl_id": "CHEMBL1955709",
+      "target_pref_name": "Heterogeneous nuclear ribonucleoprotein A1",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Inhibition",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": "%",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL4329778",
+      "assay_description": "Inhibition of biotinylated-preE-let-7g binding to hnRNPA1 in human JAR cells by pull down assay",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000201",
+      "bao_format": "BAO_0000219",
+      "bao_label": "cell-based format",
+      "canonical_smiles": "NC(=O)c1c(Nc2ccc(Cl)cc2Cl)[nH]c2c(Cl)ccc(Cl)c2c1=O",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL4325922",
+      "document_journal": "ACS Med Chem Lett",
+      "document_year": 2018,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL4439278",
+      "potential_duplicate": 0,
+      "qudt_units": "http://qudt.org/vocab/unit#Percent",
+      "uo_units": "UO_0000187",
+      "record_id": 3160639,
+      "src_id": 1,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": "Not active",
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": "Not Active",
+      "type": "INH",
+      "units": null,
+      "upper_value": null,
+      "value": null,
+      "relation": null,
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     }
+    ],
+    "summary": "Most potent activities: Heterogeneous nuclear ribonucleoprotein A1: Kd=82.7nM (pChEMBL=7.08)"
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL1955709",
+    "activity_type": "Kd",
+    "limit": 1000
+   },
+   "response": {
+    "count": 1,
+    "total": 1,
+    "activities": [
+     {
+      "activity_id": 8053164,
+      "molecule_chembl_id": "CHEMBL65",
+      "target_chembl_id": "CHEMBL1955709",
+      "target_pref_name": "Heterogeneous nuclear ribonucleoprotein A1",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Kd",
+      "standard_relation": "=",
+      "standard_value": 82.7,
+      "standard_units": "nM",
+      "pchembl_value": 7.08,
+      "assay_chembl_id": "CHEMBL1960739",
+      "assay_description": "Binding affinity to recombinant GST-tagged human hnRNP A1 expressed in Escherichia coli using QCM biosensor by Scatchard plot analysis",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": null,
+      "action_type": null,
+      "bao_endpoint": "BAO_0000034",
+      "bao_format": "BAO_0000019",
+      "bao_label": "assay format",
+      "canonical_smiles": "CC[C@@]1(O)C(=O)OCc2c1cc1n(c2=O)Cc2cc3ccccc3nc2-1",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL1955822",
+      "document_journal": "Bioorg Med Chem",
+      "document_year": 2011,
+      "ligand_efficiency": {
+       "bei": 20.33,
+       "le": 0.37,
+       "lle": 5,
+       "sei": 8.7
+      },
+      "molecule_pref_name": "CAMPTOTHECIN",
+      "parent_molecule_chembl_id": "CHEMBL65",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 1580808,
+      "src_id": 1,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "Kd",
+      "units": "nM",
+      "upper_value": null,
+      "value": 82.7,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     }
+    ],
+    "summary": "Most potent activities: Heterogeneous nuclear ribonucleoprotein A1: Kd=82.7nM (pChEMBL=7.08)"
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL1955709",
+    "activity_type": "Ki",
+    "limit": 1000
+   },
+   "response": {
+    "count": 0,
+    "total": 0,
+    "activities": [],
+    "summary": null
+   }
+  }
+ ]
+}

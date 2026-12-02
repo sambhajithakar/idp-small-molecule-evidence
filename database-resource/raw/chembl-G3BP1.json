@@ -1,0 +1,956 @@
+{
+ "queried": "G3BP1",
+ "access_date": "2026-12-02",
+ "database": "ChEMBL",
+ "calls": [
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "G3BP1",
+    "organism": "Homo sapiens"
+   },
+   "response": {
+    "count": 1,
+    "total": 1,
+    "targets": [
+     {
+      "target_chembl_id": "CHEMBL6067419",
+      "pref_name": "Ras GTPase-activating protein-binding protein 1",
+      "target_type": "SINGLE PROTEIN",
+      "organism": "Homo sapiens",
+      "tax_id": 9606,
+      "components": [
+       {
+        "component_id": 24276,
+        "component_type": "PROTEIN",
+        "accession": "Q13283",
+        "component_description": "Ras GTPase-activating protein-binding protein 1",
+        "gene_symbol": "G3BP1",
+        "relationship": "SINGLE PROTEIN",
+        "target_component_xrefs": [
+         {
+          "xref_id": "Q13283",
+          "xref_name": null,
+          "xref_src_db": "AlphaFoldDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q13283",
+          "xref_name": null,
+          "xref_src_db": "ExpressionAtlas",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005634",
+          "xref_name": "nucleus",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005737",
+          "xref_name": "cytoplasm",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005829",
+          "xref_name": "cytosol",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005925",
+          "xref_name": "focal adhesion",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0010494",
+          "xref_name": "cytoplasmic stress granule",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0043204",
+          "xref_name": "perikaryon",
+          "xref_src_db": "GoComponent",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0000166",
+          "xref_name": "nucleotide binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003676",
+          "xref_name": "nucleic acid binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003677",
+          "xref_name": "DNA binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003678",
+          "xref_name": "DNA helicase activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003723",
+          "xref_name": "RNA binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003724",
+          "xref_name": "RNA helicase activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0003729",
+          "xref_name": "mRNA binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0004386",
+          "xref_name": "helicase activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0004518",
+          "xref_name": "nuclease activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0004519",
+          "xref_name": "endonuclease activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005515",
+          "xref_name": "protein binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0005524",
+          "xref_name": "ATP binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0016787",
+          "xref_name": "hydrolase activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0016887",
+          "xref_name": "ATP hydrolysis activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0033677",
+          "xref_name": "DNA/RNA helicase activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0043024",
+          "xref_name": "ribosomal small subunit binding",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0140693",
+          "xref_name": "molecular condensate scaffold activity",
+          "xref_src_db": "GoFunction",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0002376",
+          "xref_name": "immune system process",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0007265",
+          "xref_name": "Ras protein signal transduction",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0032481",
+          "xref_name": "positive regulation of type I interferon production",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0034063",
+          "xref_name": "stress granule assembly",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0045087",
+          "xref_name": "innate immune response",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0051607",
+          "xref_name": "defense response to virus",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0062029",
+          "xref_name": "positive regulation of stress granule assembly",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "GO:0090090",
+          "xref_name": "negative regulation of canonical Wnt signaling pathway",
+          "xref_src_db": "GoProcess",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "HGNC:30292",
+          "xref_name": "G3BP1",
+          "xref_src_db": "HGNC",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q13283",
+          "xref_name": null,
+          "xref_src_db": "IntAct",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR000504",
+          "xref_name": "RRM_dom",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR002075",
+          "xref_name": "NTF2_dom",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR012677",
+          "xref_name": "Nucleotide-bd_a/b_plait_sf",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR018222",
+          "xref_name": "Nuclear_transport_factor_2_euk",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR032710",
+          "xref_name": "NTF2-like_dom_sf",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR034374",
+          "xref_name": "G3BP1_RRM",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR035979",
+          "xref_name": "RBD_domain_sf",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "IPR039539",
+          "xref_name": "Ras_GTPase_bind_prot",
+          "xref_src_db": "InterPro",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PTHR10693",
+          "xref_name": "RAS GTPASE-ACTIVATING PROTEIN-BINDING PROTEIN",
+          "xref_src_db": "PANTHER",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PTHR10693:SF21",
+          "xref_name": "RAS GTPASE-ACTIVATING PROTEIN-BINDING PROTEIN 1",
+          "xref_src_db": "PANTHER",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "3Q90",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4FCJ",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4FCM",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4IIA",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "5FW5",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6TA7",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "7S17",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "7SUO",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "7XHF",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "7XHG",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "8TH1",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "8TH5",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "8TH6",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "8TH7",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "8V1L",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9CC6",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9IVQ",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9IVR",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9IVS",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9J5S",
+          "xref_name": null,
+          "xref_src_db": "PDB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "3Q90",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4FCJ",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4FCM",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "4IIA",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "5FW5",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "6TA7",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "7S17",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "7SUO",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "7XHF",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "7XHG",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "8TH1",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "8TH5",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "8TH6",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "8TH7",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "8V1L",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9CC6",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "9J5S",
+          "xref_name": "A",
+          "xref_src_db": "PDBe",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PF00076",
+          "xref_name": "RRM_1",
+          "xref_src_db": "Pfam",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PF02136",
+          "xref_name": "NTF2",
+          "xref_src_db": "Pfam",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "PA162389105",
+          "xref_name": "G3BP stress granule assembly factor 1",
+          "xref_src_db": "PharmGKB",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q13283",
+          "xref_name": null,
+          "xref_src_db": "Pharos",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "R-HSA-9705671",
+          "xref_name": "SARS-CoV-2 activates/modulates innate and adaptive immune responses",
+          "xref_src_db": "Reactome",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q13283",
+          "xref_name": "Ras GTPase-activating protein-binding protein 1",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         },
+         {
+          "xref_id": "Q5HYE9",
+          "xref_name": "Ras GTPase-activating protein-binding protein 1",
+          "xref_src_db": "UniProt",
+          "xref_src_url": null
+         }
+        ]
+       }
+      ],
+      "species_group_flag": false,
+      "cross_references": null,
+      "score": null
+     }
+    ]
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL6067419",
+    "limit": 1000
+   },
+   "response": "Internal error: Error calling tool 'get_bioactivity': HTTP error in tool get_bioactivity: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 6a80e990-39f0-4f0e-bf08-df21d5ce38c7",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL6067419",
+    "limit": 1000
+   },
+   "response": "Internal error: Error calling tool 'get_bioactivity': HTTP error in tool get_bioactivity: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 457d17fd-ebb8-4e67-9274-1e50c89db093",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL6067419",
+    "limit": 1000
+   },
+   "response": "Internal error: Error calling tool 'get_bioactivity': HTTP error in tool get_bioactivity: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: bfe4aa41-9a42-4efc-8c77-fc5adcb1bffd",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL6067419",
+    "limit": 1000
+   },
+   "response": "Internal error: Error calling tool 'get_bioactivity': HTTP error in tool get_bioactivity: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: ca7bddd8-524c-4c3d-8559-c8e41f1294c1",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL6067419",
+    "limit": 1000
+   },
+   "response": "Internal error: Error calling tool 'get_bioactivity': HTTP error in tool get_bioactivity: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 498d4532-d3b7-43e7-8484-fbaf830531cb",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL6067419",
+    "activity_type": "Kd",
+    "limit": 1000
+   },
+   "response": "Tool 'get_bioactivity' exceeded 30.0s server timeout",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL6067419",
+    "activity_type": "Kd",
+    "limit": 1000
+   },
+   "response": "Internal error: Error calling tool 'get_bioactivity': HTTP error in tool get_bioactivity: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 1844caf2-1c8c-4414-a3f6-6a74a4c2f539",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL6067419",
+    "limit": 1000
+   },
+   "response": "Tool 'get_bioactivity' exceeded 30.0s server timeout",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL6067419",
+    "limit": 1000
+   },
+   "response": "Tool 'get_bioactivity' exceeded 30.0s server timeout",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL6067419",
+    "limit": 1000
+   },
+   "response": "Tool 'get_bioactivity' exceeded 30.0s server timeout",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL6067419",
+    "activity_type": "Kd",
+    "limit": 1000
+   },
+   "response": "Internal error: Error calling tool 'get_bioactivity': HTTP error in tool get_bioactivity: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 10f652eb-862b-405a-90f8-3ef5f7b0ce9d",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL6067419",
+    "activity_type": "Ki",
+    "limit": 1000
+   },
+   "response": "Tool 'get_bioactivity' exceeded 30.0s server timeout",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL6067419",
+    "limit": 1000
+   },
+   "response": {
+    "count": 2,
+    "total": 2,
+    "activities": [
+     {
+      "activity_id": 26219050,
+      "molecule_chembl_id": "CHEMBL5653589",
+      "target_chembl_id": "CHEMBL6067419",
+      "target_pref_name": "Ras GTPase-activating protein-binding protein 1",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Kd",
+      "standard_relation": "=",
+      "standard_value": 87.01,
+      "standard_units": "nM",
+      "pchembl_value": 7.06,
+      "assay_chembl_id": "CHEMBL5651449",
+      "assay_description": "Binding affinity to human G3BP1 incubated for 45 mins by Kinobead based pull down assay",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 0.75,
+        "text_value": null,
+        "type": "TIME",
+        "units": "min"
+       }
+      ],
+      "action_type": {
+       "action_type": "BINDING AGENT",
+       "description": "Binds to a substance such as a cell surface antigen, targeting a drug to that location, but not necessarily affecting the functioning of the substance itself",
+       "parent_type": "OTHER"
+      },
+      "bao_endpoint": "BAO_0000034",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "Cc1ccc(C(=O)Nc2cccc(C(F)(F)F)c2)cc1Nc1nc(-c2cccnc2)nc2nn(C)cc12",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5649169",
+      "document_journal": "ChemMedChem",
+      "document_year": 2018,
+      "ligand_efficiency": {
+       "bei": 14.02,
+       "le": 0.26,
+       "lle": 1.31,
+       "sei": 7.23
+      },
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL5653589",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 4136306,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "Kd(app)",
+      "units": "nM",
+      "upper_value": null,
+      "value": 87.009,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     },
+     {
+      "activity_id": 26219051,
+      "molecule_chembl_id": "CHEMBL5653589",
+      "target_chembl_id": "CHEMBL6067419",
+      "target_pref_name": "Ras GTPase-activating protein-binding protein 1",
+      "target_organism": "Homo sapiens",
+      "standard_type": "ED50",
+      "standard_relation": "=",
+      "standard_value": 87.01,
+      "standard_units": "nM",
+      "pchembl_value": 7.06,
+      "assay_chembl_id": "CHEMBL5651449",
+      "assay_description": "Binding affinity to human G3BP1 incubated for 45 mins by Kinobead based pull down assay",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 0.75,
+        "text_value": null,
+        "type": "TIME",
+        "units": "min"
+       }
+      ],
+      "action_type": {
+       "action_type": "BINDING AGENT",
+       "description": "Binds to a substance such as a cell surface antigen, targeting a drug to that location, but not necessarily affecting the functioning of the substance itself",
+       "parent_type": "OTHER"
+      },
+      "bao_endpoint": "BAO_0003036",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "Cc1ccc(C(=O)Nc2cccc(C(F)(F)F)c2)cc1Nc1nc(-c2cccnc2)nc2nn(C)cc12",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5649169",
+      "document_journal": "ChemMedChem",
+      "document_year": 2018,
+      "ligand_efficiency": null,
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL5653589",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 4136306,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 0,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "ED50",
+      "units": "nM",
+      "upper_value": null,
+      "value": 87.009,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     }
+    ],
+    "summary": "Most potent activities: Ras GTPase-activating protein-binding protein 1: Kd=87.01nM (pChEMBL=7.06); Ras GTPase-activating protein-binding protein 1: ED50=87.01nM (pChEMBL=7.06)"
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL6067419",
+    "activity_type": "Kd",
+    "limit": 1000
+   },
+   "response": {
+    "count": 1,
+    "total": 1,
+    "activities": [
+     {
+      "activity_id": 26219050,
+      "molecule_chembl_id": "CHEMBL5653589",
+      "target_chembl_id": "CHEMBL6067419",
+      "target_pref_name": "Ras GTPase-activating protein-binding protein 1",
+      "target_organism": "Homo sapiens",
+      "standard_type": "Kd",
+      "standard_relation": "=",
+      "standard_value": 87.01,
+      "standard_units": "nM",
+      "pchembl_value": 7.06,
+      "assay_chembl_id": "CHEMBL5651449",
+      "assay_description": "Binding affinity to human G3BP1 incubated for 45 mins by Kinobead based pull down assay",
+      "assay_type": "B",
+      "data_validity_comment": null,
+      "activity_comment": null,
+      "activity_properties": [
+       {
+        "property_name": null,
+        "property_value": null,
+        "result_flag": 0,
+        "standard_relation": "=",
+        "standard_text_value": null,
+        "standard_units": "hr",
+        "standard_value": 0.75,
+        "text_value": null,
+        "type": "TIME",
+        "units": "min"
+       }
+      ],
+      "action_type": {
+       "action_type": "BINDING AGENT",
+       "description": "Binds to a substance such as a cell surface antigen, targeting a drug to that location, but not necessarily affecting the functioning of the substance itself",
+       "parent_type": "OTHER"
+      },
+      "bao_endpoint": "BAO_0000034",
+      "bao_format": "BAO_0000357",
+      "bao_label": "single protein format",
+      "canonical_smiles": "Cc1ccc(C(=O)Nc2cccc(C(F)(F)F)c2)cc1Nc1nc(-c2cccnc2)nc2nn(C)cc12",
+      "data_validity_description": null,
+      "document_chembl_id": "CHEMBL5649169",
+      "document_journal": "ChemMedChem",
+      "document_year": 2018,
+      "ligand_efficiency": {
+       "bei": 14.02,
+       "le": 0.26,
+       "lle": 1.31,
+       "sei": 7.23
+      },
+      "molecule_pref_name": null,
+      "parent_molecule_chembl_id": "CHEMBL5653589",
+      "potential_duplicate": 0,
+      "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+      "uo_units": "UO_0000065",
+      "record_id": 4136306,
+      "src_id": 72,
+      "toid": null,
+      "standard_flag": 1,
+      "standard_text_value": null,
+      "standard_upper_value": null,
+      "target_tax_id": "9606",
+      "text_value": null,
+      "type": "Kd(app)",
+      "units": "nM",
+      "upper_value": null,
+      "value": 87.009,
+      "relation": "=",
+      "assay_variant_accession": null,
+      "assay_variant_mutation": null
+     }
+    ],
+    "summary": "Most potent activities: Ras GTPase-activating protein-binding protein 1: Kd=87.01nM (pChEMBL=7.06)"
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL6067419",
+    "activity_type": "Ki",
+    "limit": 1000
+   },
+   "response": "Tool 'get_bioactivity' exceeded 30.0s server timeout",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL6067419",
+    "activity_type": "Ki",
+    "limit": 1000
+   },
+   "response": "Internal error: Error calling tool 'get_bioactivity': HTTP error in tool get_bioactivity: 500 from upstream API\nPlease see https://docs.mcp.deepsense.ai/guides/troubleshooting.html for more information.\nRequest ID: 75967c4b-79cc-4a32-b156-c83d2e561c42",
+   "call_failed": true
+  },
+  {
+   "tool": "mcp__ChEMBL__get_bioactivity",
+   "args": {
+    "target_chembl_id": "CHEMBL6067419",
+    "activity_type": "Ki",
+    "limit": 1000
+   },
+   "response": {
+    "count": 0,
+    "total": 0,
+    "activities": [],
+    "summary": null
+   }
+  }
+ ]
+}

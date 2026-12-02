@@ -1,0 +1,48 @@
+{
+ "counts": {
+  "raw_files": 16,
+  "unparsable_files": 0,
+  "constant_rows_total": 4527,
+  "rows_Kd_or_Ki": 749,
+  "rows_Kd_or_Ki_at_or_below_1uM": 593,
+  "by_database": {
+   "BindingDB": 40,
+   "ChEMBL": 4487
+  },
+  "by_exclusion_reason": {
+   "no_structural_state_recorded": 410,
+   "not_a_binding_constant": 2360,
+   "ligand_not_small_molecule": 10,
+   "cell_based_functional": 392,
+   "aggregate_or_fibril_readout": 1355
+  },
+  "by_exclusion_reason_sub_uM": {
+   "no_structural_state_recorded": 309,
+   "aggregate_or_fibril_readout": 159,
+   "cell_based_functional": 125
+  },
+  "rows_with_any_reference_field": 4527,
+  "rows_with_doi_or_pmid": 40,
+  "rows_with_only_internal_document_id": 4487,
+  "distinct_targets": 24,
+  "bindingdb": {
+   "accessions": 49,
+   "affinity_records": 61219,
+   "sub_1uM_Kd_or_Ki": 6685,
+   "accessions_with_zero_records": 9
+  },
+  "rcsb_structural_coverage": {
+   "accessions": 49,
+   "pdb_entries_total": 3565,
+   "entries_with_a_nonpolymer_component": 2236,
+   "accessions_with_no_pdb_entry": 2,
+   "accessions_with_no_entry_carrying_a_nonpolymer_component": 6,
+   "note": "a non-polymer component includes ions, buffer and cryoprotectant, so the second figure is an upper bound on small-molecule complexes and says nothing about whether the site is disordered"
+  },
+  "calls_truncated": 4,
+  "activities_reported_by_database": 88047
+ },
+ "unparsable": [],
+ "threshold_nM": 1000.0,
+ "note": "screen_A1..A4, site_wholly_disordered and tier are left empty by this code on purpose; they are judged on the primary source."
+}

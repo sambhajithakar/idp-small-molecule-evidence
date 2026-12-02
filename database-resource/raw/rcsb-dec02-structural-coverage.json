@@ -1,0 +1,308 @@
+{
+ "database": "RCSB PDB (search API v2) + UniProtKB REST for the gene name only",
+ "access_date": "2026-12-02",
+ "arm": "structural coverage; declared in the protocol addendum in place of the unreachable PDBbind arm",
+ "route": "fetched from the browser on the user's machine; search.rcsb.org and data.rcsb.org are both refused by this container's egress proxy (HTTP 403 at the proxy, verified 2 Dec 2026)",
+ "query_string_entries": "POST https://search.rcsb.org/rcsbsearch/v2/query  body {\"query\":{\"type\":\"terminal\",\"service\":\"text\",\"parameters\":{\"attribute\":\"rcsb_polymer_entity_container_identifiers.reference_sequence_identifiers.database_accession\",\"operator\":\"exact_match\",\"value\":\"<ACCESSION>\"}},\"return_type\":\"entry\",\"request_options\":{\"paginate\":{\"start\":0,\"rows\":1},\"results_content_type\":[\"experimental\"]}}  -- the figure taken is total_count",
+ "query_string_with_ligand": "the same query ANDed with {\"attribute\":\"rcsb_entry_info.nonpolymer_entity_count\",\"operator\":\"greater\",\"value\":0}",
+ "http_204_handling": "the API answers 204 No Content when a query matches nothing; that is recorded as 0, and no 204 was silently read as an error",
+ "gene_name_note": "the gene name is the primary gene name UniProtKB returned for the accession on 2 Dec 2026, recorded verbatim; P19338 came back as NUCLEOLIN rather than a symbol and is left as returned. No name here is supplied from recall.",
+ "accession_source": "the 49 accessions of the BindingDB arm, which were resolved from UniProtKB with gene_exact (see bindingdb-dec02-summary.json)",
+ "what_this_arm_can_and_cannot_say": "it counts experimental PDB entries per protein and how many of those contain at least one non-polymer chemical component. A non-polymer component includes crystallisation additives, ions and cryoprotectants as well as genuine ligands, so the second column is an upper bound on small-molecule complexes and is not a count of drug-like ligands. The arm says nothing about whether the ligand site lies in a disordered region, and it is not a source of constants.",
+ "accessions": [
+  {
+   "uniprot": "O60356",
+   "gene_name_returned_by_uniprot": "NUPR1",
+   "pdb_entries": 0,
+   "pdb_entries_with_nonpolymer_ligand": 0
+  },
+  {
+   "uniprot": "O60885",
+   "gene_name_returned_by_uniprot": "BRD4",
+   "pdb_entries": 643,
+   "pdb_entries_with_nonpolymer_ligand": 609
+  },
+  {
+   "uniprot": "O95997",
+   "gene_name_returned_by_uniprot": "PTTG1",
+   "pdb_entries": 2,
+   "pdb_entries_with_nonpolymer_ligand": 1
+  },
+  {
+   "uniprot": "P01106",
+   "gene_name_returned_by_uniprot": "MYC",
+   "pdb_entries": 25,
+   "pdb_entries_with_nonpolymer_ligand": 11
+  },
+  {
+   "uniprot": "P03129",
+   "gene_name_returned_by_uniprot": "E7",
+   "pdb_entries": 12,
+   "pdb_entries_with_nonpolymer_ligand": 3
+  },
+  {
+   "uniprot": "P04156",
+   "gene_name_returned_by_uniprot": "PRNP",
+   "pdb_entries": 70,
+   "pdb_entries_with_nonpolymer_ligand": 16
+  },
+  {
+   "uniprot": "P04637",
+   "gene_name_returned_by_uniprot": "TP53",
+   "pdb_entries": 323,
+   "pdb_entries_with_nonpolymer_ligand": 265
+  },
+  {
+   "uniprot": "P05067",
+   "gene_name_returned_by_uniprot": "APP",
+   "pdb_entries": 277,
+   "pdb_entries_with_nonpolymer_ligand": 80
+  },
+  {
+   "uniprot": "P05412",
+   "gene_name_returned_by_uniprot": "JUN",
+   "pdb_entries": 10,
+   "pdb_entries_with_nonpolymer_ligand": 3
+  },
+  {
+   "uniprot": "P06748",
+   "gene_name_returned_by_uniprot": "NPM1",
+   "pdb_entries": 8,
+   "pdb_entries_with_nonpolymer_ligand": 3
+  },
+  {
+   "uniprot": "P09429",
+   "gene_name_returned_by_uniprot": "HMGB1",
+   "pdb_entries": 13,
+   "pdb_entries_with_nonpolymer_ligand": 8
+  },
+  {
+   "uniprot": "P09651",
+   "gene_name_returned_by_uniprot": "HNRNPA1",
+   "pdb_entries": 73,
+   "pdb_entries_with_nonpolymer_ligand": 38
+  },
+  {
+   "uniprot": "P0DTC9",
+   "gene_name_returned_by_uniprot": "N",
+   "pdb_entries": 155,
+   "pdb_entries_with_nonpolymer_ligand": 110
+  },
+  {
+   "uniprot": "P10242",
+   "gene_name_returned_by_uniprot": "MYB",
+   "pdb_entries": 0,
+   "pdb_entries_with_nonpolymer_ligand": 0
+  },
+  {
+   "uniprot": "P10275",
+   "gene_name_returned_by_uniprot": "AR",
+   "pdb_entries": 95,
+   "pdb_entries_with_nonpolymer_ligand": 94
+  },
+  {
+   "uniprot": "P10451",
+   "gene_name_returned_by_uniprot": "SPP1",
+   "pdb_entries": 3,
+   "pdb_entries_with_nonpolymer_ligand": 0
+  },
+  {
+   "uniprot": "P10636",
+   "gene_name_returned_by_uniprot": "MAPT",
+   "pdb_entries": 330,
+   "pdb_entries_with_nonpolymer_ligand": 65
+  },
+  {
+   "uniprot": "P10997",
+   "gene_name_returned_by_uniprot": "IAPP",
+   "pdb_entries": 81,
+   "pdb_entries_with_nonpolymer_ligand": 21
+  },
+  {
+   "uniprot": "P13569",
+   "gene_name_returned_by_uniprot": "CFTR",
+   "pdb_entries": 60,
+   "pdb_entries_with_nonpolymer_ligand": 54
+  },
+  {
+   "uniprot": "P18031",
+   "gene_name_returned_by_uniprot": "PTPN1",
+   "pdb_entries": 441,
+   "pdb_entries_with_nonpolymer_ligand": 420
+  },
+  {
+   "uniprot": "P18848",
+   "gene_name_returned_by_uniprot": "ATF4",
+   "pdb_entries": 2,
+   "pdb_entries_with_nonpolymer_ligand": 1
+  },
+  {
+   "uniprot": "P19338",
+   "gene_name_returned_by_uniprot": "NUCLEOLIN",
+   "pdb_entries": 4,
+   "pdb_entries_with_nonpolymer_ligand": 1
+  },
+  {
+   "uniprot": "P25791",
+   "gene_name_returned_by_uniprot": "LMO2",
+   "pdb_entries": 4,
+   "pdb_entries_with_nonpolymer_ligand": 4
+  },
+  {
+   "uniprot": "P35637",
+   "gene_name_returned_by_uniprot": "FUS",
+   "pdb_entries": 23,
+   "pdb_entries_with_nonpolymer_ligand": 3
+  },
+  {
+   "uniprot": "P37840",
+   "gene_name_returned_by_uniprot": "SNCA",
+   "pdb_entries": 288,
+   "pdb_entries_with_nonpolymer_ligand": 58
+  },
+  {
+   "uniprot": "P38936",
+   "gene_name_returned_by_uniprot": "CDKN1A",
+   "pdb_entries": 13,
+   "pdb_entries_with_nonpolymer_ligand": 3
+  },
+  {
+   "uniprot": "P40763",
+   "gene_name_returned_by_uniprot": "STAT3",
+   "pdb_entries": 6,
+   "pdb_entries_with_nonpolymer_ligand": 3
+  },
+  {
+   "uniprot": "P42858",
+   "gene_name_returned_by_uniprot": "HTT",
+   "pdb_entries": 30,
+   "pdb_entries_with_nonpolymer_ligand": 14
+  },
+  {
+   "uniprot": "P46527",
+   "gene_name_returned_by_uniprot": "CDKN1B",
+   "pdb_entries": 19,
+   "pdb_entries_with_nonpolymer_ligand": 11
+  },
+  {
+   "uniprot": "P48431",
+   "gene_name_returned_by_uniprot": "SOX2",
+   "pdb_entries": 13,
+   "pdb_entries_with_nonpolymer_ligand": 5
+  },
+  {
+   "uniprot": "P51608",
+   "gene_name_returned_by_uniprot": "MECP2",
+   "pdb_entries": 11,
+   "pdb_entries_with_nonpolymer_ligand": 3
+  },
+  {
+   "uniprot": "P54252",
+   "gene_name_returned_by_uniprot": "ATXN3",
+   "pdb_entries": 7,
+   "pdb_entries_with_nonpolymer_ligand": 2
+  },
+  {
+   "uniprot": "P54253",
+   "gene_name_returned_by_uniprot": "ATXN1",
+   "pdb_entries": 7,
+   "pdb_entries_with_nonpolymer_ligand": 4
+  },
+  {
+   "uniprot": "P60484",
+   "gene_name_returned_by_uniprot": "PTEN",
+   "pdb_entries": 28,
+   "pdb_entries_with_nonpolymer_ligand": 7
+  },
+  {
+   "uniprot": "P61244",
+   "gene_name_returned_by_uniprot": "MAX",
+   "pdb_entries": 12,
+   "pdb_entries_with_nonpolymer_ligand": 6
+  },
+  {
+   "uniprot": "Q00987",
+   "gene_name_returned_by_uniprot": "MDM2",
+   "pdb_entries": 147,
+   "pdb_entries_with_nonpolymer_ligand": 122
+  },
+  {
+   "uniprot": "Q01543",
+   "gene_name_returned_by_uniprot": "FLI1",
+   "pdb_entries": 15,
+   "pdb_entries_with_nonpolymer_ligand": 6
+  },
+  {
+   "uniprot": "Q01844",
+   "gene_name_returned_by_uniprot": "EWSR1",
+   "pdb_entries": 1,
+   "pdb_entries_with_nonpolymer_ligand": 0
+  },
+  {
+   "uniprot": "Q01860",
+   "gene_name_returned_by_uniprot": "POU5F1",
+   "pdb_entries": 16,
+   "pdb_entries_with_nonpolymer_ligand": 5
+  },
+  {
+   "uniprot": "Q04206",
+   "gene_name_returned_by_uniprot": "RELA",
+   "pdb_entries": 88,
+   "pdb_entries_with_nonpolymer_ligand": 77
+  },
+  {
+   "uniprot": "Q06787",
+   "gene_name_returned_by_uniprot": "FMR1",
+   "pdb_entries": 12,
+   "pdb_entries_with_nonpolymer_ligand": 9
+  },
+  {
+   "uniprot": "Q13148",
+   "gene_name_returned_by_uniprot": "TARDBP",
+   "pdb_entries": 44,
+   "pdb_entries_with_nonpolymer_ligand": 2
+  },
+  {
+   "uniprot": "Q13283",
+   "gene_name_returned_by_uniprot": "G3BP1",
+   "pdb_entries": 22,
+   "pdb_entries_with_nonpolymer_ligand": 8
+  },
+  {
+   "uniprot": "Q16236",
+   "gene_name_returned_by_uniprot": "NFE2L2",
+   "pdb_entries": 23,
+   "pdb_entries_with_nonpolymer_ligand": 7
+  },
+  {
+   "uniprot": "Q16665",
+   "gene_name_returned_by_uniprot": "HIF1A",
+   "pdb_entries": 26,
+   "pdb_entries_with_nonpolymer_ligand": 20
+  },
+  {
+   "uniprot": "Q92804",
+   "gene_name_returned_by_uniprot": "TAF15",
+   "pdb_entries": 15,
+   "pdb_entries_with_nonpolymer_ligand": 0
+  },
+  {
+   "uniprot": "Q9NSU2",
+   "gene_name_returned_by_uniprot": "TREX1",
+   "pdb_entries": 14,
+   "pdb_entries_with_nonpolymer_ligand": 9
+  },
+  {
+   "uniprot": "Q9UBK2",
+   "gene_name_returned_by_uniprot": "PPARGC1A",
+   "pdb_entries": 50,
+   "pdb_entries_with_nonpolymer_ligand": 45
+  },
+  {
+   "uniprot": "Q9UHD9",
+   "gene_name_returned_by_uniprot": "UBQLN2",
+   "pdb_entries": 4,
+   "pdb_entries_with_nonpolymer_ligand": 0
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "queried": "PTTG1",
+ "access_date": "2026-12-02",
+ "database": "ChEMBL",
+ "calls": [
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "gene_symbol": "PTTG1",
+    "organism": "Homo sapiens"
+   },
+   "response": {
+    "count": 0,
+    "total": 0,
+    "targets": []
+   }
+  },
+  {
+   "tool": "mcp__ChEMBL__target_search",
+   "args": {
+    "target_name": "securin"
+   },
+   "response": {
+    "count": 0,
+    "total": 0,
+    "targets": []
+   }
+  }
+ ]
+}
