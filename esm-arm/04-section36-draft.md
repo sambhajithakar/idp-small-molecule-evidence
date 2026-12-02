@@ -32,11 +32,23 @@ the same regions: layer 24 reaches 0.6353 length-matched against a permutation
 null of 0.4927 ± 0.0989 (p = 0.191, **interim**, 413 of 1,000 draws) and 0.6341
 unmatched (p = 0.188). **The bound belongs in the same sentence
 as the null: at twenty labels drawn from thirteen proteins, only an area under
-the curve of 0.698 or above would have reached p < 0.05, so what this arm
-excludes is a strong pooled-embedding signal and not a weak one. The largest
-effect any arm produced, layer 24's 0.635, sits below that floor: these data are
-underpowered rather than flat, and what would settle the question is more graded
-pairs, not a different representation.** The
+the curve of about 0.69 or above would have reached p < 0.05 two-sided at
+protein level, so what this arm excludes is a strong pooled-embedding signal and
+not a weak one. The largest effect any arm produced, layer 24's 0.635, sits
+below that floor — and below the one-sided 0.664 as well, so the claim does not
+turn on the convention: these data are underpowered rather than flat, and what
+would settle the question is more graded pairs, not a different
+representation.**
+
+The floor was reproduced independently in this thread from the archived files,
+on the real group structure — twenty labels in thirteen proteins with sizes
+5/3/2 and ten singletons, 358 controls in 192 proteins, no accession shared —
+with one exchangeable score per protein and label status permuted at protein
+level, 20,000 draws: median 0.499, standard deviation 0.0990, and the 90th,
+95th, 97.5th and 99th percentiles at 0.628, 0.664, 0.691 and 0.724. The figure
+first circulated as 0.698 is the two-sided 97.5th quantile, and quoting it as a
+one-sided floor beside two-sided p-values would have been a mismatch of exactly
+the kind that cost this section three figures earlier the same day. The
 residualised figure sitting above the raw one is the length confound reported
 above acting in the direction that labels are shorter, so removing length removes
 a feature that works against the label direction rather than for it.
@@ -75,6 +87,8 @@ is.
 - **Any wording that reads as equivalence.** "ESM-2 does not distinguish
   ligandable IDRs" is not what 0.495 with a 0.698 detection floor supports, and
   it is not what layer 24's 0.635 supports either.
+- **A floor whose tail convention is not stated.** "0.698" bare reads as
+  one-sided; print "about 0.69, protein-level, two-sided".
 - **Any sentence implying this thread verified the figures.** It did not. Either
   the text credits the run's own analysis, or the embeddings arrive and the
   frozen scorer speaks.
