@@ -13,8 +13,8 @@ permutations, two-sided.
 | arm | AUROC | 95% CI | permutation p | separation from chance |
 |---|---|---|---|---|
 | region length, 1 parameter | 0.381 | 0.226–0.580 | 0.0715 | 0.119 |
-| aromatic fraction (F/W/Y), 1 parameter | 0.658 | 0.485–0.781 | 0.0140 | 0.158 |
-| aromatic fraction, length-residualised | 0.661 | 0.508–0.778 | 0.0145 | 0.161 |
+| aromatic fraction (F/W/Y), 1 parameter | 0.658 | 0.485–0.781 | 0.014 | 0.158 |
+| aromatic fraction, length-residualised | 0.661 | 0.508–0.778 | 0.014 | 0.161 |
 
 Oriented so that *shorter means label*, the length figure is **0.619**, with a
 two-sided permutation p of **0.0715** over 20,000 shuffles. The orientation is
@@ -56,7 +56,12 @@ separated twice as strongly was an artefact.
 
 **3. The aromatic finding is not the length confound in disguise.** Residualising
 on length moves it from 0.658 to 0.661 — if anything up — with the two-sided permutation p
-unchanged at 0.014. Two things separate this pair from the 0.671 → 0.667,
+unchanged at **0.014, and that figure is deliberately printed without a
+direction**: this file's pair from 2000 permutations moved 0.0140 → 0.0145 and
+the literature thread's from 20,000 moved 0.0147 → 0.0135, in opposite
+directions, which is what Monte-Carlo error of 0.0026 and 0.0008 respectively
+predicts. The two areas under the curve agree to three decimals and the
+conclusion rests on them; the move in p is noise and is not reported as a shift. Two things separate this pair from the 0.671 → 0.667,
 p 0.0085 → 0.0095 reported earlier: the plain AUROC in place of the refitted
 projection, and a two-sided permutation where the first was one-sided. The
 aromatic arm barely moved because its class means genuinely differ and its
