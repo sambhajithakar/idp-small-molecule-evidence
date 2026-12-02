@@ -6,14 +6,23 @@ the execution itself was refused.
 
 ## Run this
 
+From the root of a clone of `sambhajithakar/idp-small-molecule-evidence` (branch
+`claude/project-thread-tgimwj` or `claude/project-thread-pzsbh4` — both carry these files):
+
 ```
-bash /mnt/project-files/idp-research/headtohead-dec02/run-idrdecoder.sh \
-     /mnt/project-files/idp-research/headtohead-dec02/benchmark-205-proteins.fasta \
-     /mnt/project-files/idp-research/headtohead-dec02/idrdecoder-out
+bash headtohead-dec02/run-idrdecoder.sh \
+     headtohead-dec02/benchmark-205-proteins.fasta \
+     idrdecoder-out
 ```
 
 The script clones, reassembles the weights, builds the venv and does both runs. It takes no
 arguments beyond those two paths.
+
+Relative paths are safe as of the 2 Dec fix: the script resolves both arguments to absolute paths
+(`realpath`, falling back to python on older macOS) and checks the FASTA is non-empty **before** it
+cds into its temporary workdir. In the version first distributed it did not, so a relative input
+resolved inside the workdir and the run died on a missing file while the outputs went nowhere —
+caught by the AI-method thread on review. Absolute paths, or `"$(pwd)/…"`, work either way.
 
 ## The three things that are easy to get wrong
 

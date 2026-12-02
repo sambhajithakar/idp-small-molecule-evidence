@@ -4,9 +4,17 @@
 # and the matplotlib figure the authors' script draws by itself.
 set -euo pipefail
 
-FASTA="${1:?usage: run-idrdecoder.sh /path/to/benchmark-205-proteins.fasta /path/to/outdir}"
-OUT="${2:?}"
-mkdir -p "$OUT"
+FASTA_IN="${1:?usage: run-idrdecoder.sh /path/to/benchmark-205-proteins.fasta /path/to/outdir}"
+OUT_IN="${2:?}"
+# Absolute paths before anything cds. The run below changes directory twice, so a relative path
+# given on the command line would resolve inside the temporary workdir and the run would die on a
+# missing input, or write its outputs somewhere nobody looks.
+# realpath is absent on older macOS, so fall back to python.
+abspath() { if command -v realpath >/dev/null 2>&1; then realpath "$1"; else python3 -c 'import os,sys; print(os.path.abspath(sys.argv[1]))' "$1"; fi; }
+FASTA="$(abspath "$FASTA_IN")"
+mkdir -p "$OUT_IN"
+OUT="$(abspath "$OUT_IN")"
+test -s "$FASTA" || { echo "input FASTA not found or empty: $FASTA_IN" >&2; exit 1; }
 WORK="$(mktemp -d)"
 cd "$WORK"
 
