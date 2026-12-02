@@ -1,34 +1,35 @@
 {
  "counts": {
-  "raw_files": 30,
-  "manifest_files": 1,
+  "raw_files": 33,
+  "manifest_files": 2,
   "target_identity_check_applied": true,
   "unparsable_files": 0,
-  "constant_rows_total": 6547,
-  "rows_Kd_or_Ki": 965,
-  "rows_Kd_or_Ki_at_or_below_1uM": 660,
+  "constant_rows_total": 7946,
+  "rows_Kd_or_Ki": 1336,
+  "rows_Kd_or_Ki_at_or_below_1uM": 949,
   "by_database": {
    "BindingDB": 40,
-   "ChEMBL": 6507
+   "ChEMBL": 7906
   },
   "by_exclusion_reason": {
-   "no_structural_state_recorded": 290,
+   "no_structural_state_recorded": 380,
+   "aggregate_or_fibril_readout": 2643,
+   "cell_based_functional": 1411,
    "not_a_binding_constant": 2484,
-   "ligand_not_small_molecule": 21,
-   "cell_based_functional": 1392,
-   "aggregate_or_fibril_readout": 1355,
+   "ligand_not_small_molecule": 23,
    "target_record_is_not_the_queried_protein": 1005
   },
   "by_exclusion_reason_sub_uM": {
-   "no_structural_state_recorded": 152,
-   "aggregate_or_fibril_readout": 159,
+   "no_structural_state_recorded": 214,
+   "aggregate_or_fibril_readout": 384,
    "target_record_is_not_the_queried_protein": 345,
+   "ligand_not_small_molecule": 2,
    "cell_based_functional": 4
   },
-  "rows_with_any_reference_field": 6547,
+  "rows_with_any_reference_field": 7946,
   "rows_with_doi_or_pmid": 40,
-  "rows_with_only_internal_document_id": 6507,
-  "distinct_targets": 28,
+  "rows_with_only_internal_document_id": 7906,
+  "distinct_targets": 34,
   "bindingdb": {
    "accessions": 49,
    "affinity_records": 61219,
@@ -45,13 +46,13 @@
   },
   "chembl_arm_state": {
    "declared_proteins": 51,
-   "NOT PULLED": 30,
+   "rows returned": 16,
+   "NOT PULLED": 28,
    "NOT READABLE": 6,
-   "rows returned": 14,
    "no_activities": 1
   },
-  "calls_truncated": 5,
-  "activities_reported_by_database": 94012
+  "calls_truncated": 6,
+  "activities_reported_by_database": 190363
  },
  "unparsable": [],
  "threshold_nM": 1000.0,

@@ -1,0 +1,395 @@
+[
+ {
+  "protein": "alpha-synuclein",
+  "symbol": "SNCA",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL6152",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Alpha-synuclein",
+    "uniprot_accession": "P37840"
+   },
+   {
+    "target_chembl_id": "CHEMBL5465209",
+    "target_type": "PROTEIN-PROTEIN INTERACTION",
+    "pref_name": "Protein cereblon/Alpha-synuclein",
+    "uniprot_accession": [
+     "P37840",
+     "Q96SW2"
+    ]
+   },
+   {
+    "target_chembl_id": "CHEMBL5465232",
+    "target_type": "PROTEIN-PROTEIN INTERACTION",
+    "pref_name": "von Hippel-Lindau disease tumor suppressor/Alpha-synuclein",
+    "uniprot_accession": [
+     "P37840",
+     "P40337"
+    ]
+   },
+   {
+    "target_chembl_id": "CHEMBL5483090",
+    "target_type": "PROTEIN-PROTEIN INTERACTION",
+    "pref_name": "Baculoviral IAP repeat-containing protein 2/Alpha-synuclein",
+    "uniprot_accession": [
+     "Q13490",
+     "P37840"
+    ]
+   }
+  ],
+  "total_activities": 12272,
+  "returned_activities": 1051,
+  "kd_count": 141,
+  "ki_count": 145,
+  "notes": "all 4 target records qualify and were queried; sums over them. Per target: CHEMBL6152: total=12221 returned=1000 Kd=141 Ki=145; CHEMBL5465209: total=41 returned=41 Kd=0 Ki=0; CHEMBL5465232: total=8 returned=8 Kd=0 Ki=0; CHEMBL5483090: total=2 returned=2 Kd=0 Ki=0. Two target_search attempts: first returned HTTP 500, retry succeeded. Several get_bioactivity calls needed 2-4 retries after HTTP 500 / 30s timeout. Responses stored verbatim (no trimming)."
+ },
+ {
+  "protein": "tau",
+  "symbol": "MAPT",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL1293224",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Microtubule-associated protein tau",
+    "uniprot_accession": "P10636"
+   },
+   {
+    "target_chembl_id": "CHEMBL4296122",
+    "target_type": "PROTEIN-PROTEIN INTERACTION",
+    "pref_name": "Kelch-like ECH-associated protein 1/Microtubule-associated protein tau",
+    "uniprot_accession": [
+     "P10636",
+     "Q14145"
+    ]
+   },
+   {
+    "target_chembl_id": "CHEMBL4296123",
+    "target_type": "PROTEIN-PROTEIN INTERACTION",
+    "pref_name": "Kelch-like ECH-associated protein 1/Microtubule-associated protein tau/Cullin-3",
+    "uniprot_accession": [
+     "P10636",
+     "Q14145",
+     "Q13618"
+    ]
+   },
+   {
+    "target_chembl_id": "CHEMBL4296124",
+    "target_type": "PROTEIN-PROTEIN INTERACTION",
+    "pref_name": "Cullin-3/Microtubule-associated protein tau",
+    "uniprot_accession": [
+     "P10636",
+     "Q13618"
+    ]
+   },
+   {
+    "target_chembl_id": "CHEMBL6066025",
+    "target_type": "PROTEIN-PROTEIN INTERACTION",
+    "pref_name": "Protein cereblon/Microtubule-associated protein tau",
+    "uniprot_accession": [
+     "P10636",
+     "Q96SW2"
+    ]
+   },
+   {
+    "target_chembl_id": "CHEMBL6193767",
+    "target_type": "PROTEIN-PROTEIN INTERACTION",
+    "pref_name": "Sequestosome-1/Microtubule-associated protein tau",
+    "uniprot_accession": [
+     "P10636",
+     "Q13501"
+    ]
+   }
+  ],
+  "total_activities": 96351,
+  "returned_activities": 1028,
+  "kd_count": 30,
+  "ki_count": 195,
+  "notes": "6 target records, all qualifying. Per target: CHEMBL1293224: total=96323 returned=1000 Kd=30 Ki=195; CHEMBL4296122: total=1 returned=1 Kd=0 Ki=0; CHEMBL4296123: total=13 returned=13 Kd=0 Ki=0; CHEMBL4296124: total=2 returned=2 Kd=0 Ki=0; CHEMBL6066025: total=12 returned=12 Kd=0 Ki=None. NOT retrieved: CHEMBL6066025 activity_type=Ki (8 failed attempts) and all three calls for CHEMBL6193767 (unfiltered failed 7 times, so Kd/Ki not attempted) - recorded in the raw file with call_failed. CHEMBL1293224 unfiltered rows were trimmed to the agreed 20-field schema (1000 of 96323 rows returned, limit-capped)."
+ },
+ {
+  "protein": "islet amyloid polypeptide / amylin",
+  "symbol": "IAPP",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL1914266",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Islet amyloid polypeptide",
+    "uniprot_accession": "P10997"
+   }
+  ],
+  "total_activities": 45,
+  "returned_activities": 45,
+  "kd_count": 0,
+  "ki_count": 0,
+  "notes": "single qualifying record. Per target: CHEMBL1914266: total=45 returned=45 Kd=0 Ki=0. target_search needed ~12 retries over ~30 min during a ChEMBL MCP upstream outage. Kd and Ki each needed 2-3 retries. No trimming."
+ },
+ {
+  "protein": "amyloid beta A4 protein",
+  "symbol": "APP",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL2487",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Amyloid-beta precursor protein",
+    "uniprot_accession": "P05067"
+   }
+  ],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": 146,
+  "ki_count": null,
+  "notes": "single qualifying record CHEMBL2487. NOT retrieved: unfiltered call (13 failed attempts, HTTP 500 / 30s timeout) and activity_type=Ki (14 failed attempts) - recorded in the raw file with call_failed, so total_activities, returned_activities and ki_count are unknown. Kd retrieved: total=146 returned=146."
+ },
+ {
+  "protein": "Myc proto-oncogene protein",
+  "symbol": "MYC",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL1250348",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Myc proto-oncogene protein",
+    "uniprot_accession": "P01106"
+   },
+   {
+    "target_chembl_id": "CHEMBL3301395",
+    "target_type": "PROTEIN COMPLEX",
+    "pref_name": "c-Myc/Max",
+    "uniprot_accession": [
+     "P01106",
+     "P61244"
+    ]
+   },
+   {
+    "target_chembl_id": "CHEMBL4106127",
+    "target_type": "PROTEIN-PROTEIN INTERACTION",
+    "pref_name": "c-Myc/c-Max",
+    "uniprot_accession": [
+     "P01106",
+     "P61244"
+    ]
+   },
+   {
+    "target_chembl_id": "CHEMBL4296141",
+    "target_type": "PROTEIN-PROTEIN INTERACTION",
+    "pref_name": "von Hippel-Lindau disease tumor suppressor/Myc proto-oncogene protein",
+    "uniprot_accession": [
+     "P01106",
+     "P40337"
+    ]
+   },
+   {
+    "target_chembl_id": "CHEMBL4888452",
+    "target_type": "PROTEIN-PROTEIN INTERACTION",
+    "pref_name": "MAP2K3/Myc proto-oncogene protein",
+    "uniprot_accession": [
+     "P46734",
+     "P01106"
+    ]
+   },
+   {
+    "target_chembl_id": "CHEMBL5465202",
+    "target_type": "PROTEIN-PROTEIN INTERACTION",
+    "pref_name": "Protein cereblon/Myc proto-oncogene protein",
+    "uniprot_accession": [
+     "P01106",
+     "Q96SW2"
+    ]
+   },
+   {
+    "target_chembl_id": "CHEMBL5465553",
+    "target_type": "PROTEIN-PROTEIN INTERACTION",
+    "pref_name": "WDR5-MYC",
+    "uniprot_accession": [
+     "P61964",
+     "P01106"
+    ]
+   }
+  ],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "target_search completed (7 records, all qualifying) after ~6 retries; no get_bioactivity call was attempted because the ChEMBL MCP upstream was failing on essentially every request by this point. No raw file written for this protein."
+ },
+ {
+  "protein": "Max protein",
+  "symbol": "MAX",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL1250363",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Protein max",
+    "uniprot_accession": "P61244"
+   },
+   {
+    "target_chembl_id": "CHEMBL3301395",
+    "target_type": "PROTEIN COMPLEX",
+    "pref_name": "c-Myc/Max",
+    "uniprot_accession": [
+     "P01106",
+     "P61244"
+    ]
+   },
+   {
+    "target_chembl_id": "CHEMBL4106127",
+    "target_type": "PROTEIN-PROTEIN INTERACTION",
+    "pref_name": "c-Myc/c-Max",
+    "uniprot_accession": [
+     "P01106",
+     "P61244"
+    ]
+   }
+  ],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "target_search completed; no get_bioactivity call attempted (upstream failing). No raw file written for this protein."
+ },
+ {
+  "protein": "p27Kip1 / cyclin-dependent kinase inhibitor 1B",
+  "symbol": "CDKN1B",
+  "target_records": [
+   {
+    "target_chembl_id": "CHEMBL3758070",
+    "target_type": "SINGLE PROTEIN",
+    "pref_name": "Cyclin-dependent kinase inhibitor 1B",
+    "uniprot_accession": "P46527"
+   },
+   {
+    "target_chembl_id": "CHEMBL3885557",
+    "target_type": "PROTEIN-PROTEIN INTERACTION",
+    "pref_name": "Cyclin-dependent kinase inhibitor 1B/S-phase kinase-associated protein 2",
+    "uniprot_accession": [
+     "Q13309",
+     "P46527"
+    ]
+   }
+  ],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "target_search returned count=2, total=2; accessions above are from the response's components[].accession. The response arrived inline rather than as a tool-results file, so it could not be archived verbatim without manual retyping and no raw file was written. No get_bioactivity call attempted (upstream failing)."
+ },
+ {
+  "protein": "MDM2",
+  "symbol": "MDM2",
+  "target_records": [],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "not queried - run stopped while the ChEMBL MCP upstream was returning HTTP 500 or 30s timeouts on essentially every call. No target_search attempted, so no target record and no accession is asserted here."
+ },
+ {
+  "protein": "androgen receptor",
+  "symbol": "AR",
+  "target_records": [],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "not queried - run stopped while the ChEMBL MCP upstream was returning HTTP 500 or 30s timeouts on essentially every call. No target_search attempted, so no target record and no accession is asserted here."
+ },
+ {
+  "protein": "BRD4",
+  "symbol": "BRD4",
+  "target_records": [],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "not queried - run stopped while the ChEMBL MCP upstream was returning HTTP 500 or 30s timeouts on essentially every call. No target_search attempted, so no target record and no accession is asserted here."
+ },
+ {
+  "protein": "NUPR1",
+  "symbol": "NUPR1",
+  "target_records": [],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "not queried - run stopped while the ChEMBL MCP upstream was returning HTTP 500 or 30s timeouts on essentially every call. No target_search attempted, so no target record and no accession is asserted here."
+ },
+ {
+  "protein": "cellular tumor antigen p53",
+  "symbol": "TP53",
+  "target_records": [],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "not queried - run stopped while the ChEMBL MCP upstream was returning HTTP 500 or 30s timeouts on essentially every call. No target_search attempted, so no target record and no accession is asserted here."
+ },
+ {
+  "protein": "major prion protein",
+  "symbol": "PRNP",
+  "target_records": [],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "not queried - run stopped while the ChEMBL MCP upstream was returning HTTP 500 or 30s timeouts on essentially every call. No target_search attempted, so no target record and no accession is asserted here."
+ },
+ {
+  "protein": "protein-tyrosine phosphatase 1B",
+  "symbol": "PTPN1",
+  "target_records": [],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "not queried - run stopped while the ChEMBL MCP upstream was returning HTTP 500 or 30s timeouts on essentially every call. No target_search attempted, so no target record and no accession is asserted here."
+ },
+ {
+  "protein": "three prime repair exonuclease 1",
+  "symbol": "TREX1",
+  "target_records": [],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "not queried - run stopped while the ChEMBL MCP upstream was returning HTTP 500 or 30s timeouts on essentially every call. No target_search attempted, so no target record and no accession is asserted here."
+ },
+ {
+  "protein": "FLI1",
+  "symbol": "FLI1",
+  "target_records": [],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "not queried - run stopped while the ChEMBL MCP upstream was returning HTTP 500 or 30s timeouts on essentially every call. No target_search attempted, so no target record and no accession is asserted here."
+ },
+ {
+  "protein": "EWSR1",
+  "symbol": "EWSR1",
+  "target_records": [],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "not queried - run stopped while the ChEMBL MCP upstream was returning HTTP 500 or 30s timeouts on essentially every call. No target_search attempted, so no target record and no accession is asserted here."
+ },
+ {
+  "protein": "EWS-FLI1",
+  "symbol": "EWS-FLI1",
+  "target_records": [],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "not queried - run stopped while the ChEMBL MCP upstream was returning HTTP 500 or 30s timeouts on essentially every call. No target_search attempted, so no target record and no accession is asserted here."
+ },
+ {
+  "protein": "NS5A",
+  "symbol": "NS5A",
+  "target_records": [],
+  "total_activities": null,
+  "returned_activities": null,
+  "kd_count": null,
+  "ki_count": null,
+  "notes": "not queried - run stopped while the ChEMBL MCP upstream was returning HTTP 500 or 30s timeouts on essentially every call. No target_search attempted, so no target record and no accession is asserted here."
+ }
+]

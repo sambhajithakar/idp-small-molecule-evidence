@@ -1,5 +1,5 @@
 protein_queried,state,calls_answered,calls_failed,activities_returned
-APP,NOT PULLED,0,0,0
+APP,rows returned,2,2,146
 AR,NOT PULLED,0,0,0
 ATF4,NOT PULLED,0,0,0
 ATXN1,NOT READABLE - every call failed at the server,0,5,0
@@ -21,7 +21,7 @@ HNRNPA1,rows returned,4,3,9
 HTT,rows returned,8,50,2049
 IAPP,rows returned,4,0,45
 JUN,NOT PULLED,0,0,0
-MAPT,NOT PULLED,0,0,0
+MAPT,rows returned,15,4,1253
 MAX,NOT PULLED,0,0,0
 MDM2,NOT PULLED,0,0,0
 MECP2,rows returned,4,7,12

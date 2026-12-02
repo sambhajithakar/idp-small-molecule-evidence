@@ -1,4 +1,5 @@
 file,target_name_queried,db_target_id,activity_type_filter,database_reports_total,rows_returned,truncated
+chembl-APP.json,APP,CHEMBL2487,Kd,146,146,no
 chembl-ATXN3.json,ATXN3,CHEMBL4523240,(unfiltered),9,9,no
 chembl-ATXN3.json,ATXN3,CHEMBL4523240,Kd,0,0,no
 chembl-ATXN3.json,ATXN3,CHEMBL4523240,Ki,0,0,no
@@ -24,6 +25,20 @@ chembl-HTT.json,HTT,CHEMBL4296121,Kd,0,0,no
 chembl-IAPP.json,IAPP,CHEMBL1914266,(unfiltered),45,45,no
 chembl-IAPP.json,IAPP,CHEMBL1914266,Kd,0,0,no
 chembl-IAPP.json,IAPP,CHEMBL1914266,Ki,0,0,no
+chembl-MAPT.json,MAPT,CHEMBL1293224,(unfiltered),96323,1000,yes
+chembl-MAPT.json,MAPT,CHEMBL1293224,Kd,30,30,no
+chembl-MAPT.json,MAPT,CHEMBL1293224,Ki,195,195,no
+chembl-MAPT.json,MAPT,CHEMBL4296122,(unfiltered),1,1,no
+chembl-MAPT.json,MAPT,CHEMBL4296122,Kd,0,0,no
+chembl-MAPT.json,MAPT,CHEMBL4296122,Ki,0,0,no
+chembl-MAPT.json,MAPT,CHEMBL4296123,(unfiltered),13,13,no
+chembl-MAPT.json,MAPT,CHEMBL4296123,Kd,0,0,no
+chembl-MAPT.json,MAPT,CHEMBL4296123,Ki,0,0,no
+chembl-MAPT.json,MAPT,CHEMBL4296124,(unfiltered),2,2,no
+chembl-MAPT.json,MAPT,CHEMBL4296124,Kd,0,0,no
+chembl-MAPT.json,MAPT,CHEMBL4296124,Ki,0,0,no
+chembl-MAPT.json,MAPT,CHEMBL6066025,(unfiltered),12,12,no
+chembl-MAPT.json,MAPT,CHEMBL6066025,Kd,0,0,no
 chembl-MECP2.json,MECP2,CHEMBL3638346,(unfiltered),12,12,no
 chembl-MECP2.json,MECP2,CHEMBL3638346,Kd,0,0,no
 chembl-MECP2.json,MECP2,CHEMBL3638346,Ki,0,0,no

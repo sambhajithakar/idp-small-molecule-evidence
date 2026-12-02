@@ -66,7 +66,7 @@ hand-run ChEMBL sweep found in October 2026:
    huntingtin also returned the serotonin transporter, whose 1,004 rows had entered the table
    under `HTT`. A row is excluded here when its target record carries none of the accessions
    UniProtKB returns for the queried symbol. It runs before every other class, because a record
-   for a different protein cannot be anything else, and it caught 345 of the 660 sub-micromolar
+   for a different protein cannot be anything else, and it caught 345 of the 949 sub-micromolar
    rows. An orthologue of the queried protein lands in this class too; the results file says how
    many (one).
 
@@ -86,13 +86,13 @@ hand-run ChEMBL sweep found in October 2026:
   before the study targets were queried, on a protein outside the study (EGFR, P00533), so
   that this finding rests on no datum of ours. Exclusion class 4 therefore applies to that
   whole arm by construction.
-- **Traceability differs sharply between the two databases.** Every BindingDB row carries a
-  PMID or a DOI. The ChEMBL activity records served by this connector carry an internal
-  `document_chembl_id` and no DOI or PMID, and the ChEMBL document endpoint at `www.ebi.ac.uk`
-  is unreachable both from this container and from the browser, so those constants cannot be
-  traced to a paper from within this resource without a third service. The counts in
-  `out/counts.json` report the two populations separately rather than calling an internal id
-  a reference.
+- **Traceability differs sharply between the two databases, for now.** Every BindingDB row
+  carries a PMID or a DOI. The ChEMBL activity records served by this connector carry an
+  internal `document_chembl_id` and no DOI or PMID. The ChEMBL endpoint that would resolve
+  those ids to a DOI is answering **HTTP 500**, as is every other ChEMBL endpoint including its
+  own status endpoint, so the ids are **unresolved rather than unresolvable**: completing them
+  is mechanical once the service is up. Meanwhile `out/counts.json` reports the populations
+  separately rather than calling an internal id a reference.
 - **Curated-database records are secondary sources.** A constant that passes the screen on a
   database record must be confirmed against the primary paper before it enters the graded
   table.
@@ -111,8 +111,11 @@ hand-run ChEMBL sweep found in October 2026:
   Anyone assembling a training set for disordered-region binding by gene symbol inherits that
   silently. The check here is mechanical and archived, but it depends on the accession UniProtKB
   gives for the symbol, and a record carrying no accession at all cannot be checked this way.
-- **The ChEMBL arm was interrupted by an upstream outage.** The connector began returning HTTP
-  500 and 30-second timeouts partway through the pull. `out/coverage.csv` lists exactly which
+- **The ChEMBL arm was interrupted by a ChEMBL service outage, and the arm is what it is
+  because of that.** Every ChEMBL API endpoint returns HTTP 500 — checked directly from a
+  browser that reaches other EBI services on the same host normally (`/proteins/api/` answers
+  200). So the connector's failures are the service being down, not a tool fault, and while the
+  outage lasts there is no second route to ChEMBL from here. `out/coverage.csv` lists exactly which
   target records were retrieved, and re-running `build.py` after a later pull extends the
   resource without changing anything already in it.
 

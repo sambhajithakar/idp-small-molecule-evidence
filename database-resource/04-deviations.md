@@ -57,11 +57,11 @@ protein absent from the coverage table is `NOT PULLED`, which is different from 
 The protocol's schema asks for `primary_reference` as the database's own DOI or PMID. The
 activity records this connector serves carry only an internal `document_chembl_id`, and the
 ChEMBL document endpoint that would resolve it (`https://www.ebi.ac.uk/chembl/api/data/
-document/<id>.json`) is unreachable from the container and from the browser. `build.py`
+document/<id>.json`) does not answer. `build.py`
 therefore reports three counts separately — rows with any reference field, rows with a DOI or
 PMID, and rows carrying only an internal document id — rather than presenting an internal
-identifier as a reference. Resolving those ids needs a route to EBI that this session does not
-have, and that is stated in the README as a limit rather than left as an empty column.
+identifier as a reference. Resolving those ids needs ChEMBL's API to answer, and
+**entry 11 corrects what I first wrote about why it does not.**
 
 ## 9. An exclusion class the protocol did not declare, added because the data demanded it — 2 December 2026
 
@@ -101,3 +101,41 @@ The agents running the ChEMBL pull each wrote a manifest of what they had querie
 their failed attempts. These are JSON arrays rather than pull objects. They are released with
 the resource because they are the retry history, but they are not pulls and contribute no row;
 `build.py` counts them separately as `manifest_files`.
+
+
+## 11. Correction: ChEMBL's API is down; EBI is not unreachable — 2 December 2026
+
+**What I wrote earlier, in entry 8 and in the first version of the README, was wrong.** I
+recorded that `www.ebi.ac.uk` is "unreachable from this container and from the browser". The
+container half is right. The browser half is not: EBI answers from the browser. What is
+actually happening is that **ChEMBL's own API is returning HTTP 500 on every endpoint**,
+including its own status endpoint.
+
+Measured from the browser on 2 December 2026, in one call:
+
+| endpoint | result |
+|---|---|
+| `/chembl/api/data/status.json` | **500** |
+| `/chembl/api/data/molecule/CHEMBL25.json` | **500** |
+| `/chembl/api/data/document/CHEMBL4627295.json` | **500** |
+| `/proteins/api/proteins/P37840` (EBI, not ChEMBL) | **200**, 170,931 bytes |
+
+The host serves other EBI services normally and returns ChEMBL's own branded error page for
+every ChEMBL path.
+
+**Three things follow, and two of them are better news than what I first recorded.**
+
+1. The connector was never the fault. Its HTTP 500s and 30-second timeouts are the upstream
+   ChEMBL API being down. The three agents' retry histories — hundreds of failed calls
+   preserved in the raw layer — are a record of a service outage, not of a flaky tool.
+2. **There is no second route while the outage lasts.** The browser reaches the host but the
+   service behind it is down, so the remaining 28 proteins cannot be pulled by any means
+   available here until ChEMBL recovers. That is a wait, not a dead end.
+3. **The traceability gap is temporary, not structural.** ChEMBL's document endpoint would
+   resolve `document_chembl_id` to a DOI; it is answering 500 along with everything else. So
+   the README must not say the ids are unresolvable in principle. It should say they are
+   unresolved because the service is down, and that completing them is mechanical once it is up.
+
+The lesson for this resource is the one it already applies to the literature: *could not read*
+and *is not there* are different findings, and I had quietly merged "the service is down" into
+"the host is blocked". The distinction is kept in the files from here on.
